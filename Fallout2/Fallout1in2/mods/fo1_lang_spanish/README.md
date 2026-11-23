@@ -11,11 +11,15 @@ Si encuentras cualquier problema o error, házmelo saber o, si lo prefieres, col
 ### Instalación
 
 1. Cambia el idioma en `fallout2.cfg` a español: `language=spanish`.
-2. Descomenta los mods de la traducción en `mods_order.txt` para que se carguen:
-   - `fo1_lang_spanish_base`: siempre es necesario, contiene la interfaz y los textos comunes.
-   - `fo1_lang_spanish_male` / `fo1_lang_spanish_female`: elige uno según el género de tu personaje.
-3. (Opcional) Descomenta cualquiera de los otros mods que se han traducido:
-   - `fo1_interface`: si quieres la interfaz original de Fallout 1 (mirar punto 4).
+2. Activa el mod de la traducción en `mods_order.txt` descomentando la linea `fo1_lang_spanish`.
+3. Activa la opción de utilizar archivos en femenino  en `ddraw.ini`: `FemaleDialogMsgs=1` (mirar punto 4).
+3. (Opcional) Actualmente la compatibilidad con la traducción en femenino es limitada, todos los archivos de texto dentro de `game` son ignorados, y si utilizas CE, se ignora todo por completo. Por ahora, si quieres jugar con la versión en femenino puedes hacer lo siguiente:
+    - Crea una carpeta `backup`en `fo1_lang_spanish\text\spanish`.
+   - Haz una copia de las carpetas `game` y `dialog` que están en `fo1_lang_spanish\text\spanish` (los archivos en masculino) y ponlas en la carpeta `backup`.
+   - Copia el contenido de `game_female` y `dialog_female` y pegalo en `game` y `dialog` respectivamente, sobreescribiendo cualquier archivo por el que te pregunte.
+   - Ahora tu juego utiliza femenino siempre, independientemente del personaje.
+3. (Opcional) Activa cualquiera de los otros mods que se han traducido:
+   - `fo1_interface`: si quieres la interfaz original de Fallout 1 (mira el punto 6).
    - `fo1_new_premades`: si quieres nuevos personajes predefinidos.
    - `fo1_robodog`: si quieres que Albóndiga sea un roboperro.
    - `fo1_alternative_Junktown_Endings`: si quieres finales alternativos para Ciudad Vertedero.
