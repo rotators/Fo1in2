@@ -593,7 +593,7 @@
 {30200}{}{Holodisco de Geco}
 {30201}{}{En la etiqueta de este holocinta pone: "Datos económicos de Geco". Es difícil interpretar la mayoría de las gráficas técnicas, tablas y fórmulas que contiene, pero casi toda la información parece destacar las ventajas de una alianza entre Ciudad Refugio y Geco.}
 {30300}{}{Holodisco del reactor}
-{30301}{}{En la etiqueta de esta holocinta pone: "Datos de rendimiento del reactor de Geco". Este disco contiene una serie de números que no significan nada para ti. De todas formas, estás segura de que mucha de la información que contiene es importante para alguien.}
+{30301}{}{En la etiqueta de esta holocinta pone: "Datos de rendimiento del reactor de Geco". Este disco contiene una serie de números que no significan nada para ti. De todas formas, estás seguro de que mucha de la información que contiene es importante para alguien.}
 {30400}{}{Baraja de cartas "Tragic"}
 {30401}{}{Una baraja de un juego de cartas coleccionables. Parece que podría ser un pasatiempo caro si te enganchases.}
 {30500}{}{Tarjeta amarilla del reactor}

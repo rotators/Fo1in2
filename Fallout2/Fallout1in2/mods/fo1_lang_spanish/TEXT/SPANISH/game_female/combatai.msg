@@ -230,7 +230,7 @@
 {1218}{}{Espero que no mueras demasiado rápido}
 {1219}{}{Solo quedará uno de nosotros}
 {1220}{}{¡Muere!}
-{1221}{}{A las novatas como tú me los hago picadillo}
+{1221}{}{A las novatas como tú me las hago picadillo}
 {1222}{}{Serás comida para mi iguana}
 {1223}{}{Mi sonrisa será lo último que veras}
 {1224}{}{Este es mi trabajo favorito}
@@ -241,7 +241,7 @@
 {1226}{}{¿Eso es lo mejor que puedes hacer?}
 {1227}{}{}
 {1228}{}{}
-{1229}{}{¡Demasiada lenta!}
+{1229}{}{¡Demasiado lenta!}
 {1230}{}{Perdedora}
 #
 # target hit in head (3)
@@ -419,7 +419,7 @@
 {1412}{}{¡Toma!}
 {1413}{}{¡Muere!}
 {1414}{}{Perdedora}
-{1415}{}{Mocoso}
+{1415}{}{Mocosa}
 {1416}{}{}
 {1417}{}{Espero que esto te duela}
 {1418}{}{}
@@ -432,7 +432,7 @@
 {1422}{}{¡No me has dado!}
 {1423}{}{No me impresionas}
 {1424}{}{}
-{1425}{}{Eres lento}
+{1425}{}{Eres lenta}
 {1426}{}{No sirves para nada}
 {1427}{}{}
 #
@@ -531,7 +531,7 @@
 {1523}{}{¡Ah! ¿Que no me has dado?}
 {1524}{}{Sigue intentándolo. ¡Algún día lo conseguirás!}
 {1525}{}{}
-{1526}{}{¿Quieres que me quede quieta para ti?}
+{1526}{}{¿Quieres que me quede quieto para ti?}
 {1527}{}{}
 #
 # target hit in head
@@ -616,7 +616,7 @@
 {1613}{}{¡Ahora te tengo!}
 {1614}{}{¡Toma esta!}
 {1615}{}{¿Qué te parece?}
-{1616}{}{¡Muere, saqueador imbécil!}
+{1616}{}{¡Muere, saqueadora imbécil!}
 {1617}{}{¡Mutante monstruosa!}
 {1618}{}{¡Ataca!}
 {1619}{}{}
@@ -1289,7 +1289,7 @@
 #
 {2312}{}{¡Este es el fin!}
 {2313}{}{¡Ni hombre ni dios alguno podrá salvarte ahora!}
-{2314}{}{¡Bienvenido a tu tumba!}
+{2314}{}{¡Bienvenida a tu tumba!}
 {2315}{}{¡Este es el toque del Maestro!}
 {2316}{}{¡Hoy entrarás al infierno!}
 {2317}{}{Morirás en mis manos}
@@ -1486,7 +1486,7 @@
 {2515}{}{En nombre de la Paz, ¡muere!}
 {2516}{}{¡Unidad!}
 {2517}{}{¡Nadie detendrá la causa de la Paz!}
-{2518}{}{¡Pagano!}
+{2518}{}{¡Pagana!}
 {2519}{}{¡No corras, somos tus amigos!}
 {2520}{}{¡Maestro, bendíceme!}
 {2521}{}{¡Arde en el Fuego Sagrado, pagana!}
@@ -1548,7 +1548,7 @@
 # target hit in groin
 #
 {2552}{}{¡Ooooooh, la ingle!}
-{2553}{}{¡Ooooooh, eres una verdadera demonio!}
+{2553}{}{¡Ooooooh, eres un verdadero demonio!}
 {2554}{}{Llama Sagrada, ¡protege mi semilla!}
 {2555}{}{No... puedo... respirar...}
 {2556}{}{No... puedo... respirar...}
@@ -1569,7 +1569,7 @@
 # moving in to attack
 #
 {2606}{}{}
-{2607}{}{¡Enterremos a este matona!}
+{2607}{}{¡Enterremos a esta matona!}
 {2608}{}{¡Es la hora de morir!}
 {2609}{}{¡No tienes permiso para estar aquí!}
 {2610}{}{Es hora de deshacernos de la basura...}
@@ -1586,16 +1586,16 @@
 {2618}{}{Hora de morir...}
 {2619}{}{Hora de morir...}
 {2620}{}{¡Besa mi Llama Sagrada, amiga!}
-{2621}{}{¡Besa mi Llama Sagrada, amigo!}
+{2621}{}{¡Besa mi Llama Sagrada, amiga!}
 #
 # target being missed
 #
 {2622}{}{¡Ja, no me has dado!}
-{2623}{}{¡Vaya un patán!}
+{2623}{}{¡Vaya una palurda!}
 {2624}{}{¡Ja, no me has dado!}
 {2625}{}{¡Eres incluso peor perdedora que los zombis!}
 {2626}{}{¿Alguien te ha enseñado a apuntar?}
-{2627}{}{¡Eres incluso peor perdedor que los zombis!}
+{2627}{}{¡Eres incluso peor perdedora que los zombis!}
 #
 # target hit in head
 #
@@ -1699,7 +1699,7 @@
 # target hit in frame
 #
 {2731}{}{¿Crees que puedes herirme ahí?}
-{2732}{}{Herida menor, humano, menor}
+{2732}{}{Herida menor, humana, menor}
 {2733}{}{Un dolor ligeramente desagradable}
 {2734}{}{Ningún daño orgánico o en los circuitos que no pueda ser reparado}
 {2735}{}{¡Muere! ¡Muere!}
@@ -1750,7 +1750,7 @@
 {2824}{}{¡Has fallado, normal!}
 {2825}{}{¡Has fallado, tía!}
 {2826}{}{¡No puedes matar a quien eres incapaz de alcanzar!}
-{2827}{}{¡Demasiada lenta!}
+{2827}{}{¡Demasiado lenta!}
 #
 # target hit in head (3)
 #
@@ -1924,7 +1924,7 @@
 {3006}{}{¡Mata a este idiota!}
 {3007}{}{Carne fresca...}
 {3008}{}{¡A saquear!}
-{3009}{}{¡Este es mía!}
+{3009}{}{¡Esta es mía!}
 {3010}{}{¡Cógela!}
 {3011}{}{}
 #
@@ -2024,7 +2024,7 @@
 {3106}{}{¡Qué empiece el desafío!}
 {3107}{}{Carne fresca...}
 {3108}{}{¡A saquear!}
-{3109}{}{¡Este es mía!}
+{3109}{}{¡Esta es mía!}
 {3110}{}{¡Khans, al ataque!}
 {3111}{}{}
 #
@@ -2326,7 +2326,7 @@
 #
 # moving in to attack
 #
-{3406}{}{Amigo, acabas de cometer un grave error}
+{3406}{}{Amiga, acabas de cometer un grave error}
 {3407}{}{¿Qué pasa ahora?}
 {3408}{}{Yo me encargaré...}
 {3409}{}{¡Otra interrupción no!}
@@ -2341,7 +2341,7 @@
 {3415}{}{Novata}
 {3416}{}{Esto es lo que hacemos con las alborotadoras}
 {3417}{}{Espero que te duela}
-{3418}{}{La verdad es que te quedaste ahí petrificado}
+{3418}{}{La verdad es que te quedaste ahí petrificada}
 {3419}{}{Esto es un regalo de Arenas Sombrías}
 {3420}{}{No volverás a molestar a nadie otra vez}
 {3421}{}{No voy a dejar que salgas de esta}
@@ -2452,9 +2452,9 @@
 #
 {3522}{}{}
 {3523}{}{¡Estoy MUY asustado!}
-{3524}{}{Éste es mi chica, ¡lucha un poquito!}
+{3524}{}{Ésta es mi chica, ¡lucha un poquito!}
 {3525}{}{¿Eso es todo lo que sabes hacer?}
-{3526}{}{¡No eres nada comparado conmigo!}
+{3526}{}{¡No eres nada comparada conmigo!}
 {3527}{}{Esto va a ser más fácil de lo que creía}
 #
 # target hit in head
@@ -2491,7 +2491,7 @@
 # target hit in right leg
 #
 {3547}{}{Me encanta el sonido de los huesos cuando crujen}
-{3548}{}{¡Oooh, te estás poniendo demasiada seria!}
+{3548}{}{¡Oooh, te estás poniendo demasiado seria!}
 {3549}{}{}
 #
 # target hit in left leg
@@ -2680,7 +2680,7 @@
 #
 # target hit in torso
 #
-{3737}{}{He visto a muchas novatas hacerlo mejor que tú...}
+{3737}{}{He visto a muchos novatos hacerlo mejor que tú...}
 {3738}{}{¡Auch!}
 {3739}{}{Tengo que acordarme de devolverte este dolor algún día}
 {3740}{}{¡Uf!}
@@ -2741,7 +2741,7 @@
 #
 # attacking
 #
-{3812}{}{¡Novato del submundo criminal!}
+{3812}{}{¡Novata del submundo criminal!}
 {3813}{}{No voy a incluirte en nuestra miseria}
 {3814}{}{¡No eres mejor que un animal!}
 {3815}{}{Será mejor que esta vez te quedes debajo}
@@ -2835,7 +2835,7 @@
 #
 {3912}{}{¡Por Adytum!}
 {3913}{}{¡Esto es lo que les hacemos a los animales!}
-{3914}{}{Bienvenido al infierno, mocosa}
+{3914}{}{Bienvenida al infierno, mocosa}
 {3915}{}{Será mejor que esta vez te quedes donde estás}
 {3916}{}{Nunca volverás a molestar a nadie}
 {3917}{}{¡No hay misericordia para las mocosas!}
@@ -3009,7 +3009,7 @@
 {4058}{}{¡Maldita sea!}
 {4059}{}{No... puedo... respirar...}
 {4060}{}{}
-{4061}{}{¡Asqueroso!}
+{4061}{}{¡Asquerosa!}
 
 # 32. Follower, Scout
 # I don't see anything... wait! Look at the firepower on that mother!
@@ -3250,7 +3250,7 @@
 # target being missed
 #
 {4322}{}{No puedo dejarte ganar}
-{4323}{}{Eres tan torpe como violento}
+{4323}{}{Eres tan torpe como violenta}
 {4324}{}{Sabemos cómo cuidarnos a nosotros mismos}
 {4325}{}{Ahora me toca a mí}
 {4326}{}{Este ha sido tu último error}
@@ -3745,7 +3745,7 @@
 #
 {4812}{}{¡Esto es por Adytum!}
 {4813}{}{¡Esto es lo que hacemos con los animales!}
-{4814}{}{Bienvenido al infierno, mocosa}
+{4814}{}{Bienvenida al infierno, mocosa}
 {4815}{}{Disfruta de tus dos últimos segundos de vida...}
 {4816}{}{Nunca volverás a molestar a nadie}
 {4817}{}{}
@@ -3819,7 +3819,7 @@
 {4858}{}{¡Cómo me duele, maldición!}
 {4859}{}{No... puedo... respirar...}
 {4860}{}{Eres una sádica hija de...}
-{4861}{}{Asqueroso...}
+{4861}{}{Asquerosa...}
 
 # 40. Ghoul, Coward
 # Maybe someone else should handle this
@@ -3856,7 +3856,7 @@
 #
 # target being missed (6)
 #
-{4922}{}{¡Estoy viva! ¡Viva!}
+{4922}{}{¡Estoy vivo! ¡Vivo!}
 {4923}{}{}
 {4924}{}{Tienes que apuntar un poquito más a la derecha}
 {4925}{}{}
@@ -3946,7 +3946,7 @@
 {5012}{}{}
 {5013}{}{¡Muere!}
 {5014}{}{¡Fuego y muerte!}
-{5015}{}{¡Novato!}
+{5015}{}{¡Novata!}
 {5016}{}{¡Fuego atómico!}
 {5017}{}{}
 {5018}{}{No deberías juntarte con nosotros}
@@ -4039,7 +4039,7 @@
 {5106}{}{}
 {5107}{}{}
 {5108}{}{¡A por la intrusa!}
-{5109}{}{¡Muerte al humana!}
+{5109}{}{¡Muerte a la humana!}
 {5110}{}{}
 {5111}{}{}
 #
@@ -4191,7 +4191,7 @@
 {5238}{}{¡Grrr!}
 {5239}{}{¡Te mataré por eso!}
 {5240}{}{¡No me harás daño cuando estés muerta!}
-{5241}{}{¡Tu debilucha ataque me da risa!}
+{5241}{}{¡Tu debilucho ataque me da risa!}
 {5242}{}{¡Grrr!}
 {5243}{}{¡Oh!}
 {5244}{}{¡Voy a darte un bañito!}
@@ -4858,7 +4858,7 @@
 {5913}{}{¡Muere y quédate así!}
 {5914}{}{¡Cae muerta!}
 {5915}{}{Novata}
-{5916}{}{¡Eres una cobarde!}
+{5916}{}{¡Eres una gallina!}
 {5917}{}{¡Espero que te duela!}
 {5918}{}{Nunca debiste mezclarte con nosotros}
 {5919}{}{¡Irás al Ardor!}
@@ -5167,7 +5167,7 @@
 {6216}{}{}
 {6217}{}{}
 {6218}{}{Veamos lo fuerte que eres...}
-{6219}{}{Mocoso}
+{6219}{}{Mocosa}
 {6220}{}{}
 {6221}{}{Vas a salir disparada de la patada que te voy a dar en el culo}
 #
@@ -5351,7 +5351,7 @@
 #
 {6406}{}{}
 {6407}{}{Carne fresca...}
-{6408}{}{Bienvenido a Ciudad Vertedero. ¡Bonito lugar para tu tumba!}
+{6408}{}{Bienvenida a Ciudad Vertedero. ¡Bonito lugar para tu tumba!}
 {6409}{}{¡Al ataque Kalaveras!}
 {6410}{}{¡Es hora de matar!}
 {6411}{}{}
@@ -5531,7 +5531,7 @@
 {6556}{}{¡Ooooooh, la ingle!}
 {6557}{}{¡Oooh! No está mal}
 {6558}{}{¡Oooh! Estás cavando tu tumba, tía}
-{6559}{}{¡Oooh! Estás más muerta que una albina en el Ardor}
+{6559}{}{¡Oooh! Estás más muerta que un albino en el Ardor}
 {6560}{}{¡Urp!}
 {6561}{}{¡Oh! ¡Te mataré por eso!}
 
@@ -5853,7 +5853,7 @@
 # moving in to attack
 #
 {6906}{}{¡Allá voy!}
-{6907}{}{¡Éste es mío!}
+{6907}{}{¡Ésta es mía!}
 {6908}{}{}
 {6909}{}{De nuevo en la brecha}
 {6910}{}{}
@@ -5954,10 +5954,10 @@
 # moving in to attack
 #
 {7006}{}{¡Allá voy!}
-{7007}{}{¡Este es mía!}
+{7007}{}{¡Esta es mía!}
 {7008}{}{Esto debería de ser rápido}
 {7009}{}{Una vez más en la brecha}
-{7010}{}{Neutralicemos a este alborotador}
+{7010}{}{Neutralicemos a esta alborotadora}
 {7011}{}{¡Ahí voy!}
 #
 # attacking
@@ -6136,7 +6136,7 @@
 #
 {7156}{}{¡Ooooooh, la ingle!}
 {7157}{}{}
-{7158}{}{Este chica está intentando sacarme de quicio}
+{7158}{}{Esta chica está intentando sacarme de quicio}
 {7159}{}{}
 {7160}{}{Hora de mantener a raya a esta tonta}
 {7161}{}{¡Otra artista de los golpes bajos no!}
@@ -6155,7 +6155,7 @@
 # moving in to attack
 #
 {7206}{}{¡Allá voy!}
-{7207}{}{¡Este es mía!}
+{7207}{}{¡Esta es mía!}
 {7208}{}{Voy a ocuparme de esta canalla}
 {7209}{}{Deja que te presente al dolor}
 {7210}{}{Pequeña bastarda insolente}
@@ -6234,7 +6234,7 @@
 #
 # target hit in groin
 #
-{7256}{}{Chica, los que juegan conmigo acaban muertas!}
+{7256}{}{Chica, los que juegan conmigo acaban muertos!}
 {7257}{}{}
 {7258}{}{Me he sentido mejor}
 {7259}{}{}
@@ -6348,7 +6348,7 @@
 #
 #  running away (6)
 #
-{7400}{}{Chica, ya has sido castigado. ¡Fuera de aquí!}
+{7400}{}{Chica, ya has sido castigada. ¡Fuera de aquí!}
 {7401}{}{No deberías resistirte a mí, niña. Trabajaremos en eso}
 {7402}{}{No voy a gastar más tiempo contigo}
 {7403}{}{¡Tengo mejores cosas que hacer que mancharme las manos contigo!}
@@ -6469,7 +6469,7 @@
 # attacking
 #
 {7512}{}{¡Este es tu castigo!}
-{7513}{}{¡Blasfemo!}
+{7513}{}{¡Blasfema!}
 {7514}{}{¡Sufre a los Niños!}
 {7515}{}{¡Muere, en nombre de la Llama Sagrada!}
 {7516}{}{Y ahora llegará tu noche}
@@ -6678,7 +6678,7 @@
 {7716}{}{}
 {7717}{}{Lo que sea}
 {7718}{}{¿Crees que tienes problemas? Piénsalo otra vez}
-{7719}{}{Mocoso}
+{7719}{}{Mocosa}
 {7720}{}{¡Voy a por ti!}
 {7721}{}{Quizá así aprendas un poco de respeto}
 #
@@ -6744,7 +6744,7 @@
 #
 {7756}{}{¡Ooooooh, la ingle!}
 {7757}{}{Por la mañana recordaré este golpe}
-{7758}{}{¡Novato!}
+{7758}{}{¡Novata!}
 {7759}{}{¡Arriba!}
 {7760}{}{¡Te lo estás tomando como algo personal!}
 {7761}{}{Maldita sea, me duele}
@@ -6771,7 +6771,7 @@
 # attacking (10)
 #
 {7812}{}{¡Toma esto!}
-{7813}{}{Esto es lo que hago con las mocosas y los perdedoras}
+{7813}{}{Esto es lo que hago con las mocosas y las perdedoras}
 {7814}{}{Voy a divertirme}
 {7815}{}{¡Esto te va a doler!}
 {7816}{}{Te has metido con el hombre equivocado}
@@ -6798,13 +6798,13 @@
 #
 # target hit in left arm
 #
-{7831}{}{Eres una asquerosa escorpión rad de...}
+{7831}{}{Eres un asqueroso escorpión rad de...}
 {7832}{}{¡Me has roto el brazo!}
 {7833}{}{¡Mi brazo, mi brazo!}
 #
 # target hit in right arm
 #
-{7834}{}{Eres una asquerosa escorpión rad de...}
+{7834}{}{Eres un asqueroso escorpión rad de...}
 {7835}{}{¡Me has roto el brazo!}
 {7836}{}{¡Mi brazo, mi brazo!}
 #
@@ -6914,7 +6914,7 @@
 {7938}{}{¡Uf! ¡Mis costillas!}
 {7939}{}{¡Ay! ¿Queeé eres, una merluza o qué?}
 {7940}{}{¡Ja! ¡Tengo magulladuras más grandes de otros trabajos!}
-{7941}{}{¡Uf! Todos las mocosas sois iguales...}
+{7941}{}{¡Uf! Todas las mocosas sois iguales...}
 {7942}{}{¡Gulp! Tengo... que respirar...}
 {7943}{}{¡Auch!}
 {7944}{}{¡Oh! Vete al infierno, mocosa!}
@@ -6973,7 +6973,7 @@
 #
 {8012}{}{¡Cabeza de escorpión rad!}
 {8013}{}{¡Voy a matarte!}
-{8014}{}{¡Perdedor mutante!}
+{8014}{}{¡Perdedora mutante!}
 {8015}{}{¡Arde, pequeña perdedora! ¡Arde, pequeña perdedora!}
 {8016}{}{¡Muérete, fea!}
 {8017}{}{¡Tu mamá era una rata apestosa!}
@@ -6986,7 +6986,7 @@
 #
 {8022}{}{¡Tu mami era una calienta braguetas!}
 {8023}{}{¡No puedes tocarme, cerebro de escorpión rad!}
-{8024}{}{¡Ni siquiera puedes vencer a una niña!}
+{8024}{}{¡Ni siquiera puedes vencer a un niño!}
 {8025}{}{¡Perdedora!}
 {8026}{}{¡No me has dado, cerebro de mosquito!}
 {8027}{}{¿Qué te pasa, Bebé del Ardor?}
@@ -7290,7 +7290,7 @@
 #
 # target being missed
 #
-{8409}{}{¡Perdedor!}
+{8409}{}{¡Perdedora!}
 {8410}{}{¡Inténtalo con más brío!}
 #
 # target hit in head
@@ -7433,7 +7433,7 @@
 {8618}{}{Esto no me agrada}
 {8619}{}{¡Pequeña rata rabiosa!}
 {8620}{}{Tengo que liquidarte}
-{8621}{}{Eres una tirana y un chivata}
+{8621}{}{Eres una tirana y una chivata}
 #
 # target being missed
 #
@@ -7519,7 +7519,7 @@
 {8706}{}{¡Que la lucha del honor comience!}
 {8707}{}{}
 {8708}{}{}
-{8709}{}{¡Este es mío!}
+{8709}{}{¡Esta es mía!}
 {8710}{}{¡Khans, al ataque!}
 {8711}{}{}
 #

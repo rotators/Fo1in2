@@ -50,7 +50,7 @@
 # Strength
 {200}{}{Fuerza física bruta. Una gran fuerza es buena para los personajes físicos. Modifica: puntos de salud, daño cuerpo a cuerpo y peso máximo.}
 # Perception
-{201}{}{La habilidad de ver, oír, saborear y descubrir cosas inusuales. Una gran percepción es importante para un tiradora certera. Modifica: modificadores de secuencia y de combate de alcance.}
+{201}{}{La habilidad de ver, oír, saborear y descubrir cosas inusuales. Una gran percepción es importante para una tiradora certera. Modifica: modificadores de secuencia y de combate de alcance.}
 # Endurance
 {202}{}{Vigor y aguante físico. Un personaje con gran resistencia sobrevivirá donde otros no. Modifica: resistencia al veneno y a la radiación, ritmo de curación y los puntos de salud adicionales por nivel.}
 # Charisma
@@ -98,7 +98,7 @@
 {229}{}{Resistencia al daño por PEM}
 {230}{}{Resistencia al daño por explosión}
 # Radiation Resistance
-{231}{}{La cantidad de radiación a las que estás expuesto se reduce por esta porcentaje. La resistencia a la radiación puede ser modificada por el tipo de armadura que lleves, y por fármacos antiradiación.}
+{231}{}{La cantidad de radiación a las que estás expuesta se reduce por esta porcentaje. La resistencia a la radiación puede ser modificada por el tipo de armadura que lleves, y por fármacos antiradiación.}
 # Poison Resistance
 {232}{}{Reduce el daño por envenenamiento en esta cantidad.}
 {233}{}{Edad}

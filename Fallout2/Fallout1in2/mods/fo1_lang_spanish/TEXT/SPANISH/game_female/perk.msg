@@ -87,7 +87,7 @@
 {181}{}{Naturaleza cauta}
 {182}{}{Comprensión}
 {183}{}{Experta en demoliciones}
-{184}{}{Jugador}
+{184}{}{Jugadora}
 {185}{}{Ganar Fuerza}
 {186}{}{Ganar Percepción}
 {187}{}{Ganar Resistencia}
@@ -153,7 +153,7 @@
 {1124}{}{La Exterminadora anda suelta! En el combate cuerpo a cuerpo, todos tus golpes se convertirán en impactos críticos, sembrando destrucción y muerte a tu alrededor.}
 {1125}{}{Has convertido las armas de fuego en un arte de infligir dolor. Con este extra, cualquier impacto con un arma a distancia se convertirá en un golpe crítico si además superas una tirada de Suerte.}
 {1126}{}{Si golpeas a alguien por la espalda mientras usas Sigilo, causarás el doble de daño con un ataque cuerpo a cuerpo. Es lo que tiene Muerte silenciosa.}
-{1127}{}{Cada nivel de Chico Acción te dará un PA adicional para gastar en cada turno de combate. Puedes utilizar estos PA genéricos en cualquier tarea.}
+{1127}{}{Cada nivel de Chica Acción te dará un PA adicional para gastar en cada turno de combate. Puedes utilizar estos PA genéricos en cualquier tarea.}
 {1128}{}{Bloqueo mental es la habilidad para aislar mentalmente cualquier interferencia exterior. Debes haber aprendido esto de un gurú moribundo, o quizás en una noche de copas.}
 {1129}{}{Por cada nivel de este extra ganas 4 puntos de salud adicionales. Puede que no sea mucho, pero toda ayuda siempre viene bien.}
 {1130}{}{Si tienes este extra es menos probable que te hieran en combate. Cada nivel añade +5% a tu Clase de Armadura, además del modificador a la CA de la armadura que lleves.}

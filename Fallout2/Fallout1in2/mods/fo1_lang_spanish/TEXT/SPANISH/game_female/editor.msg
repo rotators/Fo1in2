@@ -114,7 +114,7 @@
 # Damage info texts
 #
 # Poisoned
-{400}{}{Tu personaje ha sido envenenada. El veneno te causará daño durante un tiempo, hasta que te cures o abandone tu organismo.}
+{400}{}{Tu personaje ha sido envenenado. El veneno te causará daño durante un tiempo, hasta que te cures o abandone tu organismo.}
 # Radiation
 {401}{}{Tu personaje está muy irradiado. Cuanta más radiación, más mortal será el efecto.}
 # Eye Damage
@@ -238,7 +238,7 @@
 #
 {1000}{}{Reputación (General) }
 {1001}{}{Berserker}
-{1002}{}{Campeón}
+{1002}{}{Campeona}
 {1003}{}{Asesina de niños}
 {1004}{}{Adicción a la Nuka-Cola}
 {1005}{}{Adicción a los Musculeína}
@@ -266,8 +266,8 @@
 #
 # Karma description strings
 #
-{1100}{}{Esta valor representa tu reputación general. Cuanto más alto sea el número, más conocido y respetado serás. Si es negativa, serás odiado por algunos debido a tus malvadas acciones.}
-{1101}{}{Has matado a un gran número de personas. Por lo general, no es algo muy bueno por lo que ser conocido. Sin embargo, agradarás más a los que van por el mal camino.}
+{1100}{}{Esta valor representa tu reputación general. Cuanto más alto sea el número, más conocida y respetada serás. Si es negativa, serás odiada por algunos debido a tus malvadas acciones.}
+{1101}{}{Has matado a un gran número de personas. Por lo general, no es algo muy bueno por lo que ser conocida. Sin embargo, agradarás más a los que van por el mal camino.}
 {1102}{}{Tus acciones te han revelado como la campeona de la gente. Tu lucha contra el mal y la villanía es bien conocida por todos. La gente honrada te respetará más.}
 {1103}{}{Has matado niños, la juventud del yermo. Se considera un acto horrible. Tú, persona mala, malísima.}
 {1104}{}{Te encanta la Nuka-Cola, el refresco del mundo post-nuclear.}
@@ -280,7 +280,7 @@
 {1111}{}{Trágicamente, eres adicta al Garnering. Estás constantemente buscando nuevas cartas.}
 {1112}{}{TEMPORAL - ¿Qué es esto?}
 {1113}{}{Sabes de sexo. Sabes de juegos previos. Sabes cómo complacer a alguien y dejarlo con ganas de más.}
-{1114}{}{Eres el campeón de los pesos pesados del norte de California. Te has ganado fama, respeto, el amor de miles... y un bonus a tu resistencia y habilidad sin armas.}
+{1114}{}{Eres la campeona de los pesos pesados del norte de California. Te has ganado fama, respeto, el amor de miles... y un bonus a tu resistencia y habilidad sin armas.}
 {1115}{}{Seamos honestos: Te tirarías a cualquier cosa que camine a dos patas. Y a veces, ni eso te echaría atrás.}
 {1116}{}{"Están muertos, no les importará" se ha convertido en tu lema. Excavar los restos de los demás es algo más que un hobby para ti.}
 {1117}{}{Eres una mafiosa de la Familia Salvatore. Eres conocida, respetada, y te sientan genial los sombreros.}
@@ -291,7 +291,7 @@
 {1122}{}{Eres una mafiosa de la Familia Bishop. Eres conocida, respetada, y te sientan genial los sombreros.}
 {1123}{}{Eres una mafiosa de la Familia Mordino. Eres conocida, respetada, y te sientan genial los sombreros.}
 {1124}{}{Eres una mafiosa de la Familia Wright. Eres conocida, respetada, y te sientan genial los sombreros.}
-{1125}{}{Tu esposa ya no está contigo. Espero que estés contento.}
+{1125}{}{Tu pareja ya no está contigo. Espero que estés contenta.}
 
 #
 # Town reputations
@@ -308,7 +308,7 @@
 {2101}{}{En esta zona, la gente te saluda allá donde vayas. Todo el mundo ha oído hablar de ti, y les ha gustado lo que han oído.}
 {2102}{}{Aunque no te reciban con los brazos abiertos, la mayoría de la gente al menos te saluda con un gesto cuando os cruzáis. Encajas tan bien como cualquiera.}
 {2103}{}{Aunque suelen desconfiar de los desconocidos, la gente de la zona todavía no se ha formado una opinión sobre ti.}
-{2104}{}{Aquí no eres más que un forastera. Seguro que andas tramando algo.}
+{2104}{}{Aquí no eres más que una forastera. Seguro que andas tramando algo.}
 {2105}{}{Has dado prueba a la gente de esta zona de que su desconfianza inicial estaba justificada. La gente te mira y se susurran los unos a los otros cuando te ven llegar. Saben que eres mala gente.}
 {2106}{}{Te miran fijamente y murmuran. Algunos cruzan la calle para evitar pasar cerca de ti, mientras que otros escupen y apartan la mirada cuando te acercas. Todo el mundo sabe que eres una de las peores cosas que se han arrastrado jamás hasta esta zona.}
 
@@ -335,7 +335,7 @@
 # Karma section descriptions.
 #
 {4100}{}{Representa tu reputación en un lugar concreto.}
-{4101}{}{Cosas a las que te has vuelto adicto.}
+{4101}{}{Cosas a las que te has vuelto adicta.}
 
 #
 # Special Demo version only text
