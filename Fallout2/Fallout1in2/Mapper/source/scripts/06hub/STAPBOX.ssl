@@ -26,9 +26,6 @@ procedure map_enter_p_proc;
 
 import variable Staple_Box_Ptr;
 
-variable Items_List;
-variable Item;
-
 procedure start begin
    Staple_Box_Ptr := self_obj;
 end
@@ -38,6 +35,7 @@ procedure use_p_proc begin
 end
 
 procedure map_enter_p_proc begin
+   variable Items_List, Item, Count;
    Staple_Box_Ptr := self_obj;
 
    if (obj_is_open(self_obj)) then begin
@@ -45,14 +43,6 @@ procedure map_enter_p_proc begin
    end
 
    if (is_loading_game == false) then begin
-      // Mrs. Stapleton always restocks all books:
-      Items_List := [ PID_BIG_BOOK_OF_SCIENCE, PID_DEANS_ELECTRONICS, PID_FIRST_AID_BOOK, PID_SCOUT_HANDBOOK, PID_GUNS_AND_BULLETS ];
-      foreach (Item in Items_List) begin
-         while (self_item_count(Item) < 5) do begin
-            add_obj_to_inven(self_obj, create_object(Item, 0, 0));
-         end
-      end
-
       // Restock money:
       if fo1in2_merch_restock_enabled then begin
          if (unsigned_int_compare(local_var(LVAR_RESTOCK_TIME), game_time) < 0) then begin
@@ -64,6 +54,15 @@ procedure map_enter_p_proc begin
       end
       else begin
          self_caps_adjust(500 - self_caps);
+      end
+
+      // Mrs. Stapleton always restocks all books:
+      Items_List := [ PID_BIG_BOOK_OF_SCIENCE, PID_DEANS_ELECTRONICS, PID_FIRST_AID_BOOK, PID_SCOUT_HANDBOOK, PID_GUNS_AND_BULLETS ];
+      foreach (Item in Items_List) begin
+         Count := self_item_count(Item);
+         if (Count < 5) then begin
+            add_mult_objs_to_inven(self_obj, create_object(Item, 0, 0), 5 - Count);
+         end
       end
    end
 
