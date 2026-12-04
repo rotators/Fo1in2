@@ -4036,8 +4036,8 @@
 #define RESERVED_FOR_FALLOUT_FIXT               (4894)
 #define RESERVED_FOR_FALLOUT_FIXT               (4895)
 #define RESERVED_FOR_FALLOUT_FIXT               (4896)
-#define RESERVED_FOR_FALLOUT_FIXT               (4897)
 */
+#define GVAR_ENABLE_FO2_MERCHANT_RESTOCK_WIPE   (4897)
 #define GVAR_INVASION_DELAYED                   (4898)
 #define GVAR_TANDI_KIDNAPPED_DEAD               (4899)
 #define GVAR_ENABLE_AUTO_PUSH                   (4900)

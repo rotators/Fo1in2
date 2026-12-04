@@ -27,6 +27,7 @@
 #define fo1in2_mr_handy_enabled         (global_var(GVAR_ENABLE_MR_HANDY_HIRELING) > 0)
 #define fo1in2_eyebot_enabled           (global_var(GVAR_ENABLE_EYEBOT_HIRELING) > 0)
 #define fo1in2_merch_restock_enabled    (global_var(GVAR_ENABLE_FO2_MERCHANT_RESTOCK) > 0)
+#define fo1in2_merch_wipe_enabled       (global_var(GVAR_ENABLE_FO2_MERCHANT_RESTOCK_WIPE) > 0)
 #define fo1in2_satellite_loc_disabled   (global_var(GVAR_ENABLE_SATELLITE_LOCATIONS) == 0)
 #define fo1in2_unlimited_hpa_enabled    (global_var(GVAR_ENABLE_UNLIMITED_HPA) > 0)
 #define fo1in2_maltese_singer_enabled   (global_var(GVAR_ENABLE_MALTESE_SINGER) > 0)
@@ -518,17 +519,17 @@ variable COC_TRESPASSING;
    end
 
 procedure flee_dude begin
-    variable LVar0 := 0;
-    variable LVar1 := 0;
-    variable LVar2 := 0;
-    while(LVar1 < 5) do begin
-        if (tile_distance(tile_num(dude_obj), tile_num_in_direction(tile_num(self_obj), LVar1, 3)) > LVar2) then begin
-            LVar0 := tile_num_in_direction(tile_num(self_obj), LVar1, 3);
-            LVar2 := tile_distance(tile_num(dude_obj), LVar0);
-        end
-        LVar1 := LVar1 + 1;
-    end
-    animate_move_obj_to_tile(self_obj, LVar0, 1);
+   variable LVar0 := 0;
+   variable LVar1 := 0;
+   variable LVar2 := 0;
+   while (LVar1 < 5) do begin
+      if (tile_distance(tile_num(dude_obj), tile_num_in_direction(tile_num(self_obj), LVar1, 3)) > LVar2) then begin
+         LVar0 := tile_num_in_direction(tile_num(self_obj), LVar1, 3);
+         LVar2 := tile_distance(tile_num(dude_obj), LVar0);
+      end
+      LVar1 := LVar1 + 1;
+   end
+   animate_move_obj_to_tile(self_obj, LVar0, 1);
 end
 
 variable knock_down_sound;
@@ -632,6 +633,73 @@ variable merch_slot_armor_flags;
       debug("Merchant " + obj_name(self_obj) + " is restocking money! Next restock in " + (RESTOCK_TIME - GAME_TIME_IN_DAYS + 1) + " day(s)."); \
    end                                                   \
    self_caps_adjust(local_var(LVAR_Caps_Amount))
+
+
+// Wipe merchant inventories before restock (from FO2 UPU)
+// call before restock
+procedure move_quest_items begin
+   if not(fo1in2_merch_wipe_enabled) then return 0;
+   if (map_first_run) then return 0;
+   variable tmp_box := create_object(PID_FOOTLOCKER_CLEAN_LEFT, 5, 0);
+   variable pid;
+   variable pids := [
+      PID_WATER_CHIP,
+      PID_DOG_TAGS,
+      PID_ELECTRONIC_BUG,
+      PID_RED_PASS_KEY,
+      PID_BLUE_PASS_KEY,
+      PID_PUMP_PARTS,
+      PID_GOLD_LOCKET,
+      PID_TAPE_RECORDER,
+      PID_NUKE_KEY,
+      PID_URN,
+      PID_TANGLERS_HAND,
+      PID_PSYCHIC_NULLIFIER,
+      PID_ACCESS_CARD,
+      PID_BLACK_COC_BADGE,
+      PID_RED_COC_BADGE,
+      PID_BARTER_TANDI,
+      PID_SECURITY_CARD,
+      PID_TOGGLE_SWITCH,
+      PID_YELLOW_PASS_KEY,
+      PID_MOTIVATOR,
+      PID_GECK,
+      PID_MOTO_KEY,
+      PID_FARM_PARTS,
+      // Fo1 Holodisks
+      PID_BOS_HOLODISK,
+      PID_FEV_HOLODISK,
+      PID_SECURITY_HOLODISK,
+      PID_ALPHA_EXPERIMENT_HOLODISK,
+      PID_DELTA_EXPERIMENT_HOLODISK,
+      PID_VREE_HOLODISK,
+      PID_BOS_HONOR_HOLODISK,
+      PID_MUTANT_TRANSMISSION_HOLODISK,
+      PID_BOS_HISTORY_HOLODISK,
+      PID_MAXON_HISTORY_HOLODISK,
+      PID_VAULT_RECORDS_HOLODISK,
+      PID_MBASE_SEC_CODE,
+      PID_REGULATOR_HOLODISK
+   ];
+   foreach (pid in pids) begin
+      if (obj_is_carrying_obj_pid(self_obj, pid) > 0) then begin
+         variable special_item := obj_carrying_pid_obj(self_obj, pid);
+         rm_obj_from_inven(self_obj, special_item);
+         add_obj_to_inven(tmp_box, special_item);
+      end
+   end
+   variable trash_box := create_object(PID_FOOTLOCKER_CLEAN_LEFT, 0, 0);
+   move_obj_inven_to_obj(self_obj, trash_box);
+   destroy_object(trash_box);
+   return tmp_box;
+end
+
+// call after restock
+procedure restore_critical_items(variable tmp_box) begin
+   if (tmp_box == 0) then return;
+   move_obj_inven_to_obj(tmp_box, self_obj);
+   destroy_object(tmp_box);
+end
 
 
 // Use objects - kinda deprecated?

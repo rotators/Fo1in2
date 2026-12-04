@@ -18,8 +18,6 @@
 #include "..\headers\party.h"
 //#include "..\headers\reaction.h"
 
-#include "..\headers\fo1.h"
-
 // script.h: Script Procedure Types //
 #define no_proc           (0)
 #define start_proc        (1)
@@ -906,7 +904,7 @@ end
 
 #endif
 
-
+#include "..\headers\fo1.h"
 
 /*
 // this will debug messages if there are characters that violation the anti-barter act of 1998
