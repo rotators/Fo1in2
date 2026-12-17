@@ -271,7 +271,7 @@ __NOTE:__ You can't remove and/or destroy this object during the hookscript (gam
 ```
 Critter arg0 - The target
 Critter arg1 - The user
-int     arg2 - The object used
+Obj     arg2 - The object used
 
 int     ret0 - Overrides hard-coded handler and selects what should happen with the item (0 - place it back, 1 - remove it, -1 - use engine handler)
 ```
