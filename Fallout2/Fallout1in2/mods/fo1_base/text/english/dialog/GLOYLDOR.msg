@@ -6,7 +6,7 @@
 {105}{}{The door is locked.}
 {106}{}{Authorization granted. Now disarming electric field.}
 {107}{}{You are not authorized to enter this room.}
-{108}{}{This item does not effect the security systems.}
+{108}{}{This item does not affect the security systems.}
 {109}{}{You pick the lock on the security door.}
 {110}{}{There seems to be some type of security measure on this door.}
 {111}{}{You failed to pick the lock on the door.}

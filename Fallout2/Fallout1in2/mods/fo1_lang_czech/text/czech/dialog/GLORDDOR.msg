@@ -1,27 +1,10 @@
 {100}{}{Rám tìchto dveøí nese zbytky èerveného nátìru.}
 {101}{}{Dostal jsi od dveøí slabou elektrickou ránu a utrpìl jsi jeden bod poškození.}
 {102}{}{Dostal jsi od dveøí silnou elektrickou ránu. Byl jsi zranìn za }
-{103}{}{ hit bodù.}
-{104}{}{Dokázal jsi dveøe otevøít.}
-{105}{}{Dveøe jsou zamèené.}
-{106}{}{Povolení akceptováno. Vypínám elektrické pole.}
-{107}{}{Nemáš povolení ke vstupu do této místnosti.}
-{108}{}{Tato vìc nemá na bezpeènostní systémy ádnı vliv.}
-{109}{}{Odemkl jsi zámek na bezpeènostních dveøích.}
 {110}{}{Zdá se, e na dveøích je nìjaké bezpeènostní opatøení.}
-{111}{}{Nepodaøilo se ti odemknout zámek na dveøích.}
-{112}{}{Tato dovednost je tady k nièemu.}
 
 {113}{}{Odstranil jsi ochranné elektrické pole na dveøích.}
-{114}{}{Zesílil jsi elektrické pole na dveøích.}
-{115}{}{Neodstranil jsi ochranné elektrické pole na dveøích.}
-{116}{}{Odemkl jsi zámek bez spuštìní bezpeènostního systému.}
 {117}{}{Nepodaøilo se ti odemknout zámek a utrpìl jsi silnou ránu od bezpeènostního systému.}
-{118}{}{Nepodaøilo se ti odemknout zámek a utrpìl jsi ránu od bezpeènostního systému.}
-{119}{}{Dostal jsi ránu a ztratil koncentraci pøi otevírání zámku.}
-{120}{}{Dostal jsi poøádnou ránu a ztratil koncentraci pøi otevírání zámku.}
-{121}{}{Naprosto jsi podìlal otevírání zámku a znièil jsi paklíèe.}
-{122}{}{Nepovedlo se ti otevøít zámek.}
 {123}{}{Vidíš masivní, zrezlé dveøe.}
 
 {124}{}{Vidíš odemèené dveøe se lutou barvou.}
@@ -30,7 +13,7 @@
 {127}{}{Vidíš odemèené dveøe s vysokonapìovım bezpeènostním systémem v provozu.}
 {128}{}{Vidíš dveøe se lutım nátìrem.}
 {129}{}{Vidíš dveøe se lutım nátìrem.}
-{130}{}{Vidíš dveøe s pohyblivım èervenım polem pøed sebou.}
+{130}{}{Vidíš dveøe s pohyblivım lutım polem pøed sebou.}
 {131}{}{Vidíš dveøe s vysokonapìovım bezpeènostním systémem v provozu.}
 {132}{}{Vidíš zamèené dveøe se lutım nátìrem.}
 {133}{}{Vidíš zamèené dveøe se lutım nátìrem.}
@@ -41,17 +24,8 @@
 {138}{}{Zámek na tìchto dveøích asi vyaduje speciální klíè. Navíc sis pøed nimi všiml mihotavého lutého silového pole.}
 {139}{}{Zámek na tìchto dveøích asi vyaduje speciální lutı klíè. Navíc jsi na dveøích zpozoroval vysokonapìovı bezpeènostní systém.}
 
-{140}{}{Vidíš odemèené dveøe.}
-{141}{}{Vidíš odemèené dveøe.}
-{142}{}{Vidíš odemèené dveøe s pohyblivım polem pøed sebou.}
 {143}{}{Vidíš odemèené dveøe s vysokonapìovım bezpeènostním systémem v provozu.}
-{144}{}{Vidíš dveøe.}
-{145}{}{Vidíš dveøe.}
-{146}{}{Vidíš dveøe s pohyblivım polem pøed sebou.}
 {147}{}{Vidíš dveøe s vysokonapìovım bezpeènostním systémem v provozu.}
-{148}{}{Vidíš zamèené dveøe.}
-{149}{}{Vidíš zamèené dveøe.}
-{150}{}{Vidíš zamèené dveøe s pohyblivım polem pøed sebou.}
 {151}{}{Vidíš zamèené dveøe s vysokonapìovım bezpeènostním systémem v provozu.}
 {152}{}{Zámek na tìchto dveøích asi vyaduje speciální klíè.}
 {153}{}{Zámek na tìchto dveøích asi vyaduje speciální klíè.}
@@ -97,8 +71,6 @@
 {190}{}{Vidíš luté dveøe s vysokonapìovım bezpeènostním systémem v provozu.}
 {191}{}{Vidíš luté dveøe s vysokonapìovım bezpeènostním systémem v provozu. Zajímalo by tì, zda je tu klíè na jeho pøekonání.}
 
-{192}{}{Vidíš dveøe.}
-{193}{}{Vidíš dveøe s pohyblivım polem pøed sebou.}
 {194}{}{Vidíš dveøe s vysokonapìovım bezpeènostním systémem v provozu.}
 {195}{}{Vidíš dveøe s vysokonapìovım bezpeènostním systémem v provozu. Zajímalo by tì, zda je tu klíè na jeho pøekonání.}
 
@@ -112,5 +84,4 @@
 {202}{}{Vidíš èervené dveøe s vysokonapìovım bezpeènostním systémem v provozu.}
 {203}{}{Vidíš èervené dveøe s vysokonapìovım bezpeènostním systémem v provozu. Zajímalo by tì, zda je tu klíè na jeho pøekonání.}
 
-{204}{}{Na dveøích jsi si všimnul pasti.}
 {205}{}{Vıtah nefunguje. Zdá se, e potøebuje napájení.}

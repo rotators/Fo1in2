@@ -50,7 +50,9 @@ variable Locks;
 variable Traps;
 variable Per;
 
+// Each door has its own colour descriptions. Common messages live in GLOYLDOR.msg.
 #define self_mstr(x)                message_str(SCRIPTNAME, x)
+#define shared_mstr(x)              message_str(SCRIPT_GLOYLDOR, x)
 
 #define DOOR_YELLOW          (0)
 #define DOOR_RED             (1)
@@ -75,13 +77,13 @@ procedure use_p_proc begin
    end
    else if glow_power_offline then begin
       script_overrides;
-      display_msg(message_str(SCRIPT_GLOYLDOR, 205));
+      display_msg(shared_mstr(205));
    end
    else begin
       if (local_var(LVAR_Trap_Detected) == 0) then begin
          if (is_success(LVar0)) then begin
             script_overrides;
-            display_msg(self_mstr(204));
+            display_msg(shared_mstr(204));
             reg_anim_clear(source_obj);
          end
          else begin
@@ -99,7 +101,7 @@ procedure use_p_proc begin
       end
       else if (local_var(LVAR_Door_Status) == LOCKED) then begin
          script_overrides;
-         display_msg(self_mstr(105));
+         display_msg(shared_mstr(105));
       end
    end
 end
@@ -131,7 +133,7 @@ procedure use_obj_on_p_proc begin
          if (local_var(LVAR_Trap_Detected) == 0) then begin
             Skill := roll_vs_skill(source_obj, SKILL_TRAPS, -20);
             if (is_success(Skill)) then begin
-               display_msg(self_mstr(204));
+               display_msg(shared_mstr(204));
                reg_anim_clear(source_obj);
             end
             else begin
@@ -148,18 +150,18 @@ procedure use_obj_on_p_proc begin
             if (is_success(Skill)) then begin
                obj_unlock(self_obj);
                set_local_var(LVAR_Door_Status, UNLOCKED);
-               display_msg(self_mstr(109));
+               display_msg(shared_mstr(109));
                give_xp(EXP_LOCKPICK_NEG_30);
             end
             else if (is_critical(Skill)) then begin
-               display_msg(self_mstr(121));
+               display_msg(shared_mstr(121));
                jam_lock(self_obj);
                display_msg(message_str(SCRIPT_DOOR, 110));
                rm_obj_from_inven(source_obj, obj_being_used_with);
                destroy_object(obj_being_used_with);
             end
             else begin
-               display_msg(self_mstr(122));
+               display_msg(shared_mstr(122));
             end
          end
       end
@@ -168,24 +170,24 @@ procedure use_obj_on_p_proc begin
          set_local_var(LVAR_Trap_Detected, 1);
          obj_unlock(self_obj);
          set_local_var(LVAR_Door_Status, UNLOCKED);
-         display_msg(self_mstr(106));
+         display_msg(shared_mstr(106));
          play_sfx_doorcard;
       end
       else if KEYCARD_WRONG then begin
          script_overrides;
-         display_msg(message_str(SCRIPT_GLOBLDOR, 107));
+         display_msg(shared_mstr(107));
          play_sfx_doorfail;
       end
       else begin
          script_overrides;
-         display_msg(message_str(SCRIPT_GLOBLDOR, 108));
+         display_msg(shared_mstr(108));
       end
    end
 end
 
 procedure look_at_p_proc begin
    script_overrides;
-   display_msg(self_mstr(123));
+   display_msg(shared_mstr(123));
 end
 
 procedure description_p_proc begin
@@ -203,7 +205,7 @@ procedure description_p_proc begin
       call Display_Locked;
    end
    else begin
-      display_msg(self_mstr(123));
+      display_msg(shared_mstr(123));
    end
 end
 
@@ -249,9 +251,9 @@ procedure Trapped_And_Locked begin
       end
       else begin
          if (is_critical(LVar0)) then begin
-            display_msg(self_mstr(114));
+            display_msg(shared_mstr(114));
             jam_lock(self_obj);
-            display_msg(self_mstr(110));
+            display_msg(shared_mstr(110));
             if (local_var(0) == 0) then begin
                set_local_var(0, 4);
             end
@@ -262,7 +264,7 @@ procedure Trapped_And_Locked begin
          end
          else begin
             set_local_var(0, local_var(0) + 1);
-            display_msg(self_mstr(115));
+            display_msg(shared_mstr(115));
             call Damage_Dude;
          end
       end
@@ -275,26 +277,26 @@ procedure Trapped_And_Locked begin
          if (is_success(LVar0)) then begin
             obj_unlock(self_obj);
             set_local_var(LVAR_Door_Status, UNLOCKED);
-            display_msg(self_mstr(116));
+            display_msg(shared_mstr(116));
             give_xp(EXP_LOCKPICK_NEG_30);
          end
          else begin
             if (is_critical(LVar0)) then begin
                set_local_var(0, local_var(0) + 2);
-               display_msg(self_mstr(117));
+               display_msg(shared_mstr(117));
                jam_lock(self_obj);
-               display_msg(self_mstr(110));
+               display_msg(shared_mstr(110));
                call Damage_Dude;
             end
             else begin
                set_local_var(0, local_var(0) + 1);
-               display_msg(self_mstr(118));
+               display_msg(shared_mstr(118));
                call Damage_Dude;
             end
          end
       end
       else if (is_critical(LVar1)) then begin
-         display_msg(self_mstr(120));
+         display_msg(shared_mstr(120));
          if (local_var(0) == 0) then begin
             set_local_var(0, 4);
          end
@@ -305,7 +307,7 @@ procedure Trapped_And_Locked begin
       end
       else begin
          set_local_var(0, local_var(0) + 1);
-         display_msg(self_mstr(119));
+         display_msg(shared_mstr(119));
          call Damage_Dude;
       end
    end
@@ -320,26 +322,26 @@ procedure Locked_Door begin
          obj_unlock(self_obj);
          set_local_var(LVAR_Door_Status, UNLOCKED);
          if source_is_dude then
-            display_msg(self_mstr(116));
+            display_msg(shared_mstr(116));
          else
-            display_msg(obj_name(source_obj) + self_mstr(400));
+            display_msg(obj_name(source_obj) + shared_mstr(400));
          give_xp(EXP_LOCKPICK_NEG_30);
       end
       else begin
          if (is_critical(LVar0)) then begin
             if source_is_dude then
-               display_msg(self_mstr(111));
+               display_msg(shared_mstr(111));
             else
-               display_msg(obj_name(source_obj) + self_mstr(401));
+               display_msg(obj_name(source_obj) + shared_mstr(401));
             jam_lock(self_obj);
-            display_msg(self_mstr(110));
+            display_msg(shared_mstr(110));
             game_time_advance(game_ticks(600));
          end
          else begin
             if source_is_dude then
-               display_msg(self_mstr(122));
+               display_msg(shared_mstr(122));
             else
-               display_msg(obj_name(source_obj) + self_mstr(402));
+               display_msg(obj_name(source_obj) + shared_mstr(402));
          end
       end
    end
@@ -357,7 +359,7 @@ procedure Trapped_Door begin
       end
       else begin
          if (is_critical(LVar0)) then begin
-            display_msg(self_mstr(114));
+            display_msg(shared_mstr(114));
             if (local_var(0) == 0) then begin
                set_local_var(0, 4);
             end
@@ -368,7 +370,7 @@ procedure Trapped_Door begin
          end
          else begin
             set_local_var(0, local_var(0) + 1);
-            display_msg(self_mstr(115));
+            display_msg(shared_mstr(115));
             call Damage_Dude;
          end
       end
@@ -378,10 +380,10 @@ end
 procedure Damage_Dude begin
    critter_dmg(source_obj, local_var(0), 4 bwor 256);
    if (local_var(0) == 1) then begin
-      display_msg(self_mstr(101));
+      display_msg(shared_mstr(101));
    end
    else begin
-      display_msg(self_mstr(102) + local_var(0) + self_mstr(103));
+      display_msg(shared_mstr(102) + local_var(0) + shared_mstr(103));
    end
 end
 
@@ -475,7 +477,7 @@ procedure Display_Armed_And_Locked begin
             display_msg(self_mstr(126));
          end
          else begin
-            display_msg(self_mstr(127));
+            display_msg(shared_mstr(127));
          end
       end
       else if (Locks == 1) then begin
@@ -489,7 +491,7 @@ procedure Display_Armed_And_Locked begin
             display_msg(self_mstr(130));
          end
          else begin
-            display_msg(self_mstr(131));
+            display_msg(shared_mstr(131));
          end
       end
       else if (Locks == 2) then begin
@@ -503,7 +505,7 @@ procedure Display_Armed_And_Locked begin
             display_msg(self_mstr(134));
          end
          else begin
-            display_msg(self_mstr(135));
+            display_msg(shared_mstr(135));
          end
       end
       else begin
@@ -524,58 +526,58 @@ procedure Display_Armed_And_Locked begin
    else if (Per == 1) then begin
       if (Locks == 0) then begin
          if (Traps == 0) then begin
-            display_msg(self_mstr(140));
+            display_msg(shared_mstr(140));
          end
          else if (Traps == 1) then begin
-            display_msg(self_mstr(141));
+            display_msg(shared_mstr(141));
          end
          else if (Traps == 2) then begin
-            display_msg(self_mstr(142));
+            display_msg(shared_mstr(142));
          end
          else begin
-            display_msg(self_mstr(143));
+            display_msg(shared_mstr(143));
          end
       end
       else if (Locks == 1) then begin
          if (Traps == 0) then begin
-            display_msg(self_mstr(144));
+            display_msg(shared_mstr(144));
          end
          else if (Traps == 1) then begin
-            display_msg(self_mstr(145));
+            display_msg(shared_mstr(145));
          end
          else if (Traps == 2) then begin
-            display_msg(self_mstr(146));
+            display_msg(shared_mstr(146));
          end
          else begin
-            display_msg(self_mstr(147));
+            display_msg(shared_mstr(147));
          end
       end
       else if (Locks == 2) then begin
          if (Traps == 0) then begin
-            display_msg(self_mstr(148));
+            display_msg(shared_mstr(148));
          end
          else if (Traps == 1) then begin
-            display_msg(self_mstr(149));
+            display_msg(shared_mstr(149));
          end
          else if (Traps == 2) then begin
-            display_msg(self_mstr(150));
+            display_msg(shared_mstr(150));
          end
          else begin
-            display_msg(self_mstr(151));
+            display_msg(shared_mstr(151));
          end
       end
       else begin
          if (Traps == 0) then begin
-            display_msg(self_mstr(152));
+            display_msg(shared_mstr(152));
          end
          else if (Traps == 1) then begin
-            display_msg(self_mstr(153));
+            display_msg(shared_mstr(153));
          end
          else if (Traps == 2) then begin
-            display_msg(self_mstr(154));
+            display_msg(shared_mstr(154));
          end
          else begin
-            display_msg(self_mstr(155));
+            display_msg(shared_mstr(155));
          end
       end
    end
@@ -591,7 +593,7 @@ procedure Display_Armed_And_Locked begin
             display_msg(self_mstr(158));
          end
          else begin
-            display_msg(self_mstr(159));
+            display_msg(shared_mstr(159));
          end
       end
       else if (Locks == 1) then begin
@@ -605,7 +607,7 @@ procedure Display_Armed_And_Locked begin
             display_msg(self_mstr(162));
          end
          else begin
-            display_msg(self_mstr(163));
+            display_msg(shared_mstr(163));
          end
       end
       else if (Locks == 2) then begin
@@ -619,7 +621,7 @@ procedure Display_Armed_And_Locked begin
             display_msg(self_mstr(166));
          end
          else begin
-            display_msg(self_mstr(167));
+            display_msg(shared_mstr(167));
          end
       end
       else begin
@@ -633,7 +635,7 @@ procedure Display_Armed_And_Locked begin
             display_msg(self_mstr(170));
          end
          else begin
-            display_msg(self_mstr(171));
+            display_msg(shared_mstr(171));
          end
       end
    end
@@ -649,7 +651,7 @@ procedure Display_Armed_And_Locked begin
             display_msg(self_mstr(174));
          end
          else begin
-            display_msg(self_mstr(175));
+            display_msg(shared_mstr(175));
          end
       end
       else if (Locks == 1) then begin
@@ -663,7 +665,7 @@ procedure Display_Armed_And_Locked begin
             display_msg(self_mstr(178));
          end
          else begin
-            display_msg(self_mstr(179));
+            display_msg(shared_mstr(179));
          end
       end
       else if (Locks == 2) then begin
@@ -677,7 +679,7 @@ procedure Display_Armed_And_Locked begin
             display_msg(self_mstr(182));
          end
          else begin
-            display_msg(self_mstr(183));
+            display_msg(shared_mstr(183));
          end
       end
       else begin
@@ -714,16 +716,16 @@ procedure Display_Locked begin
    end
    else if (Per == 1) then begin
       if (Locks == 0) then begin
-         display_msg(self_mstr(140));
+         display_msg(shared_mstr(140));
       end
       else if (Locks == 1) then begin
-         display_msg(self_mstr(144));
+         display_msg(shared_mstr(144));
       end
       else if (Locks == 2) then begin
-         display_msg(self_mstr(148));
+         display_msg(shared_mstr(148));
       end
       else begin
-         display_msg(self_mstr(152));
+         display_msg(shared_mstr(152));
       end
    end
    else if (Per == 2) then begin
@@ -773,16 +775,16 @@ procedure Display_Trapped begin
    end
    else if (Per == 1) then begin
       if (Traps == 0) then begin
-         display_msg(self_mstr(192));
+         display_msg(shared_mstr(192));
       end
       else if (Traps == 1) then begin
-         display_msg(self_mstr(193));
+         display_msg(shared_mstr(193));
       end
       else if (Traps == 2) then begin
-         display_msg(self_mstr(194));
+         display_msg(shared_mstr(194));
       end
       else begin
-         display_msg(self_mstr(195));
+         display_msg(shared_mstr(195));
       end
    end
    else if (Per == 2) then begin

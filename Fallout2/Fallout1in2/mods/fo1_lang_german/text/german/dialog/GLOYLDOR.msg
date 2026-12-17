@@ -38,7 +38,7 @@
 {136}{}{Für diese grüne Tür brauchst du offensichtlich einen besonderen Sicherheitsschlüssel.}
 {137}{}{Für diese grüne Tür brauchst du offensichtlich einen besonderen Sicherheitsschlüssel.}
 {138}{}{Für diese Tür brauchst du offensichtlich einen besonderen Sicherheitsschlüssel. Außerdem bemerkst du ein schimmerndes grünes Feld vor der Tür.}
-{139}{}{Für diese Tür brauchst du offensichtlich einen besonderen Sicherheitsschlüssel. Außerdem bemerkst du, dass die Tür durch ein Hochspannungs-Sicherheitssystem gesichert ist.}
+{139}{}{Für diese Tür brauchst du offensichtlich einen besonderen grünen Sicherheitsschlüssel. Außerdem bemerkst du, dass die Tür durch ein Hochspannungs-Sicherheitssystem gesichert ist.}
 
 {140}{}{Du siehst eine unverschlossene Tür.}
 {141}{}{Du siehst eine unverschlossene Tür.}
@@ -89,7 +89,7 @@
 {184}{}{Für diese gelbe Tür brauchst du offensichtlich einen besonderen Sicherheitsschlüssel.}
 {185}{}{Für diese gelbe Tür brauchst du offensichtlich einen besonderen Sicherheitsschlüssel.}
 {186}{}{Für diese Tür brauchst du offensichtlich einen besonderen Sicherheitsschlüssel. Außerdem bemerkst du ein schimmerndes gelbes Feld vor der Tür.}
-{187}{}{Für diese Tür brauchst du offensichtlich einen besonderen Sicherheitsschlüssel. Außerdem bemerkst du, dass die Tür durch ein Hochspannungs-Sicherheitssystem gesichert ist.}
+{187}{}{Für diese Tür brauchst du offensichtlich einen besonderen gelben Sicherheitsschlüssel. Außerdem bemerkst du, dass die Tür durch ein Hochspannungs-Sicherheitssystem gesichert ist.}
 
 {188}{}{Du siehst eine grüne Tür.}
 {189}{}{Du siehst eine Tür mit einem sich bewegenden grünen Feld davor.}
@@ -113,3 +113,8 @@
 
 {204}{}{Du bemerkst eine Falle an dieser Tür.}
 {205}{}{Der Aufzug funktioniert nicht. Er benötigt offensichtlich Strom.}
+
+# Fo1in2
+{400}{}{ öffnet das Türschloss, ohne das Sicherheitssystem zu aktivieren.}
+{401}{}{ konnte das Türschloss nicht öffnen.}
+{402}{}{ kann das Schloss nicht öffnen.}

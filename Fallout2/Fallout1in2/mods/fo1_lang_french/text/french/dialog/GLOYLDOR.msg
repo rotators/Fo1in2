@@ -54,7 +54,7 @@
 {151}{}{Tu vois une porte verrouillée équipée d'un système de sécurité à haute tension.}
 {152}{}{Le verrou de cette porte semble nécessiter un passe spécial.}
 {153}{}{Le verrou de cette porte semble nécessiter un passe spécial.}
-{154}{}{Le verrou de cette porte semble nécessiter un passe spécial. Tu remarques aussi  un champ rouge chatoyant devant la porte.}
+{154}{}{Le verrou de cette porte semble nécessiter un passe spécial. Tu remarques aussi un champ chatoyant devant la porte.}
 {155}{}{Le verrou de cette porte semble nécessiter un passe spécial. Tu remarques aussi qu'un système de sécurité à haute tension est activé.}
 
 {156}{}{Tu vois une porte déverrouillée peinte en jaune.}
@@ -113,3 +113,8 @@
 
 {204}{}{Tu remarques que cette porte est piégée.}
 {205}{}{L'ascenseur est en panne. Il s'agit probablement d'un problème d'alimentation.}
+
+# Fo1in2
+{400}{}{ crochète le verrou de la porte sans déclencher le système de sécurité.}
+{401}{}{ n'a pas réussi à crocheter le verrou de la porte.}
+{402}{}{ ne réussit pas à crocheter ce verrou.}
