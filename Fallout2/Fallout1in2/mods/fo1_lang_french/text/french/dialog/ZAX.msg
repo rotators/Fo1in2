@@ -49,7 +49,7 @@
 #
 # 148 continues at 228, listing wins/draws/losses. Space is intentional.
 #
-{148}{}{Avec plaisir. Ton record actuel est }
+{148}{}{Avec plaisir.}
 {149}{}{On dirait que tu m'as battu. Extraordinaire.}
 {150}{}{Parfait. Mais... tu vas devoir encore t'entraîner pour me battre.}
 {151}{}{Veux-tu encore jouer ?}
@@ -144,3 +144,5 @@
 {228}{}{ victoires, }
 {229}{}{ nuls, }
 {230}{}{ défaites. Veuillez choisir votre couleur.}
+{300}{}{Ce système est trop complexe pour toi.}
+{1481}{}{Avec plaisir. Ton bilan actuel est de }

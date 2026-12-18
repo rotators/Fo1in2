@@ -185,6 +185,9 @@
 {186}{}{Berge}                     # MINE1.MAP
 {187}{}{Berge}                     # MINE2.MAP
 {188}{}{Berge}                     # MINE3.MAP
+{189}{}{Vipers}
+{190}{}{Stadtruinen}
+{191}{}{Stadtruinen}
 
 #
 # City elevation names
@@ -567,12 +570,12 @@
 {472}{}{}
 
 # 91: City Ruins, CITY4.MAP
-{473}{}{City Ruins}
+{473}{}{Stadtruinen}
 {474}{}{}
 {475}{}{}
 
 # 92: City Ruins, CITY5.MAP
-{476}{}{City Ruins}
+{476}{}{Stadtruinen}
 {477}{}{}
 {478}{}{}
 
@@ -636,7 +639,7 @@
 {1553}{}{Gigantischer Fußabdruck}       # FOOT
 {1554}{}{Ungewöhnliche Anrufbox}        # TARDIS
 {1555}{}{Bob's Automarkt}       # USEDCAR
-{1556}{}{Nuka-Cola Truck}       # COLATRUK
+{1556}{}{Nuka-Cola-Laster}       # COLATRUK
 {1557}{}{Abgestürzte Untertasse}        # FSAUSER
 {1558}{}{Brahmin Herde}             # TALKCOW
 {1559}{}{Wächter der Ewigkeit}  # Guardian of Forever

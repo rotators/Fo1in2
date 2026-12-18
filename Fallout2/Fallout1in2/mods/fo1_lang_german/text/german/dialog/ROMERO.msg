@@ -1,48 +1,48 @@
-{100}{}{You see: Romero.}
-{103}{}{You see a member of the Blades.}
-{104}{}{You see a member of the Blades.}
-{105}{}{You think that might be Books.}
-{106}{}{You think that might be Scars.}
-{107}{}{You think that might be Gunner.}
-{108}{}{You think that might be Twitch.}
-{109}{}{You think that might be Hammer.}
-{110}{}{You think that might be Razor.}
-{111}{}{Stand down!}
-{112}{}{What? What do you mean exactly?}
-{113}{}{Never!}
-{114}{}{I'm here to talk about peace.}
-{115}{}{Okay...}
-{116}{}{I ask the questions here. What are you doing here?}
-{117}{}{I'm here looking for a friend.}
-{118}{}{I'm here to talk about peace.}
-{119}{}{I want to end the war with Adytum!}
-{120}{}{I want to drink the blood of the Blades!}
-{121}{}{Then you're looking in the wrong place. Get lost.}
-{122}{}{You must be one of those wimpy little purple robes. Get out of here before we blow you away.}
-{123}{}{Wait! I don't know what you're talking about. I'm here for Adytum. They want me to get everyone to leave them alone.}
-{124}{}{Peace THIS!}
-{125}{}{Sorry. I'll be going now.}
-{126}{}{Hmm. If you are really from Adytum, then you are still a loser. There can never be peace while those Regulators are still around.}
-{127}{}{What do you mean?}
-{128}{}{Uh, sure.}
-{129}{}{Ask Razor. She'll explain about those bloodthirsty inbreeds.}
-{130}{}{Get lost!}
-{131}{}{Hey, now that you're a Blade, I need to ask you a favor.}
-{132}{}{Sure.}
-{133}{}{What is it?}
-{134}{}{No way.}
-{135}{}{Great. Take this locket to Julianna. Tell her that I hope to see her soon.}
-{136}{}{It seems that I have fallen for a girl in Adytum. Because of the Regulators shooting us on sight, I can't get close to her.}
-{137}{}{How can I help?}
-{138}{}{Go on.}
-{139}{}{Tough luck.}
-{140}{}{If you take this locket to Julianna, I would be in your debt.}
-{141}{}{Sure thing.}
-{142}{}{Find someone else.}
-{143}{}{With allies like you, who needs enemies? Goodbye!}
-{144}{}{I think she loves me too, but I don't know. The Blades won't risk letting me try to break into Adytum.}
-{145}{}{Tough luck.}
-{146}{}{Okay, I'll help.}
-{147}{}{Thank you! She sent me a note. We are going to meet at the Follower's place and get married.}
-{148}{}{Welcome back.}
-{149}{}{Thank you so much. We will stay here with the Followers now, where we can be happily married.}
+{100}{}{Du siehst Romero.}
+{103}{}{Du siehst ein Mitglied der Blades.}
+{104}{}{Du siehst ein Mitglied der Blades.}
+{105}{}{Das könnte Books sein.}
+{106}{}{Das könnte Scars sein.}
+{107}{}{Das könnte Gunner sein.}
+{108}{}{Das könnte Twitch sein.}
+{109}{}{Das könnte Hammer sein.}
+{110}{}{Das könnte Razor sein.}
+{111}{}{Halt!}
+{112}{}{Was? Wie meinst du das genau?}
+{113}{}{Niemals!}
+{114}{}{Ich bin hier, um über Frieden zu reden.}
+{115}{}{Na gut ...}
+{116}{}{Die Fragen stelle ich hier. Was machst du hier?}
+{117}{}{Ich suche einen Freund.}
+{118}{}{Ich bin hier, um über Frieden zu reden.}
+{119}{}{Ich will den Krieg mit Adytum beenden!}
+{120}{}{Ich will das Blut der Blades trinken!}
+{121}{}{Dann suchst du am falschen Ort. Verzieh dich.}
+{122}{}{Du bist wohl einer von diesen Weicheiern in lila Kutten. Verschwinde, bevor wir dich wegpusten.}
+{123}{}{Warte! Ich weiß nicht, wovon du redest. Ich komme im Auftrag von Adytum. Ich soll dafür sorgen, dass alle sie in Ruhe lassen.}
+{124}{}{Hier hast du deinen Frieden!}
+{125}{}{Tut mir leid. Ich gehe dann mal.}
+{126}{}{Hm. Selbst wenn du wirklich aus Adytum kommst, bist du immer noch eine Niete. Solange es die Regulatoren gibt, kann es keinen Frieden geben.}
+{127}{}{Wie meinst du das?}
+{128}{}{Äh, klar.}
+{129}{}{Frag Razor. Sie erzählt dir alles über diese blutrünstige Inzuchtbrut.}
+{130}{}{Verzieh dich!}
+{131}{}{He, jetzt, wo du zu den Blades gehörst, muss ich dich um einen Gefallen bitten.}
+{132}{}{Klar.}
+{133}{}{Worum geht's?}
+{134}{}{Auf keinen Fall.}
+{135}{}{Prima. Bring dieses Medaillon zu Julianna. Sag ihr, ich hoffe, sie bald zu sehen.}
+{136}{}{Ich hab mich wohl in ein Mädchen aus Adytum verliebt. Aber ich komme nicht an sie ran, weil die Regulatoren sofort schießen, wenn sie uns sehen.}
+{137}{}{Wie kann ich helfen?}
+{138}{}{Erzähl weiter.}
+{139}{}{Pech gehabt.}
+{140}{}{Wenn du Julianna dieses Medaillon bringst, stehe ich in deiner Schuld.}
+{141}{}{Klar doch.}
+{142}{}{Such dir jemand anderen.}
+{143}{}{Wer braucht bei solchen Verbündeten noch Feinde? Tschüss!}
+{144}{}{Ich glaube, sie liebt mich auch, aber sicher bin ich mir nicht. Den Blades ist es zu riskant, mich nach Adytum einschleichen zu lassen.}
+{145}{}{Pech gehabt.}
+{146}{}{Gut, ich helfe dir.}
+{147}{}{Danke! Sie hat mir eine Nachricht geschickt. Wir treffen uns bei den Followers und heiraten.}
+{148}{}{Willkommen zurück.}
+{149}{}{Vielen Dank. Wir bleiben jetzt hier bei den Followers. Hier können wir als glückliches Ehepaar leben.}

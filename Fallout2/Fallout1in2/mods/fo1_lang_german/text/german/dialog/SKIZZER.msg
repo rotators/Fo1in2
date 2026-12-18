@@ -1,14 +1,14 @@
-{100}{}{You see Skizzer.}
-{101}{}{You see a man.}
-{102}{}{Fellow Crypter, you doing fine.}
-{103}{}{You some dumb Fool.}
-{104}{}{Welcome to Scrapheap. Keep your hands to yourself.}
-{105}{}{Ok.}
-{106}{}{You be good, and Rock won't have to come down on you.}
-{107}{}{Ok.}
-{108}{}{[done]}
-{109}{}{He refuses to talk to you.}
-{110}{}{You going to get buried, Fool!}
-{111}{}{I am going to kick some serious ass! I am ready to ruuummmblllle!}
-{112}{}{Crypts rule! And Fools drool!}
-{113}{}{We are the bringers of death!}
+{100}{}{Du siehst Skizzer.}
+{101}{}{Du siehst einen Mann.}
+{102}{}{Gut gemacht, Gruftie!}
+{103}{}{Du bist so ein blöder Narr.}
+{104}{}{Willkommen in Scrapheap. Behalt die Hände bei dir.}
+{105}{}{Na gut.}
+{106}{}{Benimm dich, dann muss Rock dir auch keine verpassen.}
+{107}{}{Na gut.}
+{108}{}{[Fertig]}
+{109}{}{Er weigert sich, mit dir zu reden.}
+{110}{}{Du kommst unter die Erde, Narr!}
+{111}{}{Jetzt werden Ärsche versohlt! Ich bin bereit zum Prüüüügeln!}
+{112}{}{Grufties regieren! Narren verlieren!}
+{113}{}{Wir bringen den Tod!}

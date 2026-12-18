@@ -13,4 +13,4 @@
 {111}{}{Du bemerkst eine gef‰hrliche Sprengladung am Schrank.}
 
 # Fo1in2
-{200}{}{ unlocks the locker.}
+{200}{}{ schlieﬂt den Schrank auf.}

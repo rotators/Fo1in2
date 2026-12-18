@@ -3,32 +3,32 @@
 # 1 Antidote takes away 75 Poison Level
 # 1 RadAway takes away 150 Irradiation Level
 #
-{100}{}{You can't determine if you're poisoned or irradiated.}
+{100}{}{Impossible de savoir si tu souffres d'empoisonnement ou d'irradiation.}
 
-{101}{}{You're irradiated and poisoned, but unsure of the extent.}
-{102}{}{You're irradiated, but unsure of the extent.}
-{103}{}{You're poisoned, but unsure of the extent.}
+{101}{}{Tu souffres d'irradiation et d'empoisonnement, mais tu en ignores la gravité.}
+{102}{}{Tu souffres d'irradiation, mais tu en ignores la gravité.}
+{103}{}{Tu souffres d'empoisonnement, mais tu en ignores la gravité.}
 
-{104}{}{You are }  # 104 will be completed with lines below.
+{104}{}{Tu es }  # 104 will be completed with lines below.
 
-{105}{}{insignificantly}
-{106}{}{slightly}
-{107}{}{mildly}
-{108}{}{moderately}
-{109}{}{very}
-{110}{}{extremely}
-{111}{}{dangerously}
-{112}{}{fatally}
+{105}{}{à peine}
+{106}{}{légèrement}
+{107}{}{faiblement}
+{108}{}{modérément}
+{109}{}{fortement}
+{110}{}{extrêmement}
+{111}{}{dangereusement}
+{112}{}{mortellement}
 
-{113}{}{ irradiated}
+{113}{}{ irradié}
 {114}{}{.}  # Used after line X if player isn't also poisoned...
-{115}{}{ and }  # ...but if also poisoned, this is used.
+{115}{}{ et }  # ...but if also poisoned, this is used.
 
-{116}{}{Irradiation level: }
+{116}{}{Niveau d'irradiation : }
 {117}{}{ rads.}
-{118}{}{ You are poisoned at level }
+{118}{}{ Niveau d'empoisonnement : }
 
-{119}{}{You are free of poison and radiation.}
+{119}{}{Tu ne souffres ni d'empoisonnement ni d'irradiation.}
 
 {200}{}{}
 

@@ -64,3 +64,4 @@
 {160}{}{Justin, Chad, montrons à ce trou du cul comment on s'occupe des mecs dans son genre...}
 {161}{}{Moi en veux.}
 {162}{}{Naoonn... Sa-aluut.}
+{164}{}{Tu vois Vance.}

@@ -1,52 +1,52 @@
-{100}{}{You think that puny leather will save you from Baka?}
-{101}{}{You're no match for us!}
-{102}{}{If I were that ugly, I'd kill myself.}
-{103}{}{You Crypts don't have a chance.}
-{104}{}{Do you like pain?}
-{105}{}{I'm going to enjoy this.}
-{106}{}{You shall die scum!}
-{107}{}{It's pay back time.}
-{108}{}{Are you ready for some pain?}
-{109}{}{The only thing stupider than you is Rayze.}
-{110}{}{I guess afterbirth can live a little while.}
-{111}{}{The Crypts shall be buried once more!}
-{112}{}{Perish scum!}
-{113}{}{Who said you could come out of your graves? Return!}
-{114}{}{Thy lowly ways shall be eradicated from the earth!}
-{115}{}{Only Fools have true knowledge to rule Scrapheap.}
-{116}{}{Begone gut slime of a three legged chicken!}
-{117}{}{What happened to you? You momma drop you on your head at birth?}
+{100}{}{Glaubst du, das bisschen Leder schützt dich vor Baka?}
+{101}{}{Ihr seid uns nicht gewachsen!}
+{102}{}{Wenn ich so hässlich wäre, würde ich mich umbringen.}
+{103}{}{Ihr Grufties habt keine Chance.}
+{104}{}{Stehst du auf Schmerzen?}
+{105}{}{Das wird Spaß machen.}
+{106}{}{Stirb, Abschaum!}
+{107}{}{Jetzt wird abgerechnet.}
+{108}{}{Bereit für ein paar Schmerzen?}
+{109}{}{Nur Rayze ist noch dümmer als du.}
+{110}{}{Eine Nachgeburt kann offenbar doch eine Weile überleben.}
+{111}{}{Die Grufties kommen wieder unter die Erde!}
+{112}{}{Verrecke, Abschaum!}
+{113}{}{Wer hat euch erlaubt, aus euren Gräbern zu steigen? Zurück mit euch!}
+{114}{}{Eure niederträchtigen Machenschaften werden vom Erdboden getilgt!}
+{115}{}{Nur die Narren besitzen die Weisheit, über Scrapheap zu herrschen.}
+{116}{}{Hinfort, du Darmschleim eines dreibeinigen Huhns!}
+{117}{}{Was ist denn mit dir passiert? Hat deine Mutter dich bei der Geburt auf den Kopf fallen lassen?}
 {118}{}{}
 {119}{}{}
 {120}{}{}
-{200}{}{Run, Fools, while you still have a chance to live.}
-{201}{}{Hey, Rayze, hunting season just openned, and Fools are on the list of dumb animals.}
-{202}{}{Hey guys, leave a Fool for me to kill.}
-{203}{}{The Crypts will bury you!}
-{204}{}{Fools got no reason to live.}
-{205}{}{The Foolish shall perish.}
-{206}{}{Look who got hit with the ugly stick.}
-{207}{}{You going to get buried, Fool!}
-{208}{}{I am going to kick some serious ass! I am ready to ruuummmblllle!}
-{209}{}{Crypts rule! And Fools drool!}
-{210}{}{We are the bringers of death!}
-{211}{}{Don't worry, it'll be quick and painful!}
-{212}{}{PURPLE BABOONS!}
-{213}{}{The Brahmin have more sense than a Fool.}
-{214}{}{The Fools are so weak, even Lex can beat them all up.}
-{215}{}{Haha! More fools to kill!!}
-{216}{}{The only thing you Fools will rule is a tombstone.}
-{217}{}{It's about time.  I've been waiting for this.}
-{218}{}{Even Lenny has better aim than you.}
-{219}{}{Eat lead fools.}
-{220}{}{I'll mount your head on a spike.}
-{300}{}{Hey! The generator is broken. Let's leave this dump.}
-{400}{}{With the generator broken, there is little reason for the gangs to fight over Scrapheap. Your job here is done, but your mission to find the water purification chip continues.}
-{402}{}{With the gangs defeated, Scrapheap is a safe haven once again.}
-{403}{}{Thanks, bye.}
-{404}{}{Okay, thanks.}
-{405}{}{Hmm. Bye.}
-{406}{}{See ya.}
-{407}{}{Thanks.}
-{408}{}{Okay, bye.}
-{409}{}{[more]}
+{200}{}{Lauft, Narren, solange ihr noch die Chance dazu habt.}
+{201}{}{He, Rayze, die Jagdsaison ist eröffnet und Narren zählen zum Freiwild.}
+{202}{}{He, Leute, lasst mir auch noch einen Narren zum Umlegen.}
+{203}{}{Die Grufties bringen euch unter die Erde!}
+{204}{}{Narren haben keinen Grund zu leben.}
+{205}{}{Die Narren werden untergehen.}
+{206}{}{Na, wer ist denn da vom hässlichen Baum gefallen?}
+{207}{}{Du kommst unter die Erde, Narr!}
+{208}{}{Jetzt werden Ärsche versohlt! Ich bin bereit zum Prüüüügeln!}
+{209}{}{Grufties regieren! Narren verlieren!}
+{210}{}{Wir bringen den Tod!}
+{211}{}{Keine Sorge, es geht schnell und tut weh!}
+{212}{}{LILA PAVIANE!}
+{213}{}{Brahmin haben mehr Verstand als ein Narr.}
+{214}{}{Die Narren sind so schwach, dass sogar Lex sie alle verprügeln kann.}
+{215}{}{Haha! Noch mehr Narren zum Umlegen!!}
+{216}{}{Das Einzige, worüber ihr Narren herrschen werdet, ist ein Grabstein.}
+{217}{}{Wurde auch Zeit. Darauf hab ich gewartet.}
+{218}{}{Sogar Lenny zielt besser als du.}
+{219}{}{Fresst Blei, ihr Narren.}
+{220}{}{Ich spieße deinen Kopf auf einen Pfahl.}
+{300}{}{He! Der Generator ist kaputt. Weg aus diesem Drecksloch.}
+{400}{}{Da der Generator kaputt ist, haben die Gangs kaum noch einen Grund, um Scrapheap zu kämpfen. Deine Arbeit hier ist getan, aber deine Suche nach dem Steuerchip für die Wasseraufbereitung geht weiter.}
+{402}{}{Nach der Niederlage der Gangs ist Scrapheap wieder ein sicherer Zufluchtsort.}
+{403}{}{Danke, tschüss.}
+{404}{}{Okay, danke.}
+{405}{}{Hm. Tschüss.}
+{406}{}{Bis bald.}
+{407}{}{Danke.}
+{408}{}{Okay, tschüss.}
+{409}{}{[Mehr]}

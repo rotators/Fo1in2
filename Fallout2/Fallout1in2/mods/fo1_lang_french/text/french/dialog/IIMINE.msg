@@ -3,11 +3,11 @@
 #  The following lines are for what the player received     #
 #  experience for (ie, picking a lock, disarming traps).    #
 #############################################################
-{102}{}{You successfully disarm the trap.}
-{103}{}{You fail to disarm the trap.}
-{104}{}{You accidentally set off the trap.}
+{102}{}{Tu désamorces le piège.}
+{103}{}{Tu n'arrives pas à désamorcer le piège.}
+{104}{}{Tu déclenches le piège par accident.}
 
 # Prepend Lines with NPC name
-{105}{}{ successfully disarms the trap.}
-{106}{}{ fail to disarms the trap.}
-{107}{}{ accidentally sets off the trap.}
+{105}{}{ désamorce le piège.}
+{106}{}{ n'arrive pas à désamorcer le piège.}
+{107}{}{ déclenche le piège par accident.}

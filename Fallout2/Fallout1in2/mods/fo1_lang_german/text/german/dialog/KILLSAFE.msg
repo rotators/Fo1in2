@@ -7,4 +7,4 @@
 {107}{}{Du fummelst solange mit einem Dietrich am Schloss herum, bis es klemmt. Super.}
 
 # Fo1in2
-{200}{}{ tweaks the tumblers and manages to jam the lock with a pick. Just great.}
+{200}{}{ verbiegt mit dem Dietrich die Stifte und blockiert das Schloss. Ganz toll.}

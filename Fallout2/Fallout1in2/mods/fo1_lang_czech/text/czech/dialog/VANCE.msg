@@ -64,3 +64,4 @@
 {160}{}{Justine, Chade, pojïme ukázat tomu kreténovi, jak jednáme s takovými jako je on...}
 {161}{}{já Chtít nìco.}
 {162}{}{Nuuhhh... huhu-ahoj.}
+{164}{}{Vidíš Vance.}

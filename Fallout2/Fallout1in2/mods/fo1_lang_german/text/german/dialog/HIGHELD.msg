@@ -68,4 +68,4 @@
 {167}{}{ Erfahrungspunkte, weil du die Brotherhood zur Hilfe überreden konntest.}
 
 # Fo1in2
-{168}{}{ experience for convincing the Brotherhood of Steel to help you take out the Boneyard Cathedral.}
+{168}{}{ Erfahrungspunkte, weil du die Brotherhood of Steel überredet hast, dir bei der Zerstörung der Kathedrale im Boneyard zu helfen.}

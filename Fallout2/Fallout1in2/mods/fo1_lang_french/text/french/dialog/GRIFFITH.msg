@@ -5,6 +5,7 @@
 
 {125}{}{Tu gagnes  }
 {127}{}{ points d'expérience pour avoir obtenu la moto.}
+{128}{}{ points d'expérience pour avoir obtenu la moto.}
 
 # Float: (When using the bike without owning it and having talked to Griffith at least once.)
 {160}{}{Tu es une enflure de VOLEUR !}

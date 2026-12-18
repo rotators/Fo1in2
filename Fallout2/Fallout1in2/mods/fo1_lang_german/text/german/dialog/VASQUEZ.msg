@@ -27,74 +27,74 @@
 {126}{}{Das hättest du nicht tun sollen, mein bald toter Freund.}
 
 #Fo1in2
-{130}{}{Around town?}
+{130}{}{Hier in der Stadt?}
 
 # Map commentary
-{151}{}{This is Killian's, a general store. Always has plenty of stock for the likes of us.}
-{152}{}{Gizmo's casino. A hive of gambling and underworld activity. Maybe you like it, my friend?}
-{153}{}{Need a room to sleep? The Crash House is where you'll get lucky.}
-{154}{}{This is the jail. It is very boring, trust me.}
-{155}{}{If you are hurt, Doc Morbid can help you. He took one of my teeth a while ago. Still hurts, though.}
-{156}{}{Those robed guys are new around here, and they creep me out.}
-{157}{}{You can bet on the fights in the ring. Got me a pretty penny once.}
-{158}{}{This is Skullz turf, my friend. We should not be here.}
-{159}{}{Need a drink? The Skum Pitt will be open in the evening. We should come back then.}
-{160}{}{Ahh, the right place to be right now! Need a drink? You'll get it here at the Skum Pitt!}
-{161}{}{Well, this was Skullz turf. Not anymore now.}
-{162}{}{Maybe that dog is just hungry.}
-{163}{}{Ah ... I'll see you later, my love.}
+{151}{}{Das ist Killians Gemischtwarenladen. Für Leute wie uns hat er immer genug auf Lager.}
+{152}{}{Gizmos Kasino. Ein Treffpunkt für Spieler und Ganoven. Vielleicht ganz nach deinem Geschmack, mein Freund?}
+{153}{}{Du brauchst ein Bett? Im Crash House wirst du fündig.}
+{154}{}{Das hier ist das Gefängnis. Sehr langweilig da drin, glaub mir.}
+{155}{}{Wenn du verletzt bist, kann Doc Morbid dir helfen. Er hat mir mal einen Zahn gezogen. Tut immer noch weh.}
+{156}{}{Die Typen in den Kutten sind neu hier. Die sind mir unheimlich.}
+{157}{}{Du kannst auf die Kämpfe im Ring wetten. Hab mal ein hübsches Sümmchen gewonnen.}
+{158}{}{Das ist das Revier der Skulz, mein Freund. Wir sollten hier verschwinden.}
+{159}{}{Durstig? Das Skum Pitt macht heute Abend auf. Dann sollten wir wiederkommen.}
+{160}{}{Ah, hier sind wir genau richtig! Durstig? Im Skum Pitt gibt's was zu trinken!}
+{161}{}{Tja, das war mal das Revier der Skulz. Jetzt nicht mehr.}
+{162}{}{Vielleicht hat der Hund nur Hunger.}
+{163}{}{Ah ... bis später, meine Liebe.}
 
 # Party dialog
-{200}{}{My friend, your rodeo is way too big already.}
-	{201}{}{I need to change formation.}
-{202}{}{What distance do you want me at?}
-	{203}{}{Stay close.}
-	{204}{}{Keep a moderate distance.}
-	{205}{}{Move out to longer range.}
-	{206}{}{What sorts of weapon skills do you have?}
-{207}{}{I'm a gunman, my friend. I shoot with my pistol!}
-	{208}{}{That's all.}
-	{209}{}{I need you to come with me again.}
-	{210}{}{Wait here until I'm back.}
-{211}{}{If you say so.}
+{200}{}{Mein Freund, dein Rodeo ist schon viel zu groß.}
+	{201}{}{Ich muss die Formation ändern.}
+{202}{}{In welchem Abstand soll ich bleiben?}
+	{203}{}{Bleib nahe bei mir.}
+	{204}{}{Halte etwas Abstand.}
+	{205}{}{Geh' etwas weiter weg.}
+	{206}{}{Mit welchen Waffen kennst du dich aus?}
+{207}{}{Ich bin ein Revolverheld, mein Freund. Ich schieße mit meiner Pistole!}
+	{208}{}{Das wär's.}
+	{209}{}{Du musst wieder mitkommen.}
+	{210}{}{Warte hier, bis ich zurück bin.}
+{211}{}{Wenn du meinst.}
 
 # Healing
-{300}{}{My friend, I'm all set.}
-{301}{}{Got nothing that'll slow us down, my friend.}
-{302}{}{You got anything to help, my friend?}
-{303}{}{Hey, maybe you should have a look at this.}
+{300}{}{Ich bin bereit, mein Freund.}
+{301}{}{Mich hält nichts auf, mein Freund.}
+{302}{}{Hast du was, das mir hilft, mein Freund?}
+{303}{}{He, sieh dir das mal an.}
 
 # Pushing
-{310}{}{Right. I'm moving.}
-{311}{}{Over here?}
-{312}{}{I'll be over here.}
-{313}{}{This better, my friend?}
+{310}{}{Schon gut, ich geh ja.}
+{311}{}{Hier drüben?}
+{312}{}{Ich bin dann hier drüben.}
+{313}{}{So besser, mein Freund?}
 
 # TMA
-{970}{}{That is my name.}
-{971}{}{My friend, you are talking to me.}
-{972}{}{That's me.}
+{970}{}{So heiße ich.}
+{971}{}{Du sprichst gerade mit mir, mein Freund.}
+{972}{}{Das bin ich.}
 
-{980}{}{I don't know anything about that.}
-{981}{}{Sorry. No clue, my friend.}
-{982}{}{Never heard of it.}
+{980}{}{Davon weiß ich nichts.}
+{981}{}{Tut mir leid, mein Freund. Keine Ahnung.}
+{982}{}{Noch nie davon gehört.}
 
 # Generic Party dialog
-	{2000}{}{Let's discuss our combat tactics.}
-{2001}{}{Yes?}
-	{2010}{}{Draw your best weapon.}
-	{2011}{}{Change your armor.}
-	{2012}{}{Prefer ranged combat against close.}
-	{2013}{}{Prefer close combat against ranged.}
-	{2014}{}{Choose distance on your own.}
-	{2015}{}{That's all for now.}
-{2100}{}{Sure.}
-{2101}{}{Sure thing, my friend.}
-{2102}{}{Whatever you say, my friend.}
+	{2000}{}{Lass uns über unsere Kampftaktik reden.}
+{2001}{}{Ja?}
+	{2010}{}{Zieh deine beste Waffe.}
+	{2011}{}{Wechsel deine Rüstung.}
+	{2012}{}{Bevorzuge Fernkampf vor Nahkampf.}
+	{2013}{}{Bevorzuge Nahkampf vor Fernkampf.}
+	{2014}{}{Kämpfe wie du willst.}
+	{2015}{}{Das wär's erst mal.}
+{2100}{}{Klar.}
+{2101}{}{Aber sicher, mein Freund.}
+{2102}{}{Wie du willst, mein Freund.}
 
-{3500}{}{I'm  sorry, my friend, but I'm about due for some crutches and a wheelchair over here.}
-{3501}{}{I'm  sorry, my friend, but I'm glowing like a neon sign over here. Got any anti-radiation drugs?}
-{3502}{}{I'm  sorry, my friend, but I got some poison runnin' through my system. Got any antidote?}
+{3500}{}{Tut mir leid, mein Freund, aber ich brauch bald Krücken und einen Rollstuhl.}
+{3501}{}{Tut mir leid, mein Freund, ich leuchte schon wie eine Neonreklame. Hast du was gegen Strahlung?}
+{3502}{}{Tut mir leid, mein Freund, ich hab Gift im Blut. Hast du ein Gegenmittel?}
 
 # Mariposa prisoner
-{3503}{}{Let us go, this place bores me.}
+{3503}{}{Gehen wir. Dieser Ort langweilt mich.}

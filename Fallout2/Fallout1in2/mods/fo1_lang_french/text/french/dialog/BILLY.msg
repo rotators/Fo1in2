@@ -79,5 +79,5 @@
 {178}{}{Je ne veux pas avoir d'ennuis.}
 
 # Fo1in2
-{200}{}{ experience for supporting Billy.}
-{201}{}{ experience for making Billy run away.}
+{200}{}{ points d'expérience pour avoir soutenu Billy.}
+{201}{}{ points d'expérience pour avoir fait fuir Billy.}

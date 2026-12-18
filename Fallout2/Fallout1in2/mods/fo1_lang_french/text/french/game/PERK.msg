@@ -170,8 +170,8 @@
 {1131}{}{Miam-miam ! Ca a le goût de poulet. Pour chaque niveau de cette aptitude, ta résistance au poison augmente de +25%.}
 {1132}{}{Avec cette aptitude, tu reçois un bonus de +10% aux compétences Réparation et Science. Travailler tard le soir n'a jamais fait de mal personne, surtout pas toi !}
 {1133}{}{Avec l'aptitude Médecin, tu reçois un bonus de +10% lorsque tu utilises les compétences Secourisme et Médecin. Etre capable de soigner est une bonne chose.}
-{1134}{}{Sorry, due to technical reasons, this perk is now disabled.}
-{1135}{}{Sorry, due to technical reasons, this perk is now disabled.}
+{1134}{}{Cette aptitude est désactivée pour des raisons techniques.}
+{1135}{}{Cette aptitude est désactivée pour des raisons techniques.}
 {1136}{}{A chaque niveau de cette aptitude, tu reçois +2 en Force (jusqu'à 10) pour déterminer la portée avec des armes de jet uniquement. Cet avantage ne permet pas de dépasser la portée maximale d'une arme.}
 {1137}{}{ERREUR.LIBRE !}
 {1138}{}{Avec cette aptitude, tu peux voler mieux que n'importe quel escroc, car ni la taille de l'objet ni l'angle d'attaque ne t'importent lorsque tu détrousses une personne.}
@@ -240,7 +240,7 @@
 {1201}{}{Préparer ton sac à dos et gérer ton inventaire, ça te connaît. Il devient donc plus facile de transporter ces petits riens dont on a toujours besoin.} # Pack Rat
 {1202}{}{Tu occasionnes plus de dégâts par le feu et tes ennemis semblent toujours mourir de la manière la plus douloureuse imaginable.}  # Pyromaniac
 {1203}{}{Tu récupères vite après avoir été mis K.O.} # Quick Recovery
-{1204}{}{Sorry, due to technical reasons, this perk is now disabled.}
+{1204}{}{Cette aptitude est désactivée pour des raisons techniques.}
 {1205}{}{Tu risques beaucoup moins de te faire mettre à terre lors d'un combat.}  # Stonewall
 {1206}{}{Avec l'aptitude Maître Voleur, tu reçois un bonus de +10% lorsque tu utilises les compétences Esquive, Passe-partout, Voleur, et Pièges.}
 {1207}{}{Tu sais manier des armes bien plus grosses que la normale. Tu reçois un bonus de +3 à tes tests de Force quand il s'agit de manier une arme.}  # Weapon Handling

@@ -1,51 +1,47 @@
-{100}{}{You see Rayze of the Crypts.}
-{101}{}{You are a Fool to come here.}
-{102}{}{Why are you bothering me?}
-{103}{}{Rock sent me.}
-{104}{}{Nothing, just passing through.}
-{105}{}{Tell me about the Fools.}
-{106}{}{Tell me about the power generator.}
-{107}{}{Oh, yeah.  Why's that?}
-{108}{}{He said I could get a cold glass of water.}
-{109}{}{Rock said the Crypts were looking for members.}
-{110}{}{Ha-ha!  Nice try.  Leave me alone.}
-{111}{}{Could be.  It looks like you got some talent.  You think you could be a Crypt?}
-{112}{}{Yes.}
-{113}{}{No.}
-{114}{}{Well, then.  Let's try you out.  We're gonna send you on a little mission.  Go scout out the Fools
- to the north, and report back to me.}
-{115}{}{Ok.}
-{116}{}{I don't think so.}
-{117}{}{Then little boys should leave before they get a spanking.}
-{118}{}{We don't like strangers in our town.  If you want to stay, you join us.  If you don't, you might
- regret staying in Scrapheap.}
-{119}{}{How do I join you?}
-{120}{}{I ask and you say yes.  You swear an oath when you sign on.  If you break that oath, I send some
- of my boys to break you.}
-{121}{}{Ok, I'll join.}
-{122}{}{I don't think I want to play.}
-{123}{}{You are not welcome here.  Leave before you get buried.}
-{124}{}{Are the Fools ready for our attack?}
-{125}{}{Yes.}
-{126}{}{No.}
-{127}{}{I need to scout some more.}
-{128}{}{It doesn't matter.  Nothing will stop them from feeling the cold of death!  They die now!}
-{129}{}{Excellent.  We will catch them unprepared.  They die now!}
-{130}{}{Hurry.  I wish for the blood of Fools.}
-{131}{}{They are my enemies.  They will die.  Now why do you bother me?}
-{132}{}{Rock sent me.}
-{133}{}{Nothing, just passing through.}
-{134}{}{Tell me about the power generator.}
-{135}{}{You should not ask questions about things you don't know about.  The generator is ours, and
- it will remain ours.  As long as we have it, we are in control.  You ask too many questions.}
-{136}{}{[done]}
-{137}{}{[more]}
-{138}{}{Haha! More fools to kill!!}
-{139}{}{The only thing you Fools will rule is a tombstone.}
-{140}{}{The droppings of Brahmin smell better than you.}
-{141}{}{Even Lenny has better aim than you.}
-{142}{}{You should not have lied to me. I know better. Go, scout the Fools and return. Do not tempt me.}
-{143}{}{You cannot be trusted. That is a shame. You will die. This is a pleasure.}
-{144}{}{We rule this town now!}
-{145}{}{Now is not the time for questions. Now is the time to fight!}
-{146}{}{Then little girls should leave before they get a spanking.}
+{100}{}{Du siehst Rayze von den Grufties.}
+{101}{}{Nur ein Narr kommt hierher.}
+{102}{}{Warum belästigst du mich?}
+{103}{}{Rock schickt mich.}
+{104}{}{Nichts, ich bin nur auf der Durchreise.}
+{105}{}{Erzähl mir von den Narren.}
+{106}{}{Erzähl mir vom Generator.}
+{107}{}{Ach ja? Wieso das?}
+{108}{}{Er sagte, hier könnte ich ein Glas kaltes Wasser bekommen.}
+{109}{}{Rock meinte, die Grufties suchen neue Mitglieder.}
+{110}{}{Haha! Netter Versuch. Lass mich in Ruhe.}
+{111}{}{Kann sein. Du scheinst was draufzuhaben. Glaubst du, du taugst zum Gruftie?}
+{112}{}{Ja.}
+{113}{}{Nein.}
+{114}{}{Na dann. Stellen wir dich mal auf die Probe. Wir haben einen kleinen Auftrag für dich. Spionier die Narren im Norden aus und erstatte mir Bericht.}
+{115}{}{Na gut.}
+{116}{}{Ich glaube nicht.}
+{117}{}{Dann sollten kleine Jungs lieber gehen, bevor sie den Hintern versohlt kriegen.}
+{118}{}{Wir mögen keine Fremden in unserer Stadt. Wenn du bleiben willst, schließt du dich uns an. Sonst bereust du womöglich, dass du in Scrapheap geblieben bist.}
+{119}{}{Wie kann ich mich euch anschließen?}
+{120}{}{Ich frage und du sagst ja. Bei der Aufnahme schwörst du einen Eid. Wenn du ihn brichst, schicke ich ein paar meiner Jungs, die dir die Knochen brechen.}
+{121}{}{Gut, ich mache mit.}
+{122}{}{Ich glaube, da spiele ich nicht mit.}
+{123}{}{Du bist hier nicht willkommen. Verschwinde, bevor du unter die Erde kommst.}
+{124}{}{Sind die Narren auf unseren Angriff vorbereitet?}
+{125}{}{Ja.}
+{126}{}{Nein.}
+{127}{}{Ich muss mich noch etwas umsehen.}
+{128}{}{Egal. Nichts wird sie vor der Kälte des Todes bewahren! Jetzt sterben sie!}
+{129}{}{Ausgezeichnet. Wir erwischen sie unvorbereitet. Jetzt sterben sie!}
+{130}{}{Beeil dich. Mich dürstet nach dem Blut der Narren.}
+{131}{}{Sie sind meine Feinde. Sie werden sterben. Warum belästigst du mich jetzt?}
+{132}{}{Rock schickt mich.}
+{133}{}{Nichts, ich bin nur auf der Durchreise.}
+{134}{}{Erzähl mir vom Generator.}
+{135}{}{Frag nicht nach Dingen, von denen du nichts verstehst. Der Generator gehört uns und das bleibt auch so. Solange wir ihn haben, haben wir das Sagen. Du stellst zu viele Fragen.}
+{136}{}{[Fertig]}
+{137}{}{[Mehr]}
+{138}{}{Haha! Noch mehr Narren zum Umlegen!!}
+{139}{}{Das Einzige, worüber ihr Narren herrschen werdet, ist ein Grabstein.}
+{140}{}{Selbst Brahminmist riecht besser als du.}
+{141}{}{Sogar Lenny zielt besser als du.}
+{142}{}{Du hättest mich nicht anlügen sollen. Ich weiß es besser. Geh, spionier die Narren aus und komm zurück. Stell mich nicht auf die Probe.}
+{143}{}{Man kann dir nicht trauen. Schade. Du wirst sterben. Ein Vergnügen.}
+{144}{}{Jetzt gehört die Stadt uns!}
+{145}{}{Jetzt ist keine Zeit für Fragen. Jetzt wird gekämpft!}
+{146}{}{Dann sollten kleine Mädchen lieber gehen, bevor sie den Hintern versohlt kriegen.}

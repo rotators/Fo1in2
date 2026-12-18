@@ -39,9 +39,9 @@
 #
 # Fallout Fixt:
 #
-{200}{}{He looks to be seasoned by combat and accustomed to the harsh life of the wastes.}
-{201}{}{His body language says more than his expression. Both aren't very nice.}
-{202}{}{He sneers at you and tightens the grip on his weapon.}
-{203}{}{She looks to be seasoned by combat and accustomed to the harsh life of the wastes.}
-{204}{}{You get the feeling that "lady" would not be an appropriate word for this woman.}
-{205}{}{She makes a lewd gesture with her hips and winks at you.}
+{200}{}{Er wirkt kampferprobt und an das harte Leben im Ödland gewöhnt.}
+{201}{}{Seine Körpersprache sagt mehr als sein Gesichtsausdruck. Beides wirkt wenig einladend.}
+{202}{}{Er grinst dich höhnisch an und umklammert seine Waffe fester.}
+{203}{}{Sie wirkt kampferprobt und an das harte Leben im Ödland gewöhnt.}
+{204}{}{Du hast das Gefühl, dass 'Dame' für diese Frau nicht ganz das richtige Wort wäre.}
+{205}{}{Sie macht eine anzügliche Bewegung mit den Hüften und zwinkert dir zu.}

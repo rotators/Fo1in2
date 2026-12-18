@@ -27,74 +27,74 @@
 {126}{}{Tu n'aurais pas dû faire ça, toi, mon camarade qui ne sera bientôt plus de ce monde.}
 
 #Fo1in2
-{130}{}{Around town?}
+{130}{}{En ville ?}
 
 # Map commentary
-{151}{}{This is Killian's, a general store. Always has plenty of stock for the likes of us.}
-{152}{}{Gizmo's casino. A hive of gambling and underworld activity. Maybe you like it, my friend?}
-{153}{}{Need a room to sleep? The Crash House is where you'll get lucky.}
-{154}{}{This is the jail. It is very boring, trust me.}
-{155}{}{If you are hurt, Doc Morbid can help you. He took one of my teeth a while ago. Still hurts, though.}
-{156}{}{Those robed guys are new around here, and they creep me out.}
-{157}{}{You can bet on the fights in the ring. Got me a pretty penny once.}
-{158}{}{This is Skullz turf, my friend. We should not be here.}
-{159}{}{Need a drink? The Skum Pitt will be open in the evening. We should come back then.}
-{160}{}{Ahh, the right place to be right now! Need a drink? You'll get it here at the Skum Pitt!}
-{161}{}{Well, this was Skullz turf. Not anymore now.}
-{162}{}{Maybe that dog is just hungry.}
-{163}{}{Ah ... I'll see you later, my love.}
+{151}{}{C'est le magasin de Killian. Il a toujours de quoi satisfaire les gens comme nous.}
+{152}{}{Le casino de Gizmo. Un repaire de joueurs et de malfrats. Ça te plaît, camarade ?}
+{153}{}{Tu cherches une chambre ? Tu trouveras ton bonheur à l'hôtel.}
+{154}{}{C'est la prison. On s'y ennuie à mourir, crois-moi.}
+{155}{}{Si tu as mal quelque part, le Doc Morbide peut t'aider. Il m'a arraché une dent il y a un moment. J'ai encore mal.}
+{156}{}{Ces types en robe viennent d'arriver. Ils me donnent la chair de poule.}
+{157}{}{Tu peux parier sur les combats dans l'arène. J'y ai gagné un joli pactole une fois.}
+{158}{}{C'est le territoire des Skulz, camarade. On ne devrait pas être ici.}
+{159}{}{Soif ? Le Skum Pitt ouvre ce soir. On devrait revenir à ce moment-là.}
+{160}{}{Ah, on tombe à pic ! Soif ? Au Skum Pitt, tu trouveras de quoi boire !}
+{161}{}{C'était le territoire des Skulz. C'est fini, maintenant.}
+{162}{}{Ce chien a peut-être juste faim.}
+{163}{}{Ah... À plus tard, mon amour.}
 
 # Party dialog
-{200}{}{My friend, your rodeo is way too big already.}
-	{201}{}{I need to change formation.}
-{202}{}{What distance do you want me at?}
-	{203}{}{Stay close.}
-	{204}{}{Keep a moderate distance.}
-	{205}{}{Move out to longer range.}
-	{206}{}{What sorts of weapon skills do you have?}
-{207}{}{I'm a gunman, my friend. I shoot with my pistol!}
-	{208}{}{That's all.}
-	{209}{}{I need you to come with me again.}
-	{210}{}{Wait here until I'm back.}
-{211}{}{If you say so.}
+{200}{}{Ta troupe est déjà bien assez grande, camarade.}
+	{201}{}{Je dois changer ma formation.}
+{202}{}{A quelle distance veux-tu que je me mette ?}
+	{203}{}{Ne t'éloigne pas.}
+	{204}{}{Reste à distance.}
+	{205}{}{Déplace-toi un peu plus loin.}
+	{206}{}{Quelles armes sais-tu manier ?}
+{207}{}{Je suis un tireur, camarade. Je me sers de mon pistolet !}
+	{208}{}{C'est tout.}
+	{209}{}{J'ai besoin que tu reviennes avec moi.}
+	{210}{}{Attends ici jusqu'à mon retour.}
+{211}{}{Si tu le dis.}
 
 # Healing
-{300}{}{My friend, I'm all set.}
-{301}{}{Got nothing that'll slow us down, my friend.}
-{302}{}{You got anything to help, my friend?}
-{303}{}{Hey, maybe you should have a look at this.}
+{300}{}{Tout est prêt, camarade.}
+{301}{}{Rien ne nous ralentira, camarade.}
+{302}{}{Tu as de quoi m'aider, camarade ?}
+{303}{}{Hé, tu devrais jeter un oeil à ça.}
 
 # Pushing
-{310}{}{Right. I'm moving.}
-{311}{}{Over here?}
-{312}{}{I'll be over here.}
-{313}{}{This better, my friend?}
+{310}{}{D'accord, je bouge.}
+{311}{}{Par ici ?}
+{312}{}{Je reste par ici.}
+{313}{}{C'est mieux, camarade ?}
 
 # TMA
-{970}{}{That is my name.}
-{971}{}{My friend, you are talking to me.}
-{972}{}{That's me.}
+{970}{}{C'est mon nom.}
+{971}{}{C'est à moi que tu parles, camarade.}
+{972}{}{C'est moi.}
 
-{980}{}{I don't know anything about that.}
-{981}{}{Sorry. No clue, my friend.}
-{982}{}{Never heard of it.}
+{980}{}{Je ne sais rien là-dessus.}
+{981}{}{Désolé, camarade. Aucune idée.}
+{982}{}{Jamais entendu parler.}
 
 # Generic Party dialog
-	{2000}{}{Let's discuss our combat tactics.}
-{2001}{}{Yes?}
-	{2010}{}{Draw your best weapon.}
-	{2011}{}{Change your armor.}
-	{2012}{}{Prefer ranged combat against close.}
-	{2013}{}{Prefer close combat against ranged.}
-	{2014}{}{Choose distance on your own.}
-	{2015}{}{That's all for now.}
-{2100}{}{Sure.}
-{2101}{}{Sure thing, my friend.}
-{2102}{}{Whatever you say, my friend.}
+	{2000}{}{Discutons de notre tactique de combat.}
+{2001}{}{Oui ?}
+	{2010}{}{Utilise ta meilleure arme.}
+	{2011}{}{Change ton armure.}
+	{2012}{}{Préfère le combat à distance plutôt que rapproché.}
+	{2013}{}{Préfère le combat rapproché plutôt qu'à distance.}
+	{2014}{}{Choisis la distance qui t'arrange.}
+	{2015}{}{C'est tout pour l'instant.}
+{2100}{}{Bien sûr.}
+{2101}{}{Bien sûr, camarade.}
+{2102}{}{Comme tu veux, camarade.}
 
-{3500}{}{I'm  sorry, my friend, but I'm about due for some crutches and a wheelchair over here.}
-{3501}{}{I'm  sorry, my friend, but I'm glowing like a neon sign over here. Got any anti-radiation drugs?}
-{3502}{}{I'm  sorry, my friend, but I got some poison runnin' through my system. Got any antidote?}
+{3500}{}{Désolé, camarade, mais je vais bientôt avoir besoin de béquilles et d'un fauteuil roulant.}
+{3501}{}{Désolé, camarade, je brille comme une enseigne au néon. Tu as de quoi me soigner ?}
+{3502}{}{Désolé, camarade, j'ai du poison dans le sang. Tu as un antidote ?}
 
 # Mariposa prisoner
-{3503}{}{Let us go, this place bores me.}
+{3503}{}{Allons-y, cet endroit m'ennuie.}

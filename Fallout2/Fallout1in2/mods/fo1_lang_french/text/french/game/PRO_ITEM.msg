@@ -509,7 +509,7 @@
 {25500}{}{Pistolet Zip}
 {25501}{}{Un pistolet fait main avec tir au coup par coup. FO min. : 4.}
 {25600}{}{10mm Mauser}
-{25601}{}{A Mauser M/96, converted to the powerful 10mm round. In excellent condition. Extremely accurate. Min ST: 4.}
+{25601}{}{Un Mauser M/96 modifié pour tirer de puissantes cartouches de 10 mm. En excellent état. Extrêmement précis. FO min. : 4.}
 {25700}{}{Montre en or de Cornélius}
 {25701}{}{On appelle cet objet du temps jadis une montre de gousset. Le temps a rattrapé cette antiquité il y a déjà bien longtemps.}
 {25800}{}{Pièce hydroélectrique}
@@ -794,7 +794,7 @@
 {40201}{}{Ce pistolet laser Wattz 1000 dispose d'un système de visée à champ magnétique qui réduit la dispersion du rayon laser et lui donne une force de pénétration supérieure. FO min. : 3.}
 {40300}{}{FN FAL (vision de nuit)}
 {40301}{}{Ce fusil d'assaut a été le plus utilisé au monde par les forces armées. Il convient à n'importe quel terrain et à n'importe quelle situation. Celui-ci est équipé d'un viseur nocturne pour plus de précision dans l'obscurité. FO min. : 5.}
-{40400}{}{Desert Eagle (Exp. Mag.)}
+{40400}{}{Desert Eagle (chargeur étendu)}
 {40401}{}{Ancien pistolet Desert Eagle, version .44 Magnum. Grâce aux films de la fin du 20ème siècle, il est devenu l'un des pistolets les plus populaires de tous les temps. Celui-ci est muni d'un chargeur surdimensionné, juste pour rire ! FO min. : 4.}
 {40500}{}{Fusil d'assaut (Exp. Mag.)}
 {40501}{}{Ce fusil d'assaut a un chargeur surdimensionné de type militaire. Sa capacité accrue rend son utilisation encore plus amusante. FO min. : 5.}
@@ -812,8 +812,8 @@
 {41101}{}{La deuxième génération du passe-partout électronique Micromanipulator FingerStuff de Wattz Electronics. Pour tous les problèmes de verrous électroniques et systèmes de sécurité. La version modèle II comprend un logiciel mis à niveau et des outils d'interfaçage.}
 {41200}{}{Bidon d'huile}
 {41201}{}{Ceci est un bidon d'Armor-Go. Un lubrifiant polymère pour les super armures de l'époque interplanétaire.}
-{41300}{}{Shock Spear}
-{41301}{}{An electrified polearm. The shaft is made of metal, and the tip has been upgraded with some sort of high-powered tazer. Min ST: 4.}
+{41300}{}{Lance électrique}
+{41301}{}{Une arme d'hast à manche métallique dont la pointe est munie d'un puissant dispositif à décharge électrique. FO min. : 4.}
 {41400}{}{Clé de la cabane de l'Abri 15}
 {41401}{}{Une clé standard.}
 {41500}{}{Lunettes}
@@ -1021,8 +1021,8 @@
 {52201}{}{Un superbe poignard court. La pointe semble conçue pour percer une armure.}
 {52300}{}{Carte d'état-major}
 {52301}{}{Carte d'état-major des environs de la Baie, avec un accent sur la géologie de la région}
-{52400}{}{Desert Robes}
-{52401}{}{This smelly, filthy garment must be made out of some special fabric in order to have withstood the harsh environments of the deep wasteland.}
+{52400}{}{Robe du désert}
+{52401}{}{Pour avoir résisté aux rudes conditions des Terres désolées, cette robe sale et malodorante doit être faite d'un tissu exceptionnel.}
 {52500}{}{Seringue hypodermique}
 {52501}{}{Une sorte d'injecteur médical hi-tech. Tu ne sais pas ce qu'il y a dedans, mais il n'en reste qu'une dose.}
 {52600}{}{Chemise-rouge mort}
@@ -1035,7 +1035,7 @@
 {53000}{}{Couteau du grand méchant}
 {53100}{}{Fusil à plasma du grand méchant}
 {53200}{}{Coffre de la Moto}
-{53201}{}{The trunk is a great place to store your little bit of stuff.}
+{53201}{}{Le coffre est l'endroit idéal pour ranger tes affaires.}
 {53300}{}{Sidecar}
 {53301}{}{Ce sidecar permet de prendre un passager. C'est aussi un super endroit pour stocker plein de trucs.}
 {53400}{}{Clé de Moto}

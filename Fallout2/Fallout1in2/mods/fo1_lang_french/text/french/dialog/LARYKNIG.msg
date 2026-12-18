@@ -33,3 +33,4 @@
 {222}{}{Tu cherches ton chemin ?}
 {223}{}{Je regrette mais je ne peux pas te parler tout de suite.}
 {300}{}{Les armes à énergie augmentent de 5%.}
+{1001}{}{Tu vois Larry.}

@@ -112,11 +112,11 @@
 {203}{}{Tu remarques que le champ est si faible que tu peux le traverser.}
 
 # Fo1in2
-{190}{}{ activates Stealth Boy.}
-{300}{}{Your Melee Damage is increased by 1 point.}
-{301}{}{% Damage Resistance.}
-{305}{}{Dehydrated}
-{306}{}{The dehydration effects have worn off.}
+{190}{}{ active le Stealth Boy.}
+{300}{}{Tes dégâts au corps à corps augmentent d'un point.}
+{301}{}{% de résistance aux dégâts.}
+{305}{}{Déshydratation}
+{306}{}{Les effets de la déshydratation se dissipent.}
 
 ##################################################
 ##################################################
@@ -142,9 +142,9 @@
 #  improper spelling and improper capitalization on purpose
 #  because they are for a character with Intelligence of 3 or less.
 # The same should be done with translated versions.
-{194}{}{Toi bouger, vers moi ! *Fronce les sourcils* } # Call "Step Aside" code
-{195}{}{toi partir, pas besoin ami.} # Telling NPC to leave party
-{196}{}{ami venir avec moi ?} # Request NPC to rejoin party
+{194}{}{Toi bouger ? Toi dans le PASSAGE ! *fronce les sourcils*} # Call "Step Aside" code
+{195}{}{Toi partir, pas besoin ami.} # Telling NPC to leave party
+{196}{}{Nous être amis ?} # Request NPC to rejoin party
 
 # Hireling inspections
 # Spaces at the beginning and end of 198 and 199 are intentional, do not remove them.
@@ -162,7 +162,7 @@
 {210}{}{Armure Tesla.}
 
 # Message trying to steal from things like brahmin, rats, scorpions
-{211}{}{Tu ne peux pas voler sur cette créature.}
+{211}{}{Tu ne peux pas voler cette créature.}
 
 # When trying to steal from The Master
 {225}{}{Bien tenté, mais ça ne fonctionne pas.}

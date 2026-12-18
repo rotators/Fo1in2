@@ -102,24 +102,24 @@
 {2903}{}{Oh, je l'aime bien, je t'assure. Tu le trouveras dans le hall.}
 {2904}{}{C'est au Nord. Attention aux gardes. Ils prennent leur boulot plutôt au sérieux.}
 {2905}{}{Le Hall des Morts. C'est là que Set fait ses affaires. C'est en plein centre de Nécropolis.}
-{2906}{}{You won't find help here.}
-{2907}{}{You're on your own.}
-{2908}{}{We don't trade with the kind of you.}
-{2909}{}{You won't be getting any from me.}
-{2910}{}{The most of us are from a Vault.}
-{2911}{}{The radiation makes it a dangerous place for smooth skins. However, we don't care.}
-{2912}{}{If you want to travel the city, you'll have to go through the sewers.}
-{2913}{}{It's when the rain glows?}
-{2914}{}{If you get caught, they'll cut you open.}
-{2915}{}{Don't know, don't care.}
-{2916}{}{Unlike smooth skins, we don't bother about radiation.}
-{2917}{}{It's east of here. You'll get there through the sewers.}
-{2918}{}{The ones at the Watershed? They'll beat you to a pulp.}
-{2919}{}{I've seen one of them Mutants at the Watershed smash a smooth skin once.}
-{2920}{}{Sure like the taste.}
-{2921}{}{Maybe Set has a job for you.}
-{2922}{}{The sewers are the only way past most of the debris in the city.}
-{2923}{}{That's us.}
+{2906}{}{Tu ne trouveras pas d'aide ici.}
+{2907}{}{Tu ne peux compter que sur toi.}
+{2908}{}{On fait pas de commerce avec les gens de ton espèce.}
+{2909}{}{Tu n'en auras pas de ma part.}
+{2910}{}{La plupart d'entre nous viennent d'un Abri.}
+{2911}{}{Avec toutes ces radiations, c'est dangereux pour les peaux douces. Nous, ça nous fait rien.}
+{2912}{}{Pour circuler en ville, il faut passer par les égouts.}
+{2913}{}{C'est quand la pluie brille ?}
+{2914}{}{Si on te prend, on t'étripe.}
+{2915}{}{J'en sais rien et je m'en fiche.}
+{2916}{}{Les radiations, ça nous fait rien, contrairement aux peaux douces.}
+{2917}{}{C'est à l'est. Passe par les égouts.}
+{2918}{}{Ceux du Réservoir ? Ils vont te réduire en bouillie.}
+{2919}{}{J'ai déjà vu un de ces mutants du Réservoir écrabouiller une peau douce.}
+{2920}{}{J'adore le goût, en tout cas.}
+{2921}{}{Set a peut-être du travail pour toi.}
+{2922}{}{Les égouts sont le seul moyen de contourner la plupart des décombres en ville.}
+{2923}{}{C'est nous.}
 
 #
 # HOTEL.MAP
@@ -156,24 +156,24 @@
 {3503}{}{Oh, je l'aime bien, je t'assure. Tu le trouveras à la Galerie.}
 {3504}{}{C'est au Nord. Attention aux gardes. Ils prennent leur boulot plutôt au sérieux.}
 {3505}{}{Le Hall des Morts. C'est là que Set fait ses affaires. C'est en plein centre de Nécropolis.}
-{3506}{}{You won't find help here.}
-{3507}{}{You're on your own.}
-{3508}{}{We do trade with the Crimson Caravan every once in a while. They come from the Hub.}
-{3509}{}{You won't be getting any from me.}
-{3510}{}{The most of us are from a Vault.}
-{3511}{}{The radiation makes it a dangerous place for smooth skins. However, we don't care.}
-{3512}{}{You're at the Motel. If you want to travel the city, you'll have to go through the sewers.}
-{3513}{}{It's when the rain glows?}
-{3514}{}{If you get caught, they'll cut you open.}
-{3515}{}{It's a place few days somewhere west of here.}
-{3516}{}{Unlike smooth skins, we don't bother about radiation.}
-{3517}{}{Are you daft? This is the Motel!}
-{3518}{}{The ones at the Watershed? They'll beat you to a pulp.}
-{3519}{}{I've seen one of them Mutants at the Watershed smash a smooth skin once.}
-{3520}{}{Sure like the taste.}
-{3521}{}{There's no job for you here.}
-{3522}{}{The sewers are the only way past most of the debris in the city.}
-{3523}{}{That's us.}
+{3506}{}{Tu ne trouveras pas d'aide ici.}
+{3507}{}{Tu ne peux compter que sur toi.}
+{3508}{}{On fait parfois du commerce avec la Caravane Écarlate. Ils viennent du Centre.}
+{3509}{}{Tu n'en auras pas de ma part.}
+{3510}{}{La plupart d'entre nous viennent d'un Abri.}
+{3511}{}{Avec toutes ces radiations, c'est dangereux pour les peaux douces. Nous, ça nous fait rien.}
+{3512}{}{Tu es au motel. Pour circuler en ville, il faut passer par les égouts.}
+{3513}{}{C'est quand la pluie brille ?}
+{3514}{}{Si on te prend, on t'étripe.}
+{3515}{}{C'est à quelques jours de marche vers l'ouest.}
+{3516}{}{Les radiations, ça nous fait rien, contrairement aux peaux douces.}
+{3517}{}{T'es bête ou quoi ? Ici, c'est le motel !}
+{3518}{}{Ceux du Réservoir ? Ils vont te réduire en bouillie.}
+{3519}{}{J'ai déjà vu un de ces mutants du Réservoir écrabouiller une peau douce.}
+{3520}{}{J'adore le goût, en tout cas.}
+{3521}{}{Pas de travail pour toi ici.}
+{3522}{}{Les égouts sont le seul moyen de contourner la plupart des décombres en ville.}
+{3523}{}{C'est nous.}
 
 #
 # WATRSHD.MAP
@@ -285,6 +285,24 @@
 {4103}{}{Oh, je l'aime bien, je t'assure. Tu le trouveras dans le hall.}
 {4104}{}{Attention aux gardes. Ils prennent leur boulot plutôt au sérieux.}
 {4105}{}{Le Hall des Morts. C'est là que Set fait ses affaires. C'est en plein centre de Nécropolis.}
+{4106}{}{Tu ne trouveras pas d'aide ici.}
+{4107}{}{Les Enfants de la Cathédrale pourront peut-être t'aider.}
+{4108}{}{On fait parfois du commerce avec la Caravane Écarlate. Ils viennent du Centre.}
+{4109}{}{Tu n'en auras pas de ma part.}
+{4110}{}{Tu savais qu'il y avait un vieil Abri juste sous le Réservoir ?}
+{4111}{}{Avec toutes ces radiations, c'est dangereux pour les peaux douces. Nous, ça nous fait rien.}
+{4112}{}{Tu es au motel. Pour circuler en ville, il faut passer par les égouts.}
+{4113}{}{C'est quand la pluie brille ?}
+{4114}{}{Si on te prend, on t'étripe.}
+{4115}{}{C'est à quelques jours de marche vers l'ouest.}
+{4116}{}{Les radiations, ça nous fait rien, contrairement aux peaux douces.}
+{4117}{}{C'est quelque part à l'est. Il faut passer par les égouts pour y aller.}
+{4118}{}{Set est furieux. Ils occupent le Réservoir et il peut rien y faire.}
+{4119}{}{Ils se sont installés dans un bâtiment au sud-ouest du Réservoir.}
+{4120}{}{J'adore le goût, en tout cas.}
+{4121}{}{Set a peut-être du travail pour toi. Va le voir au Hall des Morts si ce n'est pas déjà fait.}
+{4122}{}{Les égouts sont le seul moyen de contourner la plupart des décombres en ville.}
+{4123}{}{C'est nous.}
 
 #
 # VAULT13.MAP
@@ -400,6 +418,19 @@
 {4707}{}{Le médecin est au premier étage, dans le labo médical. Vas-y si tu t'es fait mal.}
 {4708}{}{Le médecin est au premier étage, dans le labo médical. Vas-y si tu t'es fait mal.}
 {4709}{}{La bibliothèque est dans l'aile Ouest au troisième étage. C'est là que se trouvent les ordinateurs de recherche.}
+{4710}{}{C'est vrai, les gens ont peur et font des réserves d'eau. Certains ont même essayé d'en voler dans la réserve !}
+{4711}{}{Après ton départ de l'Abri, ça jasait. C'est vrai que la grotte est pleine de rats vraiment énormes ?}
+{4712}{}{Ton lit doit te manquer après tout ce temps passé dehors !}
+{4713}{}{Si tu cherches le Dirigeant, il doit être au centre de commandement.}
+{4714}{}{Désolé, je ne veux pas en parler.}
+{4715}{}{Je crois qu'elle est dans les quartiers d'habitation.}
+{4716}{}{C'est vraiment triste, ce qui lui est arrivé !}
+{4717}{}{Je ne l'ai pas beaucoup vu ces derniers temps. Il est peut-être dans sa chambre, dans les quartiers d'habitation.}
+{4718}{}{Oh, je ne lui parle plus beaucoup.}
+{4719}{}{On garde de l'eau en réserve, maintenant. Un garde veille à ce que personne n'en vole !}
+{4720}{}{On dit qu'il y a encore trop de radiations dehors pour qu'on puisse y vivre en sécurité.}
+{4721}{}{Désolé, je n'en sais vraiment rien.}
+{4722}{}{Le Dirigeant ne t'a pas dit ce qu'il fallait faire ?}
 
 #
 # JUNKENT.MAP
@@ -514,6 +545,25 @@
 {7106}{}{C'est un grand bâtiment au Nord-Ouest de la ville.}
 {7107}{}{Le magasin de Killian ? Au centre de la ville.}
 {7108}{}{J'sais pas, mais rien qu'le nom m'fout les jetons.}
+{7109}{}{Si tu as besoin de soins, le Doc Morbide peut sûrement t'aider. Sa clinique est juste au coin.}
+{7110}{}{Killian Darkwater tient le magasin de la ville. Tu y trouveras sans doute ce qu'il te faut.}
+{7111}{}{Quelques gardes patrouillent dans les Terres désolées. C'est dangereux, mais on se débrouille.}
+{7112}{}{Pour boire un coup, va au Skum Pitt, au nord de la ville. Pour acheter ou vendre, la boutique de Killian est en plein centre. Et si tu veux perdre, il y a le casino de Gizmo à l'ouest.}
+{7113}{}{Heureusement qu'il n'a pas plu comme ça depuis un moment.}
+{7114}{}{Si on te prend à voler, on te pend.}
+{7115}{}{La Cité des Morts, c'est ça ? On n'a entendu que des histoires et des rumeurs.}
+{7116}{}{Tout ce que je sais, c'est que c'est loin au sud.}
+{7117}{}{Tu sais... des trucs.}
+{7118}{}{C'est le bar du coin. On y mange pas mal et la bière est excellente.}
+{7119}{}{Les Skulz, c'est une bande de voyous à la solde de Gizmo. Heureusement, ils ne font pas trop d'histoires.}
+{7120}{}{Ici, ils ne nous posent pas trop de problèmes. Paraît que c'est bien pire au nord.}
+{7121}{}{Si tu cherches où dormir, essaie l'hôtel.}
+{7122}{}{J'en prendrais bien une, là.}
+{7123}{}{Sans elles, pas de commerce avec le Centre.}
+{7124}{}{Parles-en à Lars ou à Killian.}
+{7125}{}{C'est le sergent de la garde de Dépôtville.}
+{7126}{}{C'est un des Skulz.}
+{7127}{}{Le Skum Pitt lui appartient.}
 
 #
 # JUNKCSNO.MAP
@@ -628,6 +678,24 @@
 {7706}{}{C'est Gizmo qui le dirige. Fais attention aux machines à sous, tu peux y laisser ta chemise.}
 {7707}{}{Darkwaters ? Au centre de la ville. Avec lui, tu peux troquer ou payer cash.}
 {7708}{}{J'en ai entendu parler mais je l'ai jamais vu. Il paraît qu'il rôde dans le désert et qu'il frappe surtout la nuit.}
+{7709}{}{Si tu as besoin de soins, le Doc Morbide peut sûrement t'aider. Sa clinique est au sud d'ici.}
+{7710}{}{Killian Darkwater tient le magasin de la ville. Tu y trouveras sans doute ce qu'il te faut.}
+{7711}{}{Quelques gardes patrouillent dans les Terres désolées. C'est dangereux, mais on se débrouille.}
+{7712}{}{Pour boire un coup, va au Skum Pitt. La boutique de Killian est au sud. Pour t'amuser, le casino de Gizmo est juste au coin.}
+{7713}{}{Heureusement qu'il n'a pas plu comme ça depuis un moment.}
+{7714}{}{Si on te prend à voler, on te pend.}
+{7715}{}{La Cité des Morts, c'est ça ? On n'a entendu que des histoires et des rumeurs.}
+{7716}{}{Tout ce que je sais, c'est que c'est loin au sud.}
+{7717}{}{Tu sais... des trucs.}
+{7718}{}{C'est le bar du coin. On y mange pas mal et la bière est excellente.}
+{7719}{}{Pourquoi cette question ? Tu cherches les ennuis ?}
+{7720}{}{Ici, ils ne nous posent pas trop de problèmes. Paraît que c'est bien pire au nord.}
+{7721}{}{Si tu cherches où dormir, essaie l'hôtel.}
+{7722}{}{J'en prendrais bien une, là.}
+{7723}{}{Tu as goûté notre viande séchée maison ? C'est bien meilleur que l'iguane.}
+{7724}{}{Je sais pas. Tu as essayé de parler à Gizmo ? Il tient le casino.}
+{7725}{}{C'est un des Skulz.}
+{7726}{}{Le Skum Pitt lui appartient.}
 
 #
 # JUNKKILL.MAP
@@ -742,6 +810,24 @@
 {8306}{}{C'est Gizmo qui le dirige. Attention aux machines à sous, tu peux y laisser ta chemise.}
 {8307}{}{Darkwaters ? Au centre de la ville. Avec lui, tu peux troquer ou payer cash.}
 {8308}{}{J'en ai entendu parler mais je l'ai jamais vu. Il paraît qu'il rôde dans le désert et qu'il frappe surtout la nuit.}
+{8309}{}{Si tu as besoin de soins, le Doc Morbide peut sûrement t'aider. Sa clinique est au sud d'ici.}
+{8310}{}{Killian Darkwater tient le magasin. Tu y trouveras sans doute ce qu'il te faut.}
+{8311}{}{Quelques gardes patrouillent dans les Terres désolées. C'est dangereux, mais on se débrouille.}
+{8312}{}{La boutique de Killian est juste au coin. Pour boire un coup, le Skum Pitt est au nord. Et pour t'amuser, il y a le casino de Gizmo.}
+{8313}{}{Heureusement qu'il n'a pas plu comme ça depuis un moment.}
+{8314}{}{Si on te prend à voler, on te pend.}
+{8315}{}{La Cité des Morts, c'est ça ? On n'a entendu que des histoires et des rumeurs.}
+{8316}{}{Tout ce que je sais, c'est que c'est loin au sud.}
+{8317}{}{Tu sais... des trucs.}
+{8318}{}{C'est le bar du coin. On y mange pas mal et la bière est excellente.}
+{8319}{}{Pourquoi cette question ? Tu cherches les ennuis ?}
+{8320}{}{Ici, ils ne nous posent pas trop de problèmes. Paraît que c'est bien pire au nord.}
+{8321}{}{Si tu cherches où dormir, essaie l'hôtel.}
+{8322}{}{J'en prendrais bien une, là.}
+{8323}{}{Tu as goûté notre viande séchée maison ? C'est bien meilleur que l'iguane.}
+{8324}{}{Je sais pas. Tu as essayé de parler à Gizmo ?}
+{8325}{}{C'est un des Skulz.}
+{8326}{}{C'est le patron du Skum Pitt.}
 
 #
 # BROHDENT.MAP  (8800)
@@ -861,6 +947,24 @@
 {8911}{}{C'est eux qui fabriquent les armes pour la Confrérie.}
 {8912}{}{Ils sont les protecteurs de la Confrérie.}
 {8913}{}{Je vois pas du tout de quoi tu parles.}
+{8914}{}{Tu trouveras le Dr Lorri au niveau 2. Pour l'équipement, adresse-toi à l'intendance. }
+{8915}{}{Ces derniers temps, le général Maxson reste surtout dans sa chambre au niveau 4. Je ne sais pas ce qui se passe avec les autres Anciens.}
+{8916}{}{Rhombus, le chef des Paladins ? Il est au niveau 1.}
+{8917}{}{Vree est à la bibliothèque, au niveau 3.}
+{8918}{}{Le Dr Lorri peut te soigner. Va la voir à l'infirmerie, au niveau 2.}
+{8919}{}{On fait parfois du commerce avec quelques marchands de l'extérieur. C'est tout.}
+{8920}{}{Le monde extérieur ne nous fait pas peur.}
+{8921}{}{Le Dr Lorri doit être à l'infirmerie, au niveau 2.}
+{8922}{}{Nos super armures nous protègent des radiations extérieures.}
+{8923}{}{Des Frères ont été expulsés pour moins que ça.}
+{8924}{}{On ne confie pas une super armure à n'importe qui ! En principe, il faut une formation poussée. Les Anciens font parfois des exceptions, apparemment.}
+{8925}{}{Talus est le second de Rhombus, le chef des Paladins.}
+{8926}{}{Tu sais, là où on conserve les archives historiques ? La bibliothèque est au niveau 3. Vree doit aussi être dans le coin.}
+{8927}{}{Il dirige l'intendance au niveau 1. Si tu as besoin de quelque chose, il faudra passer par lui.}
+{8928}{}{Tu le trouveras sûrement à l'atelier du niveau 3, à bricoler sur un de ses projets.}
+{8929}{}{Tu vois des enclos à bétail par ici ?}
+{8930}{}{Aucune idée.}
+{8931}{}{Il y a une dizaine d'années, on a envoyé des Chevaliers en reconnaissance. Ils n'ont trouvé que des ruines. Personne ne sait ce qui s'est passé.}
 
 #
 # BROHD12.MAP   (9400)
@@ -1213,6 +1317,15 @@
 {11307}{}{Je regrette, jamais entendu parler.}
 {11308}{}{Je regrette, je vois pas de quoi tu parles.}
 {11309}{}{Je vois pas du tout de quoi tu veux parler.}
+{11310}{}{L'Unité est la seule aide dont nous ayons besoin, mais si tu souffres, le Dr Wu peut te soulager.}
+{11311}{}{Il y a une petite boutique dans notre grande Cathédrale.}
+{11312}{}{Le Grand Prêtre dit que nous ferons des Terres désolées un monde meilleur pour tous !}
+{11313}{}{Le Grand Prêtre saura sûrement te guider.}
+{11314}{}{C'est ce qui a créé les mutants, je crois.}
+{11315}{}{N'aie crainte ! Quels que soient tes péchés passés, la Sainte Flamme t'accueille.}
+{11316}{}{Il instruit les enfants.}
+{11317}{}{Je ne l'aime pas beaucoup, mais mes sentiments n'ont aucune importance.}
+{11318}{}{Oui, à quel sujet ?}
 
 #
 # CHILDRN2.MAP (11800)
@@ -1449,6 +1562,14 @@
 {15514}{}{Pourquoi on les écrase pas complètement, ça me dépasse !}
 {15515}{}{Pourquoi on les écrase pas complètement, ça me dépasse !}
 {15516}{}{C'est nous, eh patate !}
+{15517}{}{Garl commande les Khans ! C'est l'homme le plus craint des Terres désolées. Le fais pas chier si tu tiens à la vie.}
+{15518}{}{Tu te crois drôle ?}
+{15519}{}{On fait pas de commerce. On prend ce qui nous revient.}
+{15520}{}{C'est ici qu'on vit. Ici, on est libres.}
+{15521}{}{Il y a un petit village au nord-ouest d'ici, les Sables Ombragés.}
+{15522}{}{Les quoi ?}
+{15523}{}{Merde, on prend juste ce qui nous revient.}
+{15524}{}{On en pique parfois aux Sables Ombragés. Elles sont bonnes.}
 
 
 #
@@ -1565,6 +1686,17 @@
 {16107}{}{C'est le chef de notre communauté. Un vrai héros. Tu le trouveras toujours occupé dans la salle communale.}
 {16108}{}{Il travaille avec Aradesh à notre sécurité.}
 {16109}{}{C'est notre médecin. Va le voir si tu as des blessures.}
+{16110}{}{Si tu as besoin de soins, va voir Razlo, notre médecin. Il habite au sud-ouest.}
+{16111}{}{Il reste un marchand au village. Tu le trouveras dans les parages.}
+{16112}{}{Méfie-toi des radscorpions, dehors.}
+{16113}{}{Il n'y a pas grand-chose. Ici, c'est nos champs et nos brahmines. Si tu cherches Seth, il doit être au poste de garde, à l'ouest.}
+{16114}{}{Seth et les gardes veillent sans relâche sur notre village.}
+{16115}{}{Attention à leur queue. Sans traitement, leur venin peut être mortel.}
+{16116}{}{Franchement, ils me font encore plus peur que les Khans.}
+{16117}{}{On avait plus de brahmines avant, mais il y a quelques mois, des pillards ont attaqué dans la plaine et on en a perdu plusieurs.}
+{16118}{}{Juste à la sortie du village. On y emmène paître les brahmines.}
+{16119}{}{Va parler à Aradesh si ce n'est pas déjà fait.}
+{16120}{}{Ian est un de nos gardes. Il a été blessé quand des pillards ont attaqué sa caravane. Depuis, il vit avec nous.}
 
 #
 # SHADYW.MAP
@@ -1680,6 +1812,18 @@
 {16707}{}{C'est le chef de notre communauté. Un vrai héros. Tu le trouveras toujours occupé dans la salle communale.}
 {16708}{}{Il travaille avec Aradesh à notre sécurité.}
 {16709}{}{C'est notre médecin. Va le voir si tu as des blessures.}
+{16710}{}{Razlo est notre médecin. Si tu as besoin de soins, il habite au sud-ouest.}
+{16711}{}{Bien sûr qu'on fait du commerce. Avec un peu de chance, il reste un marchand au village. Cherche du côté est.}
+{16712}{}{Méfie-toi des radscorpions, dehors.}
+{16713}{}{Il n'y a pas grand-chose. Le poste de garde est à droite de l'entrée. Tu y trouveras Seth. Les champs sont à l'est, près de l'enclos des brahmines.}
+{16714}{}{Seth et les gardes veillent sans relâche sur notre village.}
+{16715}{}{Attention à leur queue. Sans traitement, leur venin peut être mortel.}
+{16716}{}{Franchement, ils me font encore plus peur que les Khans.}
+{16717}{}{On avait plus de brahmines avant, mais il y a quelques mois, des pillards ont attaqué dans la plaine et on en a perdu plusieurs.}
+{16718}{}{Juste à la sortie du village. On y emmène paître les brahmines.}
+{16719}{}{Va parler à Aradesh si ce n'est pas déjà fait.}
+{16720}{}{Ian est un de nos gardes. Il a été blessé quand des pillards ont attaqué sa caravane. Depuis, il vit avec nous.}
+{16721}{}{La plupart d'entre nous viennent de l'Abri 15.}
 
 #
 #  ADYTUM
@@ -1803,6 +1947,15 @@
 {17915}{}{T'es con ou quoi ? Le Cimetière de L.A. c'est ici ; t'es dedans mec.}
 {17916}{}{T'es con ou quoi ? Le Cimetière de L.A. c'est ici ; t'es dedans mec.}
 {17917}{}{T'es con ou quoi ? Le Cimetière de L.A. c'est ici ; t'es dedans mec.}
+{17918}{}{Dans le coin, il y a les Disciples, les Écorcheurs et les Contrebandiers.}
+{17919}{}{Les Régulateurs abattent les voleurs sur place.}
+{17920}{}{Bien sûr que je sais ce que c'est, une brahmine ! T'es bête ou quoi ?}
+{17921}{}{Tout ce que je sais, c'est qu'il vaut mieux éviter cet endroit.}
+{17922}{}{J'ai entendu des rumeurs. À mon avis, c'est des conneries.}
+{17923}{}{Tu as déjà parlé à Chuck ? Il est cinglé.}
+{17924}{}{Il est dans le coin.}
+{17925}{}{C'est le chef des Régulateurs.}
+{17926}{}{Je ne sais pas.}
 
 #
 # Info level 2 [People who know something]
@@ -1925,6 +2078,15 @@
 {18115}{}{T'es con ou quoi ? Le Cimetière de L.A. c'est ici ; t'es dedans mec.}
 {18116}{}{T'es con ou quoi ? Le Cimetière de L.A. c'est ici ; t'es dedans mec.}
 {18117}{}{T'es con ou quoi ? Le Cimetière de L.A. c'est ici ; t'es dedans mec.}
+{18118}{}{Les Disciples sont au nord et les Écorcheurs traînent à l'est d'ici.}
+{18119}{}{Les Régulateurs abattent les voleurs sur place.}
+{18120}{}{Si tu voyages avec des brahmines, les gangs vont te prendre pour cible, c'est sûr.}
+{18121}{}{C'est l'ancien repaire des Éventreurs.}
+{18122}{}{On dit qu'ils ont un nid à l'est du territoire des Écorcheurs. Je ne l'ai jamais vu.}
+{18123}{}{Les gens parlent beaucoup.}
+{18124}{}{Le devin ? Il est sous sa tente, au sud-est du Sanctuaire.}
+{18125}{}{C'est le chef des Régulateurs. D'habitude, il est près de l'entrée.}
+{18126}{}{Tu pourrais en parler à Jon Zimmerman.}
 
 #
 # Info level 3 [People who know more than something but less than everything]
@@ -2047,6 +2209,15 @@
 {18315}{}{Le Cimetière de Los Angeles est ce qui reste de l'ancienne ville de Los Angeles. On se trouve au milieu du Cimetière.}
 {18316}{}{Le Cimetière de Los Angeles est ce qui reste de l'ancienne ville de Los Angeles. On se trouve au milieu du Cimetière.}
 {18317}{}{Le Cimetière de Los Angeles est ce qui reste de l'ancienne ville de Los Angeles. On se trouve au milieu du Cimetière.}
+{18318}{}{Les Disciples sont au nord et les Écorcheurs à l'est. Si tu traverses le vieux cinéma au nord d'ici, tu trouveras aussi les Contrebandiers.}
+{18319}{}{Il y a beaucoup de crimes au Cimetière. Les Régulateurs font tout leur possible pour en préserver le Sanctuaire.}
+{18320}{}{Les caravanes paient cher pour se faire protéger ici. Sinon, elles perdent vite leurs brahmines.}
+{18321}{}{Les Éventreurs y avaient leur repaire avant que quelque chose les chasse.}
+{18322}{}{On dit qu'ils ont un nid à l'est du territoire des Écorcheurs. Je ne l'ai jamais vu.}
+{18323}{}{Les gens parlent beaucoup.}
+{18324}{}{Le devin ? Il est sous sa tente, au sud-est du Sanctuaire.}
+{18325}{}{C'est le chef des Régulateurs. D'habitude, il est près de l'entrée.}
+{18326}{}{Tu pourrais demander à Miles ou à Sammael.}
 
 #
 #    FOLLOWERS OF THE APOCALYPSE
@@ -2163,6 +2334,7 @@
 {18508}{}{Je regrette, je ne peux rien pour toi.}
 {18509}{}{C'est notre chef.}
 {18510}{}{C'est ici.}
+{18511}{}{Désolé, je ne peux pas t'aider.}
 
 # Info level 2 [People who know something]
 {18600}{}{Le Sanctuaire}
@@ -2276,6 +2448,7 @@
 {18708}{}{Pour ça, je peux rien pour toi.}
 {18709}{}{C'est notre chef. Son ambition est de restaurer la paix dans un monde en discorde.}
 {18710}{}{Ici, c'est le Cimetière de L'Os Angeles, les restes de l'ancienne ville de Los Angeles.}
+{18711}{}{Tu as déjà parlé à Nicole ?}
 
 #
 # Info level 3 [People who know more than something but less than everything]
@@ -2391,6 +2564,21 @@
 {18908}{}{J'ai bien lu des choses sur la technologie des Abris, mais ça me dépasse un peu.}
 {18909}{}{Nicole est notre chef. Son ambition est d'apporter la paix - par la clairvoyance et la spiritualité - dans un monde brisé par la guerre.}
 {18910}{}{Ici c'est le coeur du Cimetière de L'Os Angeles, qui doit son nom à l'ancienne ville de Los Angeles et aux squelettes qui jonchaient cet endroit après la Bombe.}
+{18911}{}{La Cité des Morts ? Les marchands nous en ont parlé, mais je n'y suis jamais allé.}
+{18912}{}{Il paraît que c'est une vaste zone radioactive, très loin au sud.}
+{18913}{}{C'est la soi-disant police du Sanctuaire. Évite-les, on ne peut pas leur faire confiance.}
+{18914}{}{Les récupérateurs fouillent le Cimetière à la recherche de matériel de valeur. Sammael les dirige.}
+{18915}{}{Le Cimetière de L.A., c'est ce qui reste de l'ancienne ville de Los Angeles. On est en plein milieu.}
+{18916}{}{Désolé, personne ici ne peut vraiment t'aider pour ça.}
+{18917}{}{C'est dur de grandir au Cimetière. Si la faim ne te tue pas, la drogue ou les gangs s'en chargeront probablement.}
+{18918}{}{Les Disciples sont au nord et les Écorcheurs à l'est. Si tu traverses le vieux cinéma au nord d'ici, tu trouveras aussi les Contrebandiers.}
+{18919}{}{Il y a beaucoup de crimes au Cimetière. Les Régulateurs font tout leur possible pour en préserver le Sanctuaire.}
+{18920}{}{Les caravanes paient cher pour se faire protéger ici. Sinon, elles perdent vite leurs brahmines.}
+{18921}{}{Les Éventreurs y avaient leur repaire avant que quelque chose les chasse.}
+{18922}{}{Tu sais... des trucs.}
+{18923}{}{On dit qu'ils ont un nid à l'est du territoire des Écorcheurs. Je ne l'ai jamais vu.}
+{18924}{}{Pour échanger des provisions, va au Sanctuaire. Pour des armes, essaie les Contrebandiers, à l'est du vieux cinéma.}
+{18925}{}{Nicole nous dirige. Elle a peut-être du travail pour toi.}
 
 #
 # MBENT.MAP     (19000)
@@ -3077,6 +3265,28 @@
 {22714}{}{C'est là qu'habitent tous les riches marchands. Daren Hightower, le chef des Marchands d'Eau, Il y a une grosse baraque.}
 {22715}{}{Une légende pour intimider les gosses.}
 {22716}{}{Je sais rien là-dessus.}
+{22717}{}{Les trois grandes compagnies de caravanes du Centre sont la Caravane Écarlate, les Marchands du Lointain et les Marchands d'Eau.}
+{22718}{}{Ce n'est pas ce dont parlent sans arrêt les Enfants de la Cathédrale ?}
+{22719}{}{Tu es juste à l'entrée principale du Centre !}
+{22720}{}{C'est un petit village dans le Cimetière.}
+{22721}{}{Ils fabriquent et vendent des armes.}
+{22722}{}{Les Enfants de la Cathédrale tiennent un hôpital au sud-est de la ville, près des Marchands d'Eau.}
+{22723}{}{Avec toutes ces caravanes qui sillonnent les Terres désolées, le commerce prospère au Centre.}
+{22724}{}{Suis la route vers le sud pour rejoindre le centre-ville. De là, les Hauteurs sont à l'ouest, la Vieille Ville à l'est et les Marchands d'Eau au sud.}
+{22725}{}{On raconte qu'il existe un Cercle des Voleurs au Centre. Des conneries, à mon avis. Le shérif Greene les aurait déjà arrêtés.}
+{22726}{}{Les brahmines sont essentielles au Centre. Sans elles, on n'en serait pas là.}
+{22727}{}{Je suis presque sûr que la Confrérie de l'Acier est derrière les disparitions de caravanes.}
+{22728}{}{Les drogués et les mutants traînent dans la Vieille Ville. Évite-les.}
+{22729}{}{Le shérif dirige la police et fait régner l'ordre au Centre.}
+{22730}{}{Le magasin Tout-en-Un est cher, mais c'est le meilleur du quartier du marché.}
+{22731}{}{Pour des armes, la boutique de Beth est la meilleure du marché.}
+{22732}{}{À court de capsules ? Les Amis Prêteurs peuvent te dépanner.}
+{22733}{}{Le Faucon Maltais est une boîte de nuit à l'ouest du centre-ville.}
+{22734}{}{Suis la route vers le sud jusqu'au marché. Le magasin d'armes, l'Armurerie, les Amis Prêteurs et le Faucon Maltais sont tous dans ce quartier.}
+{22735}{}{Tu devrais trouver du travail dans une grande compagnie de caravanes. Au bout de la route, il y a les Marchands du Lointain, la Caravane Écarlate et les Marchands d'Eau.}
+{22736}{}{Les caravanes disparaissent et personne ne sait ce qui leur arrive. Les Marchands du Lointain semblent les plus touchés.}
+{22737}{}{Le Faucon Maltais, au marché, lui appartient.}
+{22738}{}{Butch dirige les Marchands du Lointain. C'est un type bien. Il est dans son bureau au centre-ville.}
 
 #
 # HUBDWNTN.MAP  (23800)
@@ -3198,6 +3408,31 @@
 {23914}{}{C'est là qu'habitent tous les riches marchands. Daren Hightower, le chef des Marchands d'Eau, il y a une grosse baraque.}
 {23915}{}{Une légende pour intimider les gosses.}
 {23916}{}{Je sais rien là-dessus.}
+{23917}{}{Les trois grandes compagnies de caravanes du Centre sont la Caravane Écarlate, les Marchands du Lointain et les Marchands d'Eau.}
+{23918}{}{Ce n'est pas ce dont parlent sans arrêt les Enfants de la Cathédrale ?}
+{23919}{}{Tu es en plein centre-ville du Centre.}
+{23920}{}{C'est un petit village dans le Cimetière.}
+{23921}{}{Ils fabriquent et vendent des armes.}
+{23922}{}{Les Enfants de la Cathédrale tiennent un hôpital au sud-est de la ville, près des Marchands d'Eau.}
+{23923}{}{Avec toutes ces caravanes qui sillonnent les Terres désolées, le commerce prospère au Centre.}
+{23924}{}{Tu es au centre-ville. Les Hauteurs sont à l'ouest, la Vieille Ville à l'est et les Marchands d'Eau au sud.}
+{23925}{}{On raconte qu'il existe un Cercle des Voleurs au Centre. Des conneries, à mon avis. Le shérif Greene les aurait déjà arrêtés.}
+{23926}{}{Les brahmines sont essentielles au Centre. Sans elles, on n'en serait pas là.}
+{23927}{}{Je suis presque sûr que la Confrérie de l'Acier est derrière les disparitions de caravanes.}
+{23928}{}{Les drogués et les mutants traînent dans la Vieille Ville. Évite-les.}
+{23929}{}{Le shérif dirige la police et fait régner l'ordre au Centre.}
+{23930}{}{Le magasin Tout-en-Un est cher, mais c'est le meilleur du quartier du marché.}
+{23931}{}{Pour des armes, la boutique de Beth est la meilleure du marché.}
+{23932}{}{Les Amis Prêteurs prêtent de l'argent.}
+{23933}{}{Le Faucon Maltais est une boîte de nuit. Suis la route qui fait le tour du marché, tu ne peux pas la manquer.}
+{23934}{}{De quoi tu parles ? Tu es au centre-ville, le marché est juste devant toi !}
+{23935}{}{Hope chante au Faucon Maltais. Quel canon !}
+{23936}{}{Tu devrais trouver du travail dans une des grandes compagnies de caravanes du coin.}
+{23937}{}{Les caravanes disparaissent et personne ne sait ce qui leur arrive. Les Marchands du Lointain semblent les plus touchés.}
+{23938}{}{Le Faucon Maltais lui appartient.}
+{23939}{}{Butch dirige les Marchands du Lointain. C'est un type bien.}
+{23940}{}{Beth tient le magasin d'armes. C'est juste au coin.}
+{23941}{}{Lorenzo est le patron des Amis Prêteurs.}
 
 #
 # HUBHEIGT.MAP  (24400)
@@ -3319,6 +3554,27 @@
 {24514}{}{C'est là qu'habitent tous les riches marchands. Daren Hightower, le chef des Marchands d'Eau, il y a une grosse baraque.}
 {24515}{}{Une légende pour intimider les gosses.}
 {24516}{}{Je sais rien là-dessus.}
+{24517}{}{Les trois grandes compagnies de caravanes du Centre sont la Caravane Écarlate, les Marchands du Lointain et les Marchands d'Eau.}
+{24518}{}{Ce n'est pas ce dont parlent sans arrêt les Enfants de la Cathédrale ?}
+{24519}{}{Tu es déjà au Centre, dans le quartier des Hauteurs.}
+{24520}{}{C'est un petit village dans le Cimetière.}
+{24521}{}{Ils fabriquent et vendent des armes.}
+{24522}{}{Les Enfants de la Cathédrale tiennent un hôpital au sud-est de la ville, près des Marchands d'Eau.}
+{24523}{}{Avec toutes ces caravanes qui sillonnent les Terres désolées, le commerce prospère au Centre.}
+{24524}{}{Ici, c'est les Hauteurs. Retourne à l'est pour rejoindre le centre-ville, puis continue vers l'est pour la Vieille Ville. Les Marchands d'Eau sont au sud du centre-ville.}
+{24525}{}{On raconte qu'il existe un Cercle des Voleurs au Centre. Des conneries, à mon avis. Le shérif Greene les aurait déjà arrêtés.}
+{24526}{}{Les brahmines sont essentielles au Centre. Sans elles, on n'en serait pas là.}
+{24527}{}{Je suis presque sûr que la Confrérie de l'Acier est derrière les disparitions de caravanes.}
+{24528}{}{Les drogués et les mutants traînent dans la Vieille Ville. Évite-les.}
+{24529}{}{Le shérif dirige la police et fait régner l'ordre au Centre.}
+{24530}{}{Le magasin Tout-en-Un est cher, mais c'est le meilleur du quartier du marché.}
+{24531}{}{Pour des armes, la boutique de Beth est la meilleure du marché.}
+{24532}{}{À court de capsules ? Les Amis Prêteurs peuvent te dépanner.}
+{24533}{}{Le Faucon Maltais est une boîte de nuit à l'ouest du centre-ville.}
+{24534}{}{Va vers l'est jusqu'au marché. Le magasin d'armes, l'Armurerie, les Amis Prêteurs et le Faucon Maltais sont tous dans ce quartier.}
+{24535}{}{Essaie une grande compagnie de caravanes. Les Marchands du Lointain, la Caravane Écarlate et les Marchands d'Eau sont juste au coin.}
+{24536}{}{Les caravanes disparaissent et personne ne sait ce qui leur arrive. Les Marchands du Lointain semblent les plus touchés.}
+{24537}{}{Le Faucon Maltais, au marché, lui appartient.}
 
 #
 # HUBOLDTN.MAP  (25000)
@@ -3440,6 +3696,27 @@
 {25114}{}{C'est là qu'habitent tous les riches marchands. Daren Hightower, le chef des Marchands d'Eau, y a une grosse baraque.}
 {25115}{}{Une légende pour intimider les gosses.}
 {25116}{}{Je sais rien là-dessus.}
+{25117}{}{Les trois grandes compagnies de caravanes du Centre sont la Caravane Écarlate, les Marchands du Lointain et les Marchands d'Eau.}
+{25118}{}{Ce n'est pas ce dont parlent sans arrêt les Enfants de la Cathédrale ?}
+{25119}{}{Tu es dans la Vieille Ville du Centre.}
+{25120}{}{C'est un petit village dans le Cimetière.}
+{25121}{}{Ils fabriquent et vendent des armes.}
+{25122}{}{Les Enfants de la Cathédrale tiennent un hôpital au sud-est de la ville, près des Marchands d'Eau.}
+{25123}{}{Avec toutes ces caravanes qui sillonnent les Terres désolées, le commerce prospère au Centre.}
+{25124}{}{Ici, c'est la Vieille Ville. À l'ouest, tu trouveras le centre-ville, puis les Hauteurs. Les Marchands d'Eau sont au sud du centre-ville.}
+{25125}{}{Le crime organisé ? Moi, je dis qu'il ne faut pas croire toutes les rumeurs.}
+{25126}{}{Les brahmines sont essentielles au Centre. Sans elles, on n'en serait pas là.}
+{25127}{}{Tu te rends compte ? On dit que le vieux Slappy a vu un Griffemort. Il a toujours eu une case en moins.}
+{25128}{}{Les plus pauvres du Centre. Tu les trouveras ici, dans la Vieille Ville.}
+{25129}{}{Le shérif dirige la police et fait régner l'ordre au Centre.}
+{25130}{}{Le magasin Tout-en-Un est cher, mais c'est le meilleur du quartier du marché.}
+{25131}{}{Pour des armes, la boutique de Beth est la meilleure du marché.}
+{25132}{}{À court de capsules ? Les Amis Prêteurs peuvent te dépanner.}
+{25133}{}{Le Faucon Maltais est une boîte de nuit à l'ouest du centre-ville.}
+{25134}{}{Va vers l'ouest jusqu'au marché. Le magasin d'armes, l'Armurerie, les Amis Prêteurs et le Faucon Maltais sont tous dans ce quartier.}
+{25135}{}{Essaie une grande compagnie de caravanes. Les Marchands du Lointain, la Caravane Écarlate et les Marchands d'Eau sont juste au coin.}
+{25136}{}{Les caravanes disparaissent et personne ne sait ce qui leur arrive. Les Marchands du Lointain semblent les plus touchés.}
+{25137}{}{Le Faucon Maltais, au marché, lui appartient.}
 
 #
 # HUBWATER.MAP  (25600)
@@ -3561,6 +3838,27 @@
 {25714}{}{C'est là qu'habitent tous les riches marchands. Daren Hightower, le chef des Marchands d'Eau, y a une grosse baraque.}
 {25715}{}{Une légende pour intimider les gosses.}
 {25716}{}{Je sais rien là-dessus.}
+{25717}{}{Les trois grandes compagnies de caravanes du Centre sont la Caravane Écarlate, les Marchands du Lointain et les Marchands d'Eau.}
+{25718}{}{Ce n'est pas ce dont parlent sans arrêt les Enfants de la Cathédrale ?}
+{25719}{}{Ici, c'est le Centre.}
+{25720}{}{C'est un petit village dans le Cimetière.}
+{25721}{}{Ils fabriquent et vendent des armes.}
+{25722}{}{Il y a un hôpital au sud-est de la ville, près des Marchands d'Eau.}
+{25723}{}{Avec toutes ces caravanes qui sillonnent les Terres désolées, le commerce prospère au Centre.}
+{25724}{}{Les Marchands d'Eau sont au château d'eau. Au nord, c'est le centre-ville. Les Hauteurs sont à l'ouest du centre-ville et la Vieille Ville à l'est.}
+{25725}{}{On raconte qu'il existe un Cercle des Voleurs au Centre. Des conneries, à mon avis. Le shérif Greene les aurait déjà arrêtés.}
+{25726}{}{Les brahmines sont essentielles au Centre. Sans elles, on n'en serait pas là.}
+{25727}{}{Je suis presque sûr que la Confrérie de l'Acier est derrière les disparitions de caravanes.}
+{25728}{}{Les drogués et les mutants traînent dans la Vieille Ville. Évite-les.}
+{25729}{}{Il dirige la police et veille au maintien de l'ordre au Centre.}
+{25730}{}{Le magasin Tout-en-Un est cher, mais c'est le meilleur du quartier du marché.}
+{25731}{}{Pour des armes, la boutique de Beth est la meilleure du marché.}
+{25732}{}{À court de capsules ? Les Amis Prêteurs peuvent te dépanner.}
+{25733}{}{Le Faucon Maltais est une boîte de nuit à l'ouest du centre-ville.}
+{25734}{}{Va vers le nord jusqu'au marché. Le magasin d'armes, l'Armurerie, les Amis Prêteurs et le Faucon Maltais sont tous dans ce quartier.}
+{25735}{}{Tu pourrais essayer les Marchands d'Eau.}
+{25736}{}{Les caravanes disparaissent et personne ne sait ce qui leur arrive. Les Marchands du Lointain semblent les plus touchés.}
+{25737}{}{Le Faucon Maltais, au marché, lui appartient.}
 
 #
 #    BLADES
@@ -3679,6 +3977,18 @@
 {27510}{}{Nécro... quoi ? C'est macabre.}
 {27511}{}{Tu rigoles, non ?}
 {27512}{}{C'est ici.}
+{27513}{}{Ils nous tirent dessus à vue.}
+{27514}{}{Ils sortent chercher des trucs.}
+{27515}{}{T'es idiot ? Le Cimetière, tu es en plein dedans.}
+{27516}{}{Aucune idée.}
+{27517}{}{C'est dur, dehors.}
+{27518}{}{Il y a les Disciples et les Contrebandiers dans le coin. Au sud, tu trouveras le Sanctuaire.}
+{27519}{}{Le Cimetière est dangereux. Surveille tes arrières, l'ami.}
+{27520}{}{Ouais, moi aussi j'ai faim.}
+{27521}{}{Tout ce que je sais, c'est qu'il vaut mieux éviter cet endroit.}
+{27522}{}{J'ai entendu des rumeurs. À mon avis, c'est des conneries.}
+{27523}{}{Je sais rien, moi.}
+{27524}{}{Ouais, mais pas ici.}
 
 #
 # Info Level 2 [People who know something]
@@ -3796,6 +4106,18 @@
 {27710}{}{C'est une histoire de ville de cannibales, qu'on raconte aux enfants pour les impressionner.}
 {27711}{}{Ca doit être l'endroit où est tombée une tête nucléaire.}
 {27712}{}{C'est ici le Cimetière.}
+{27713}{}{Ils nous protègent des gangs et maintiennent la paix.}
+{27714}{}{Ils sortent fouiller les environs.}
+{27715}{}{T'es idiot ? Le Cimetière, tu es en plein dedans.}
+{27716}{}{On avait un médecin autrefois. Les Régulateurs l'ont exécuté pour vol.}
+{27717}{}{C'est dur de grandir au Cimetière. Si la faim ne te tue pas, la drogue ou les gangs s'en chargeront probablement.}
+{27718}{}{Le Sanctuaire est au sud. Suis la route principale vers l'ouest puis vers le nord pour trouver les Disciples.}
+{27719}{}{Le Cimetière est dangereux. Surveille tes arrières, l'ami.}
+{27720}{}{Si tu voyages avec des brahmines, les gangs vont te prendre pour cible, c'est sûr.}
+{27721}{}{C'est l'ancien repaire des Éventreurs.}
+{27722}{}{On dit qu'ils ont un nid à l'est d'ici, mais je ne l'ai jamais vu.}
+{27723}{}{Les gens parlent beaucoup.}
+{27724}{}{Si tu cherches du travail, tu frappes à la mauvaise porte.}
 
 #
 # Info level 3 [People who know more than something but less than everything]
@@ -3913,6 +4235,19 @@
 {27910}{}{Loin à l'Est d'ici. Il paraît qu'il y a des Goules qui mangent de la chair humaine. Je ne voudrais pas me battre avec eux.}
 {27911}{}{Ce serait, paraît-il, les ruines d'un endroit frappé de plein fouet par une tête nucléaire. Vers le Sud, je crois.}
 {27912}{}{C'est ici.}
+{27913}{}{C'est la police du Sanctuaire. Ils nous traquent et tirent à vue. Leur chef, c'est ce salaud de Caleb.}
+{27914}{}{Les récupérateurs fouillent le Cimetière à la recherche de matériel de valeur. Sammael les dirige.}
+{27915}{}{Le Cimetière de L.A., c'est ce qui reste de l'ancienne ville de Los Angeles. On est en plein milieu.}
+{27916}{}{On avait un médecin. Les Régulateurs l'ont exécuté pour « vol de provisions ». En réalité, il refusait de travailler exclusivement pour eux.}
+{27917}{}{C'est dur de grandir au Cimetière. Si la faim ne te tue pas, la drogue ou les gangs s'en chargeront probablement.}
+{27918}{}{Le Sanctuaire est au sud, les Disciples au nord-ouest. Si tu traverses le vieux cinéma à l'est, tu trouveras les Contrebandiers.}
+{27919}{}{Il y a beaucoup de crimes au Cimetière. On nous en attribue certains, mais à mon avis les Régulateurs font bien pire.}
+{27920}{}{Les caravanes paient cher pour se faire protéger ici. Sinon, elles perdent vite leurs brahmines.}
+{27921}{}{Les Éventreurs y avaient leur repaire avant que quelque chose les chasse.}
+{27922}{}{On dit qu'ils ont un nid à l'est d'ici, mais je ne l'ai jamais vu.}
+{27923}{}{Certains disent que le Griffemort a pris possession du vieux cinéma.}
+{27924}{}{Le grand patron des Régulateurs. Il sort rarement du Sanctuaire. Il sait qu'on essaierait de l'abattre.}
+{27925}{}{Si tu cherches du travail, tu frappes à la mauvaise porte.}
 
 #
 #   GUN RUNNERS
@@ -4028,6 +4363,17 @@
 {28707}{}{Ouais, une petite ville au Nord du Centre.}
 {28708}{}{Quoi ?}
 {28709}{}{C'est ici.}
+{28710}{}{C'est Zack, dans le fort, qui s'occupe du commerce.}
+{28711}{}{Débrouille-toi.}
+{28712}{}{Dans les ruines, évite de te retrouver au milieu d'une guerre de gangs.}
+{28713}{}{Il n'y a pas beaucoup d'endroits où aller d'ici, hein ?}
+{28714}{}{On surveille tes moindres gestes.}
+{28715}{}{Tu en as vu dans le coin ?}
+{28716}{}{Les Éventreurs y avaient leur repaire.}
+{28717}{}{Des créatures terribles. Énormes, féroces, avec des griffes acérées.}
+{28718}{}{Tu crois qu'on entend beaucoup de rumeurs ici ?}
+{28719}{}{Des mercenaires engagés pour protéger le Sanctuaire des gangs.}
+{28720}{}{Tu as déjà parlé à Gabriel ?}
 
 #
 # Info Level 2 [People who know something]
@@ -4142,6 +4488,17 @@
 {28907}{}{Une petite ville au Nord du Centre. Plutôt du genre sérieux.}
 {28908}{}{Jamais entendu parler.}
 {28909}{}{On est au Nord du Cimetière.}
+{28910}{}{Pour faire du commerce, adresse-toi à Zack.}
+{28911}{}{Désolé, je ne peux pas t'aider.}
+{28912}{}{Dans les ruines, évite de te retrouver au milieu d'une guerre de gangs.}
+{28913}{}{Il n'y a pas beaucoup d'endroits où aller d'ici, hein ?}
+{28914}{}{On surveille tes moindres gestes.}
+{28915}{}{Tu en as vu dans le coin ?}
+{28916}{}{Les Éventreurs s'y cachaient avant que le Griffemort les chasse.}
+{28917}{}{Des créatures terribles. Énormes, féroces, avec des griffes acérées.}
+{28918}{}{Tu crois qu'on entend beaucoup de rumeurs ici ?}
+{28919}{}{Ces salauds de Régulateurs n'ont pas de coeur. Ils nous saignent à blanc. On fabrique les armes et c'est eux qui s'enrichissent.}
+{28920}{}{Tu sais te battre ?}
 
 #
 # Info Level 3 [People who know more than something but less than everything]
@@ -4256,3 +4613,14 @@
 {29107}{}{C'est une petite ville frontalière, juste au Nord du Centre. Y'a un casino super, dommage que le shérif soit un peu trop autoritaire.}
 {29108}{}{Aucune idée.}
 {29109}{}{Ici c'est le Nord du Cimetière. C'est marrant, les gens qui ne sont pas d'ici, ils en ont fait une blague; quand y'a quelqu'un qui se fait avoir, ils lui disent: Tu l'as dans l'os. Mais, une fois qu'on s'y est fait, c'est pas si mal.}
+{29110}{}{Si tu veux acheter ou vendre, on devrait pouvoir s'entendre.}
+{29111}{}{Désolé, je ne peux pas t'aider.}
+{29112}{}{Dans les ruines, évite de te retrouver au milieu d'une guerre de gangs.}
+{29113}{}{Le vieux cinéma est à l'ouest. Tu le connais forcément, c'est le seul chemin pour arriver jusqu'ici.}
+{29114}{}{On surveille tes moindres gestes.}
+{29115}{}{Tu ne feras jamais passer une brahmine devant ces Griffemorts.}
+{29116}{}{Les Éventreurs s'y cachaient avant que le Griffemort les chasse.}
+{29117}{}{Il y a un nid de ces maudits Griffemorts juste devant notre usine.}
+{29118}{}{Tu crois qu'on entend beaucoup de rumeurs ici ?}
+{29119}{}{Ces salauds de Régulateurs n'ont pas de coeur. Ils nous saignent à blanc. On fabrique les armes et c'est eux qui s'enrichissent.}
+{29120}{}{Va voir Gabriel, il a peut-être du travail pour toi.}

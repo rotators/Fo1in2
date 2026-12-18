@@ -9,116 +9,116 @@
 # IT IS PROBABLY BEST TO NOT TRANSLATE ANY OF THIS
 # IT IS PROBABLY BEST TO NOT TRANSLATE ANY OF THIS
 #
-{100}{}{Do you wish to enter the debug dialog? [If unsure, click No]}
-{101}{}{Roll back the clock (Might Crash, especially after 2161/11/03).}
-{102}{}{Okay. How much? [Numbers at beginning are number you can hit to choose that selection]}
-{103}{}{One second  [10 ticks]}
-{104}{}{One minute}
-{105}{}{One hour}
-{106}{}{One day}
-{107}{}{One week}
-{108}{}{One month [30 days]}
-{109}{}{Six months}
-{110}{}{Never mind.}
-{111}{}{Turn forward the clock (Might Crash, especially after 2174/11/03).}
-{112}{}{Okay. How much? [Numbers at beginning are number you can hit to choose that selection]}
-{113}{}{One second  [10 ticks]}
-{114}{}{One minute}
-{115}{}{One hour}
-{116}{}{One day}
-{117}{}{One week}
-{118}{}{One month [30 days]}
-{119}{}{Six months}
-{120}{}{Never mind.}
-{121}{}{Give me all the keys in the game.}
-{122}{}{In a backpack or directly in your inventory?}
-{123}{}{In a backpack.}
-{124}{}{In my inventory.}
-{125}{}{Never mind.}
-{126}{}{13 years}
-{127}{}{13 years}
-{200}{}{How may I Cheat you today?}
-{201}{}{Experience.}
-{202}{}{Damage, Poison, Radiation.}
-{203}{}{Poison}
-{204}{}{Radiation}
-{205}{}{Delete ALL items from my inventory - Includes equipped!}
-{206}{}{Toggle "BUG FIXES ONLY" global variable [gvar 0]}
-{207}{}{Nothing. [close dialog]}
-{208}{}{"Fixes Only" mode currently ENABLED. Disable?}
-{209}{}{Yes, Disable it.}
-{210}{}{No. [back]}
-{211}{}{"Fixes Only" mode currently DISABLED. Enable?}
-{212}{}{Yes, Enable.}
-{213}{}{before: }
-{214}{}{after: }
-{215}{}{[Hands you a Burrito Supreme] Enjoy your Grade D Beef.}
-{216}{}{Now you glow like a 50-rad light bulb.}
-{217}{}{Done.}
-{221}{}{[Grinning Visciously] I was happy to 'help' you.}
-{222}{}{How might I abuse you today?}
-{223}{}{Cripple Left Leg}
-{224}{}{Cripple Right Leg}
-{225}{}{Cripple Left Arm}
-{226}{}{Cripple Right Arm}
-{227}{}{Blind Me }
-{228}{}{Don't hurt me. [wimper]}
-{229}{}{TEST ROLLS mmm, rolls}
-{230}{}{Done.}
-{231}{}{message here}
+{100}{}{Willst du den Debug-Dialog öffnen? [Im Zweifelsfall Nein anklicken]}
+{101}{}{Zeit zurückstellen (Absturz möglich, besonders nach dem 03.11.2161).}
+{102}{}{Um wie viel? [Drücke die Zahl vor der gewünschten Option.]}
+{103}{}{Eine Sekunde [10 Ticks]}
+{104}{}{Eine Minute}
+{105}{}{Eine Stunde}
+{106}{}{Ein Tag}
+{107}{}{Eine Woche}
+{108}{}{Ein Monat [30 Tage]}
+{109}{}{Sechs Monate}
+{110}{}{Vergiss es.}
+{111}{}{Zeit vorstellen (Absturz möglich, besonders nach dem 03.11.2174).}
+{112}{}{Um wie viel? [Drücke die Zahl vor der gewünschten Option.]}
+{113}{}{Eine Sekunde [10 Ticks]}
+{114}{}{Eine Minute}
+{115}{}{Eine Stunde}
+{116}{}{Ein Tag}
+{117}{}{Eine Woche}
+{118}{}{Ein Monat [30 Tage]}
+{119}{}{Sechs Monate}
+{120}{}{Vergiss es.}
+{121}{}{Gib mir alle Schlüssel im Spiel.}
+{122}{}{In einem Rucksack oder direkt ins Inventar?}
+{123}{}{In einem Rucksack.}
+{124}{}{In mein Inventar.}
+{125}{}{Vergiss es.}
+{126}{}{13 Jahre}
+{127}{}{13 Jahre}
+{200}{}{Womit darf ich dir heute beim Schummeln helfen?}
+{201}{}{Erfahrung.}
+{202}{}{Schaden, Gift, Strahlung.}
+{203}{}{Gift}
+{204}{}{Strahlung}
+{205}{}{ALLE Gegenstände aus dem Inventar entfernen, auch angelegte!}
+{206}{}{Globale Variable "BUG FIXES ONLY" umschalten [gvar 0]}
+{207}{}{Nichts. [Dialog schließen]}
+{208}{}{Modus "Nur Fehlerbehebungen" ist AKTIV. Ausschalten?}
+{209}{}{Ja, ausschalten.}
+{210}{}{Nein. [Zurück]}
+{211}{}{Modus "Nur Fehlerbehebungen" ist INAKTIV. Einschalten?}
+{212}{}{Ja, einschalten.}
+{213}{}{Vorher: }
+{214}{}{Nachher: }
+{215}{}{[Reicht dir einen Burrito Supreme.] Lass dir das Rindfleisch vierter Wahl schmecken.}
+{216}{}{Jetzt leuchtest du wie eine 50-Rad-Glühbirne.}
+{217}{}{Erledigt.}
+{221}{}{[Grinst boshaft.] Ich habe dir gerne 'geholfen'.}
+{222}{}{Wie darf ich dich heute quälen?}
+{223}{}{Linkes Bein verkrüppeln}
+{224}{}{Rechtes Bein verkrüppeln}
+{225}{}{Linken Arm verkrüppeln}
+{226}{}{Rechten Arm verkrüppeln}
+{227}{}{Mich blenden }
+{228}{}{Tu mir nichts. [Wimmern]}
+{229}{}{TESTWÜRFE}
+{230}{}{Erledigt.}
+{231}{}{Meldung hier}
 {232}{}{500}
-{233}{}{1 thousand}
-{234}{}{5 thousand}
-{235}{}{10 thousand}
-{236}{}{50 thousand}
-{237}{}{210 thousand}
-{238}{}{negative 5 thousand}
-{239}{}{Never mind}
-{240}{}{Ok, you have them.}
-{241}{}{How many Exp points do you want? [Numbers at beginning are number you can hit to choose that selection]}
-{242}{}{Hit points.}
-{243}{}{Okay, how many HP do you want to lose?}
-{244}{}{One HP.}
-{245}{}{Five HP.}
-{246}{}{Ten HP.}
-{247}{}{Twenty HP.}
-{248}{}{Thirty HP.}
-{249}{}{Forty HP.}
-{250}{}{Fifty HP.}
-{251}{}{999 HP. (kill me...)}
-{252}{}{Teleport to another map...}
+{233}{}{1.000}
+{234}{}{5.000}
+{235}{}{10.000}
+{236}{}{50.000}
+{237}{}{210.000}
+{238}{}{-5.000}
+{239}{}{Vergiss es.}
+{240}{}{Gut, du hast sie.}
+{241}{}{Wie viele Erfahrungspunkte willst du? [Drücke die Zahl vor der gewünschten Option.]}
+{242}{}{Trefferpunkte.}
+{243}{}{Wie viele Trefferpunkte willst du verlieren?}
+{244}{}{1 TP.}
+{245}{}{5 TP.}
+{246}{}{10 TP.}
+{247}{}{20 TP.}
+{248}{}{30 TP.}
+{249}{}{40 TP.}
+{250}{}{50 TP.}
+{251}{}{999 TP. (Bring mich um ...)}
+{252}{}{Auf eine andere Karte teleportieren ...}
 {253}{}{Necropolis - Hotel}
-{254}{}{Vault 13 - Inside}
-{255}{}{Junktown - Casino}
+{254}{}{Vault 13 - Innenbereich}
+{255}{}{Junktown - Kasino}
 {256}{}{Brotherhood - 1/2}
-{257}{}{Military Base - Vats}
-{258}{}{Shady Sands - West}
-{259}{}{The Hub - Downtown}
-{260}{}{Never mind.}
-{261}{}{Master's Lair - 3/4}
-{262}{}{Okay, which map?}
-{263}{}{Modify game time}
-{264}{}{Give me cheater debug items (lots)}
-{265}{}{Yes.}
-{266}{}{Okay, roll back or roll forward?}
-{267}{}{Are you sure?}
-{268}{}{No. [back]}
+{257}{}{Militärbasis - Bottiche}
+{258}{}{Shady Sands - Westen}
+{259}{}{Hub - Downtown}
+{260}{}{Vergiss es.}
+{261}{}{Versteck des Meisters - 3/4}
+{262}{}{Welche Karte?}
+{263}{}{Spielzeit ändern}
+{264}{}{Gib mir Debug-Gegenstände (viele).}
+{265}{}{Ja.}
+{266}{}{Zeit zurück- oder vorstellen?}
+{267}{}{Bist du sicher?}
+{268}{}{Nein. [Zurück]}
 {269}{}{Necropolis,  Vault 13,  Vault 15}
-{270}{}{Junktown,  Brotherhood of Steel,  City}
-{271}{}{Children of Cathedral, Master's Vault, Coast, Mountain}
-{272}{}{The Hub}
-{273}{}{Boneyard Adytum,  Raiders}
-{274}{}{Shady Sands,  Military Base}
-{275}{}{The Glow,  Desert}
+{270}{}{Junktown, Brotherhood of Steel, Stadt}
+{271}{}{Children of the Cathedral, Vault des Meisters, Küste, Gebirge}
+{272}{}{Hub}
+{273}{}{Boneyard - Adytum, Raiders}
+{274}{}{Shady Sands, Militärbasis}
+{275}{}{Glow, Wüste}
 {276}{}{Caravans}
-{277}{}{Specials}
+{277}{}{Besonderheiten}
 {305}{}{Necropolis - WATRSHD.MAP}
 {306}{}{Vault 13 - VAULT13.MAP}
 {307}{}{Vault 15 - VAULTENT.MAP}
 {308}{}{Vault 15 - VAULTBUR.MAP}
-{278}{}{Never mind.}
-{279}{}{Never mind.}
-{280}{}{Endgame Slideshow.}
+{278}{}{Vergiss es.}
+{279}{}{Vergiss es.}
+{280}{}{Abspann anzeigen.}
 {300}{}{DESERT1.MAP}
 {301}{}{DESERT2.MAP}
 {302}{}{DESERT3.MAP}
@@ -131,7 +131,7 @@
 {313}{}{BROHDENT.MAP}
 {314}{}{BROHD12.MAP}
 {315}{}{BROHD34.MAP}
-{316}{}{CAVES.MAP - Radscorpion Caves}
+{316}{}{CAVES.MAP - Radscorpion-Höhlen}
 {317}{}{CHILDRN1.MAP}
 {318}{}{CHILDRN2.MAP}
 {319}{}{CITY1.MAP}
@@ -143,16 +143,16 @@
 {325}{}{SHADYE.MAP}
 {326}{}{SHADYW.MAP}
 {327}{}{GLOWENT.MAP}
-{328}{}{LAADYTUM.MAP - Entrance}
+{328}{}{LAADYTUM.MAP - Eingang}
 {329}{}{LAFOLLWR.MAP}
 {330}{}{MBENT.MAP}
-{331}{}{MBSTRG12.MAP - MB lvl 1, 2}
-{332}{}{MBVATS12.MAP - MB lvl 3, 4}
+{331}{}{MBSTRG12.MAP - Militärbasis, Ebene 1, 2}
+{332}{}{MBVATS12.MAP - Militärbasis, Ebene 3, 4}
 {333}{}{MSTRLR12.MAP}
 {334}{}{MSTRLR34.MAP}
 {335}{}{Vault 13 - V13ENT.MAP}
 {336}{}{HUBENT.MAP}
-{337}{}{DETHCLAW.MAP - Cave}
+{337}{}{DETHCLAW.MAP - Höhle}
 {338}{}{HUBDWNTN.MAP}
 {339}{}{HUBHEIGT.MAP}
 {340}{}{HUBOLDTN.MAP}
@@ -170,12 +170,12 @@
 {352}{}{TARDIS.MAP}
 {353}{}{TALKCOW.MAP}
 {354}{}{USEDCAR.MAP}
-{355}{}{BRODEAD.MAP (not used in-game)}
+{355}{}{BRODEAD.MAP (im Spiel unbenutzt)}
 {356}{}{DESCRVN1.MAP}
 {357}{}{DESCRVN2.MAP}
 {358}{}{MNTCRVN1.MAP}
 {359}{}{MNTCRVN2.MAP}
-{360}{}{VIPERS.MAP (not used in-game)}
+{360}{}{VIPERS.MAP (im Spiel unbenutzt)}
 {361}{}{DESCRVN3.MAP}
 {362}{}{MNTCRVN3.MAP}
 {363}{}{DESCRVN4.MAP}
@@ -184,8 +184,8 @@
 {366}{}{HUBMIS1.MAP - Irwin}
 
 # Fo1in2
-{1000}{}{Modify Timers.}
-{1010}{}{Vault 13 invasion.}
-{1011}{}{Vault 13 Water Timer.}
-{1020}{}{Add 100 days.}
-{1030}{}{Remove 100 days.}
+{1000}{}{Timer ändern.}
+{1010}{}{Invasion von Vault 13.}
+{1011}{}{Wasservorrat von Vault 13.}
+{1020}{}{100 Tage hinzufügen.}
+{1030}{}{100 Tage abziehen.}

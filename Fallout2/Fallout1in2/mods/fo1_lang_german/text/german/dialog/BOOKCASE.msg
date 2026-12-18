@@ -8,5 +8,5 @@
 {201}{}{Der Riegel bewegt sich nicht.}
 
 # Fo1in2
-{202}{}{ finds a hidden latch.}
-{203}{}{ fumbles with the bookcase for a moment but fails to accomplish anything.}
+{202}{}{ entdeckt einen versteckten Riegel.}
+{203}{}{ hantiert eine Weile ergebnislos am Bücherregal.}

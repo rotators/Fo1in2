@@ -190,7 +190,7 @@
 {286}{}{Casino de Dépôtville}                                   #  JunkCas
 {287}{}{Crash House de Dépôtville}                              #  JunkKill
 {288}{}{Entrée de Dépôtville}                                   #  JunkEnt
-{289}{}{Punching Bag}                                           #  ZSPnchBg.int    ; Punching Bag in the Sierra Depot
+{289}{}{Sac de frappe}                                           #  ZSPnchBg.int    ; Punching Bag in the Sierra Depot
 {290}{}{Sas}                                                    #  BVAir
 {291}{}{Cachette d'instruments de secours}                      #  BVCache
 {292}{}{Entrée de l'Abri 15}                                    #  BVEnt

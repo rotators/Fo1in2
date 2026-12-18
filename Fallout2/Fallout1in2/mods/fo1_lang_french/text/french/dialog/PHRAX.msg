@@ -15,6 +15,6 @@
 {114}{}{[FAIT]}
 {115}{}{[PLUS]}
 {116}{}{Phil a plus de courage que n'importe quel Fool !}
-{117}{}{PUPLE BABBOONS!}
+{117}{}{BABOUINS VIOLETS !}
 {118}{}{Les Brahmines ont plus de jugement qu'un Fool.}
 {119}{}{Les Fools sont tellement faibles que même Lex peut tous les battre à lui tout seul.}

@@ -7,4 +7,4 @@
 {107}{}{En essayant de crocheter la serrure, tu as coincé le verrou. Vraiment super.}
 
 # Fo1in2
-{200}{}{ tweaks the tumblers and manages to jam the lock with a pick. Just great.}
+{200}{}{ fausse les goupilles avec le crochet et bloque la serrure. Bravo.}

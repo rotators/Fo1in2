@@ -143,18 +143,18 @@
 {1107}{}{C'est le chef de notre communauté, et un vrai héros. Tu le trouveras toujours occupé dans la salle communale.}
 {1108}{}{Il travaille avec Aradesh à notre sécurité.}
 {1109}{}{C'est moi. Je suis le médecin des Sables Ombragés.}
-{1110}{}{I might be able to help you.}
-{1111}{}{Think one of the merchants is still in town. You should look for him on the east side.}
-{1112}{}{Watch out for the rad scorpions if you're out there.}
-{1113}{}{Well, there is not much. The guard house is right of the gate. You'll find Seth there. Our crop fields are on the east side. The brahmin pen is near there as well.}
-{1114}{}{Seth and the guards are always on the lookout to protect our village.}
-{1115}{}{Be careful of their tail. Their poison can be lethal if not looked after.}
-{1116}{}{Truth told, they scare me more than the Khans.}
-{1117}{}{Oh, we had more brahmin in the past, but we lost some to raider attacks on the plains just a few months ago.}
-{1118}{}{Just a bit outside of our village. It's where we move the brahmin to graze.}
-{1119}{}{You should talk to Aradesh if you haven't yet.}
-{1120}{}{Ian is one of our guards. He was wounded when raiders attacked his caravan and is with us since.}
-{1121}{}{Vault 15 is where most of us came from.}
+{1110}{}{Je peux peut-être t'aider.}
+{1111}{}{Il reste un marchand au village, je crois. Cherche du côté est.}
+{1112}{}{Méfie-toi des radscorpions, dehors.}
+{1113}{}{Il n'y a pas grand-chose. Le poste de garde est à droite de l'entrée. Tu y trouveras Seth. Les champs sont à l'est, près de l'enclos des brahmines.}
+{1114}{}{Seth et les gardes veillent sans relâche sur notre village.}
+{1115}{}{Attention à leur queue. Sans traitement, leur venin peut être mortel.}
+{1116}{}{Franchement, ils me font encore plus peur que les Khans.}
+{1117}{}{On avait plus de brahmines avant, mais il y a quelques mois, des pillards ont attaqué dans la plaine et on en a perdu plusieurs.}
+{1118}{}{Juste à la sortie du village. On y emmène paître les brahmines.}
+{1119}{}{Va parler à Aradesh si ce n'est pas déjà fait.}
+{1120}{}{Ian est un de nos gardes. Il a été blessé quand des pillards ont attaqué sa caravane. Depuis, il vit avec nous.}
+{1121}{}{La plupart d'entre nous viennent de l'Abri 15.}
 
 
 #Fo1in2

@@ -1,6 +1,6 @@
-{100}{}{You light the flare.}
-{101}{}{This flare has been expended.}
-{102}{}{The flare runs out of fuel and is extinguished.}
-{103}{}{You see a lit flare.}
-{104}{}{You see a spent flare.}
-{105}{}{You see a flare.}
+{100}{}{Du zündest die Leuchtfackel an.}
+{101}{}{Diese Leuchtfackel ist abgebrannt.}
+{102}{}{Die Leuchtfackel brennt aus und erlischt.}
+{103}{}{Du siehst eine brennende Leuchtfackel.}
+{104}{}{Du siehst eine abgebrannte Leuchtfackel.}
+{105}{}{Du siehst eine Leuchtfackel.}

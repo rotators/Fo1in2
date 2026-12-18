@@ -7,3 +7,7 @@
 {106}{}{Tu ne parviens pas à fermer la porte à clé.}
 {107}{}{Tu obtiens }
 {108}{}{ points d'expérience pour t'être fait la belle !}
+{200}{}{ déverrouille la porte.}
+{201}{}{ verrouille la porte.}
+{202}{}{ n'arrive pas à déverrouiller la porte.}
+{203}{}{ n'arrive pas à verrouiller la porte.}

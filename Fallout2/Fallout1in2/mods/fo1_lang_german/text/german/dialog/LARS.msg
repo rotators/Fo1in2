@@ -117,27 +117,27 @@
 {1024}{}{ }
 
 {1100}{}{Er ist der Chef vom Kasino. Er ist ein Gauner.}
-{1101}{}{ }
-{1102}{}{ }
-{1103}{}{ }
-{1104}{}{ }
-{1105}{}{ }
-{1106}{}{ }
-{1107}{}{ }
-{1108}{}{ }
-{1109}{}{ }
-{1110}{}{ }
-{1111}{}{ }
-{1112}{}{ }
-{1113}{}{ }
-{1114}{}{ }
-{1115}{}{ }
-{1116}{}{ }
-{1117}{}{ }
-{1118}{}{ }
-{1119}{}{ }
-{1120}{}{ }
-{1121}{}{ }
-{1122}{}{ }
-{1123}{}{ }
-{1124}{}{ }
+{1101}{}{Er betreibt das Kasino. Ein Gauner.}
+{1102}{}{Das hier ist Junktown.}
+{1103}{}{Hm, ich glaube, das ist ein winziges Kaff. Ich war nie dort.}
+{1104}{}{Eine größere Stadt irgendwo im Süden.}
+{1105}{}{Was? Wie bitte?}
+{1106}{}{Ein großes Gebäude im Nordwesten der Stadt.}
+{1107}{}{Killians Laden? Mitten in der Stadt.}
+{1108}{}{Keine Ahnung, aber schon der Name macht mir Angst.}
+{1109}{}{Wenn du verletzt bist, kann Doc Morbid dir helfen. Seine Klinik liegt südlich von hier.}
+{1110}{}{Killian Darkwater führt den Gemischtwarenladen. Da findest du bestimmt, was du brauchst.}
+{1111}{}{Ein paar unserer Wachen patrouillieren im Ödland. Gefährlich, aber wir kommen klar.}
+{1112}{}{Killians Laden ist gleich um die Ecke. Für einen Drink geh nach Norden ins Skum Pitt. Zum Vergnügen gibt's noch Gizmos Kasino.}
+{1113}{}{Zum Glück hat es lange nicht mehr so geregnet.}
+{1114}{}{Wenn sie dich beim Stehlen erwischen, hängen sie dich.}
+{1115}{}{Die Stadt der Toten, oder? Wir kennen nur Geschichten und Gerüchte.}
+{1116}{}{Soweit ich weiß, irgendwo weit im Süden.}
+{1117}{}{Du weißt schon ... so Zeug.}
+{1118}{}{Unsere Kneipe. Das Essen geht so, aber das Bier ist klasse.}
+{1119}{}{Wir haben sie im Auge. Wieso fragst du? Suchst du Ärger?}
+{1120}{}{Hier unten haben wir zum Glück wenig Ärger mit ihnen. Im Norden soll es viel schlimmer sein.}
+{1121}{}{Wenn du ein Bett brauchst, frag im Crash House.}
+{1122}{}{Nein, danke.}
+{1123}{}{Ohne sie könnten wir keinen Handel mit dem Hub treiben.}
+{1124}{}{Sprich mit Killian. Er ist unser Bürgermeister und hat vielleicht Arbeit für dich.}

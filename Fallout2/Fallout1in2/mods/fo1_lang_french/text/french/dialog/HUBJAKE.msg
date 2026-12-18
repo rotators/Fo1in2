@@ -80,6 +80,7 @@
 
 {2000}{}{Bien sûr que je peux. Tu as quoi ?}
 {2001}{}{Bien sûr que je peux, mais tu n'as rien que je puisse améliorer. Amène moi des fusils ou des pistolets euh.. "normaux" et nous pourrons t'aider.}
+{2002}{}{Apporte-moi des pistolets et des fusils, je pourrai peut-être t'aider.}
 	{2010}{}{Tu peux faire quelque chose avec ces pistolets ?}
 	{2020}{}{Un de mes fusil pourrait avoir besoin d'amélioration.}
 	{2025}{}{Tu peux améliorer mon lance-flammes ?}
@@ -97,10 +98,10 @@
 {2200}{}{Nous pouvons ajouter un rechargement rapide sur ce magnum pour }
 {2201}{}{Ce Desert Eagle que tu as... si tu veux, nous pouvons y ajouter une extension de chargeur pour }
 {2202}{}{ caps.}
-{2203}{}{Oh wow, I see you have a Mauser M/96 there! Not easy to get ammo for that nowadays. If you want, I can convert it to 10mm for }
+{2203}{}{Tiens, tu as un Mauser M/96 ! Pas facile de trouver des munitions pour ça de nos jours. Si tu veux, nous pouvons l'adapter au calibre 10 mm pour }
 	{2210}{}{Mettez un chargeur rapide sur le Magnum.}
 	{2220}{}{Augmentez la taille du chargeur de ce Desert Eagle.}
-	{2230}{}{Convert the Mauser to 10mm.}
+	{2230}{}{Adaptez le Mauser au calibre 10 mm.}
 
 # Rifles
 {2300}{}{Nous pouvons mettez une lunette sur ce fusil de chasse pour }

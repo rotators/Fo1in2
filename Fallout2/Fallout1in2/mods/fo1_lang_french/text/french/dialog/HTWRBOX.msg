@@ -19,9 +19,9 @@
 
 # Fo1in2
 # ex: Katja's multiple attempts ...
-{200}{}{'s multiple attempts to unlock the strongbox have set off a trap.}
-{201}{}{ was unable to unlock the strongbox, and the lock has become jammed.}
-{202}{}{ was unable to unlock the strongbox.}
-{203}{}{ finds a trap on the strongbox and successfully disarms it.}
-{204}{}{ finds a trap on the strongbox.}
-{205}{}{ successfully unlocked the strongbox.}
+{200}{}{ déclenche un piège à force d'essayer d'ouvrir le coffre-fort.}
+{201}{}{ n'arrive pas à ouvrir le coffre-fort. La serrure est maintenant bloquée.}
+{202}{}{ n'arrive pas à ouvrir le coffre-fort.}
+{203}{}{ repère un piège sur le coffre-fort et le désamorce.}
+{204}{}{ repère un piège sur le coffre-fort.}
+{205}{}{ ouvre le coffre-fort.}

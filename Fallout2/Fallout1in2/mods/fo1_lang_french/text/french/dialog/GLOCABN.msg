@@ -7,4 +7,4 @@
 {106}{}{Cette compétence ne te permet pas d'ouvrir le coffre.}
 
 # Fo1in2
-{200}{}{ easily unlocks the cabinet.}
+{200}{}{ déverrouille le coffre sans problème.}

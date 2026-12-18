@@ -246,7 +246,7 @@
 {12301}{}{Eigenartiges Gerät, hergestellt mit einer seltenen Technologie.}
 {12400}{}{Bier}
 {12401}{}{Selbstgebrautes Bier.}
-{12500}{}{Booze}
+{12500}{}{Schnaps}
 {12501}{}{Altes alkoholisches Getränk aus der Zeit vor dem Krieg.}
 {12600}{}{Wasserflasche}
 {12601}{}{Behälter für Wasser oder andere Getränke.}
@@ -500,7 +500,7 @@
 {25500}{}{Zip-Pistole}
 {25501}{}{Eine handgefertigte Laserpistole. Mindeststärke: 3.}
 {25600}{}{10mm Mauser}
-{25601}{}{A Mauser M/96, converted to the powerful 10mm round. In excellent condition. Extremely accurate. Min ST: 4.}
+{25601}{}{Eine Mauser M/96, umgebaut für die starke 10-mm-Patrone. In ausgezeichnetem Zustand. Äußerst präzise. Min. ST: 4.}
 {25700}{}{Cornelius' goldene Uhr}
 {25701}{}{Altertümlicher Zeitmesser, auch als Taschenuhr bekannt. Für dieses gute Stück ist die Zeit schon lange stehengeblieben.}
 {25800}{}{Hydroelektrisches Teil}
@@ -802,8 +802,8 @@
 {41101}{}{Zweite Generation des elektronischen Dietrichs Mikromanipulator FingerStuff von Wattz Electronics. Zum Überwinden elektronischer Schlösser und Sicherheitseinrichtungen. Die Version Mark II besitzt verbesserte Software- und Interface-Werkzeuge.}
 {41200}{}{Ölkanister}
 {41201}{}{Du siehst einen Kanister Armor-Go. Ein polymerisiertes Schmiermittel des Raumfahrtzeitalters für Powerrüstungen.}
-{41300}{}{Shock Spear}
-{41301}{}{An electrified polearm. The shaft is made of metal, and the tip has been upgraded with some sort of high-powered tazer. Min ST: 4.}
+{41300}{}{Elektrospeer}
+{41301}{}{Eine Stangenwaffe aus Metall mit einem leistungsstarken Elektroschocker an der Spitze. Min. ST: 4.}
 {41400}{}{Barackenschlüssel für Bunker 15}
 {41401}{}{Ein gewöhnlicher Schlüssel.}
 {41500}{}{Brille}
@@ -910,6 +910,7 @@
 {46600}{}{Alte Holodisk}
 {46601}{}{Dieses Band ist zwar kaputt, aber du kannst auf dem verkratzten Plastik folgende Zeichen erkennen: CODE 010597}
 {46700}{}{Jesses Container}
+{46701}{}{}
 {46800}{}{Smittys Essen}
 {46801}{}{Eine Art Salat und ein Sandwich mit etwas, das wie Brahminfleisch aussieht und mit einer dicken dunkelgelben Sauce bedeckt ist. Als Beilage gibt es auch noch ein seltsam aussehendes, eingemachtes Gemüse.}
 {46900}{}{Rachenputzer}
@@ -1010,8 +1011,8 @@
 {52201}{}{Kurzes, aufwendig gearbeitetes Messer. Die Spitze sieht aus, als könne sie Rüstungen durchbohren.}
 {52300}{}{Übersichtskarte}
 {52301}{}{Sieht aus wie eine geologische Übersichtskarte der Gegend um die Bucht von San Francisco.}
-{52400}{}{Desert Robes}
-{52401}{}{This smelly, filthy garment must be made out of some special fabric in order to have withstood the harsh environments of the deep wasteland.}
+{52400}{}{Wüstenrobe}
+{52401}{}{Dieses stinkende, verdreckte Gewand muss aus einem besonderen Stoff sein, um den rauen Bedingungen im tiefsten Ödland so lange zu trotzen.}
 {52500}{}{Spritze}
 {52501}{}{Ein medizinisches Injektionsinstrument. Sieht sehr nach High-Tech aus. Du weißt nicht, womit es gefüllt ist, jedenfalls ist nur noch eine Dosis davon übrig.}
 {52600}{}{Totes Rothemd}

@@ -1,0 +1,2 @@
+{100}{}{Style (cheveux longs)}
+{101}{}{Quand tu cours, tes longues boucles rebondissent sur tes épaules. Les autres habitants de l'Abri admirent les mille reflets de ta splendide crinière sous la lumière artificielle.}

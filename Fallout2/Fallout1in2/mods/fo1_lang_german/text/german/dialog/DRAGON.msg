@@ -1,37 +1,34 @@
-{100}{}{You see Dragon.}
+{100}{}{Du siehst Dragon, ein Mitglied der Blades.}
 {101}{}{}
 {102}{}{}
-{103}{}{You see a member of the Blades.}
-{104}{}{You see a member of the Blades.}
-{105}{}{You think that might be Books.}
-{106}{}{You think that might be Scars.}
-{107}{}{You think that might be Gunner.}
-{108}{}{You think that might be Twitch.}
-{109}{}{You think that might be Hammer.}
-{110}{}{You think that might be Razor.}
-{111}{}{Get lost! Can't you tell I'm trying to get some rest!}
-{112}{}{What are ya doing roaming around out here?}
-{113}{}{Just looking at the stars.}
-{114}{}{Out looking for you.}
-{115}{}{Hunting.}
-{116}{}{Your looking's cost you dearly. What's the story?
- Tell me the truth, and you may live.}
-{117}{}{I'm really here to kill you.}
-{118}{}{I want to end the gang wars.}
-{119}{}{Just looking for home. It's right there. The moon.}
-{120}{}{I think I'd be sorry about that, but I don't pay heed to
- dead people.}
-{121}{}{Fat chance. Now, get out of here before I send the night
- guard after you.}
-{122}{}{My, you don't enjoy life much. I'll help you end it.}
-{123}{}{You found me. Now, walk or die!}
-{124}{}{I think I'll walk.}
-{125}{}{I'd rather live.}
-{126}{}{What's the word on the Rippers?}
-{127}{}{They're gonna kill ya!}
-{128}{}{They're dead. See?}
-{129}{}{Nothing yet.}
-{130}{}{Great. Go take it to Razor.}
-{131}{}{Don't lie to me. Get out!}
-{132}{}{Then get your butt out of here and can the bastard!}
-{133}{}{Yo, homie! Nice job you did on the Rippers!}
+{103}{}{Du siehst ein Mitglied der Blades.}
+{104}{}{Du siehst ein Mitglied der Blades.}
+{105}{}{Das könnte Books sein.}
+{106}{}{Das könnte Scars sein.}
+{107}{}{Das könnte Gunner sein.}
+{108}{}{Das könnte Twitch sein.}
+{109}{}{Das könnte Hammer sein.}
+{110}{}{Das könnte Razor sein.}
+{111}{}{Verzieh dich! Siehst du nicht, dass ich schlafen will?}
+{112}{}{Was treibst du dich hier draußen rum?}
+{113}{}{Ich seh mir nur die Sterne an.}
+{114}{}{Ich suche dich.}
+{115}{}{Ich bin auf der Jagd.}
+{116}{}{Das wird dich teuer zu stehen kommen. Was ist los? Sag mir die Wahrheit, dann kommst du vielleicht mit dem Leben davon.}
+{117}{}{Eigentlich bin ich hier, um dich umzubringen.}
+{118}{}{Ich will die Bandenkriege beenden.}
+{119}{}{Ich suche nur meine Heimat. Da ist sie. Der Mond.}
+{120}{}{Das täte mir wohl leid, aber auf Tote höre ich nicht.}
+{121}{}{Keine Chance. Jetzt verschwinde, bevor ich dir die Nachtwache auf den Hals hetze.}
+{122}{}{Du hängst wohl nicht besonders am Leben. Ich helf dir, es zu beenden.}
+{123}{}{Du hast mich gefunden. Jetzt geh oder stirb!}
+{124}{}{Ich glaube, ich gehe.}
+{125}{}{Ich würde wirklich lieber leben.}
+{126}{}{Was gibt's Neues von den Rippers?}
+{127}{}{Die bringen dich um!}
+{128}{}{Die sind tot. Die Deathclaws haben sie alle umgebracht, klar?}
+{129}{}{Noch nichts.}
+{130}{}{Prima. Geh und bring's Razor.}
+{131}{}{Lüg mich nicht an. Raus!}
+{132}{}{Dann schwing deinen Arsch hier raus und leg den Mistkerl um!}
+{133}{}{He, Kumpel! Gute Arbeit mit den Regulatoren!}

@@ -4,4 +4,4 @@
 {103}{}{Bei diesem Schreibtisch kannst du mit dieser Fähigkeit nichts anfangen.}
 
 # Fo1in2
-{200}{}{ prys the drawer open.}
+{200}{}{ hebelt die Schublade auf.}

@@ -11,8 +11,8 @@
 {110}{}{Du kannst dieses Schloss nicht aufbrechen.}
 
 # Fo1in2
-{111}{}{Da Schloß erfordert mehr als }
-{112}{}{s Fähigkeit Schlösser zu knacken.}
+{111}{}{Selbst }
+{112}{}{ kann dieses Schloss nicht knacken.}
 
 {120}{}{Du siehst eine Metalltür.}
 
@@ -216,7 +216,7 @@
 #############################################################
 
 {193}{}{Das hat nicht mal einen Kratzer an der Tür hinterlassen.}
-{1931}{}{The door is damaged but still won't open.}
+{1931}{}{Die Tür ist beschädigt, lässt sich aber immer noch nicht öffnen.}
 
 {200}{}{An dieser Tür ist kein Schloss, das man aufbrechen könnte.}
 {201}{}{Du stellst einige Unregelmäßigkeiten in der Mauer fest.}
@@ -275,3 +275,5 @@
 {501}{}{Sieht aus, als müsstest du zuerst den Generator zum Laufen bringen.}
 {502}{}{Du siehst: Fahrstuhltür.}
 {503}{}{Sieht aus, als bräuchtest du ein elektrisches Gerät, um das Schloss aufzukriegen.}
+{620}{}{Du verbiegst das Brecheisen so sehr, dass es unbrauchbar ist.}
+{621}{}{ verbiegt das Brecheisen so sehr, dass es unbrauchbar ist.}

@@ -7,4 +7,4 @@
 {106}{}{Bei diesem Schrank kannst du mit dieser Fähigkeit nichts anfangen.}
 
 # Fo1in2
-{200}{}{ easily unlocks the cabinet.}
+{200}{}{ öffnet mühelos den Schrank.}

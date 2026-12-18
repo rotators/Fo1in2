@@ -20,9 +20,9 @@
 
 # Fo1in2
 # ex: Katja's multiple attempts ...
-{200}{}{'s multiple attempts to unlock the strongbox have set off a trap.}
-{201}{}{ was unable to unlock the strongbox, and the lock has become jammed.}
-{202}{}{ was unable to unlock the strongbox.}
-{203}{}{ finds a trap on the strongbox and successfully disarms it.}
-{204}{}{ finds a trap on the strongbox.}
-{205}{}{ successfully unlocked the strongbox.}
+{200}{}{ löst bei wiederholten Versuchen, die Geldkassette zu öffnen, eine Falle aus.}
+{201}{}{ bekommt die Geldkassette nicht auf. Jetzt klemmt das Schloss.}
+{202}{}{ bekommt die Geldkassette nicht auf.}
+{203}{}{ entdeckt eine Falle an der Geldkassette und entschärft sie.}
+{204}{}{ entdeckt eine Falle an der Geldkassette.}
+{205}{}{ öffnet die Geldkassette.}

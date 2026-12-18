@@ -4,6 +4,6 @@
 {103}{}{Du siehst einen Kühlschrank. Er ist offen.}
 {104}{}{Du siehst einen Kühlschrank. Er ist geschlossen.}
 {105}{}{Die Tür ist verschlossen.}
-{106}{}{You see a refrigerator.}
-{107}{}{It is already unlocked.}
-{108}{}{That does nothing.}
+{106}{}{Du siehst einen Kühlschrank.}
+{107}{}{Das Schloss ist schon offen.}
+{108}{}{Das hat keine Wirkung.}

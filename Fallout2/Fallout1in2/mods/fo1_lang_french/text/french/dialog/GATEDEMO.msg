@@ -1,26 +1,26 @@
-{100}{}{The guard is enraged and begins to attack.}
-{101}{}{The guard is frightened by your power.}
-{102}{}{Only Shadow Sword can intimidate this guard by his very presence. You must do so through words.}
-{103}{}{You successfully swipe something from the guard.}
-{104}{}{You have been spotted.}
-{105}{}{The guard has nothing else on him.}
-{106}{}{The guard is unaffected.}
-{107}{}{A Junktown gate guard.}
-{108}{}{What are you doing in Junktown, stranger ?}
-{109}{}{Looking for a little fun.}
-{110}{}{Give me everything you have !}
-{111}{}{Might you assist me in acquiring equipment ?}
-{112}{}{Nothing. Thank you. Goodbye.}
-{113}{}{There are a lot of things to do here. Let's see. You can practice your aim on the brahmin, or you can just wander around Junktown and see the sights, as long as you don't start any trouble.}
-{114}{}{Is there anything else around here ?}
-{115}{}{Fine ! Give me everything you have !}
-{116}{}{Thank you. Goodbye.}
-{117}{}{Well, supposedly one of the old residents had a nasty gun hidden in his house, on the northwest side. But nobody has every found it.}
-{118}{}{Ok. Thank you for you time.}
-{119}{}{Is there anything else ?}
-{120}{}{Ok, Ok, Ok. Please, don't hurt me.}
-{121}{}{Not a chance ! Die scum !!}
-{122}{}{Well, supposedly the fellow who used to live in the building to the northwest had a pretty nasty gun. Maybe you can find it.}
-{123}{}{Sorry, I'm just a guard. Try talking with some of the other residents.}
-{124}{}{This is just a taste of things which you can do when the full game comes out. You can either: kill everything that gets in your way, pilfer and sneak your way through situations, or you can talk your way out of trouble and into the graces of others.}
-{125}{}{When the full game comes out, you will be able to see more use of your skills than here.}
+{100}{}{Le garde entre dans une rage folle et t'attaque.}
+{101}{}{Ta force effraie le garde.}
+{102}{}{Seul Shadow Sword peut intimider ce garde par sa seule présence. Toi, il va falloir que tu lui parles.}
+{103}{}{Tu réussis à voler quelque chose au garde.}
+{104}{}{On t'a repéré.}
+{105}{}{Le garde n'a plus rien sur lui.}
+{106}{}{Le garde reste de marbre.}
+{107}{}{Un garde à l'entrée de Dépôtville.}
+{108}{}{Qu'est-ce que tu fais à Dépôtville, étranger ?}
+{109}{}{Je cherche à m'amuser un peu.}
+{110}{}{Donne-moi tout ce que tu as !}
+{111}{}{Tu pourrais m'aider à trouver du matériel ?}
+{112}{}{Rien. Merci. Au revoir.}
+{113}{}{Il y a de quoi faire ici. Voyons... Tu peux t'entraîner au tir sur les brahmines ou te balader dans Dépôtville et visiter un peu, du moment que tu ne cherches pas les ennuis.}
+{114}{}{Il y a autre chose dans le coin ?}
+{115}{}{Très bien ! Donne-moi tout ce que tu as !}
+{116}{}{Merci. Au revoir.}
+{117}{}{Un ancien habitant aurait caché un sacré flingue dans sa maison, au nord-ouest. Mais personne ne l'a jamais trouvé.}
+{118}{}{D'accord. Merci de m'avoir consacré un peu de temps.}
+{119}{}{Il y a autre chose ?}
+{120}{}{D'accord, d'accord ! Ne me fais pas de mal, je t'en prie.}
+{121}{}{Pas question ! Crève, ordure !!}
+{122}{}{Le type qui habitait la maison au nord-ouest avait paraît-il un sacré flingue. Tu le trouveras peut-être.}
+{123}{}{Désolé, je ne suis qu'un garde. Essaie de parler aux autres habitants.}
+{124}{}{Ce n'est qu'un avant-goût de ce que tu pourras faire dans la version complète du jeu. Tu pourras tuer tout ce qui te barre la route, te tirer d'affaire en volant et en te faufilant partout ou compter sur ton éloquence pour éviter les ennuis et gagner la sympathie des autres.}
+{125}{}{Dans la version complète du jeu, tu auras bien plus d'occasions d'utiliser tes compétences.}

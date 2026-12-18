@@ -1,69 +1,53 @@
-{100}{}{You see Michelle.}
+{100}{}{Du siehst Michelle.}
 {101}{}{}
 {102}{}{}
-{103}{}{You see a member of the Blades.}
-{104}{}{You see a member of the Blades.}
-{105}{}{You think that might be Books.}
-{106}{}{You think that might be Scars.}
-{107}{}{You think that might be Gunner.}
-{108}{}{You think that might be Twitch.}
-{109}{}{You think that might be Hammer.}
-{110}{}{You think that might be Razor.}
-{111}{}{What are you doing here?}
+{103}{}{Du siehst ein Mitglied der Blades.}
+{104}{}{Du siehst ein Mitglied der Blades.}
+{105}{}{Das könnte Books sein.}
+{106}{}{Das könnte Scars sein.}
+{107}{}{Das könnte Gunner sein.}
+{108}{}{Das könnte Twitch sein.}
+{109}{}{Das könnte Hammer sein.}
+{110}{}{Das könnte Razor sein.}
+{111}{}{Was machst du hier?}
 {112}{}{Hhrrrnnn.}
-{113}{}{Nothing. Honest.}
-{114}{}{I'm just looking around.}
-{115}{}{This! *smack*}
-{116}{}{A moron. I think that you'd best get out of here. Otherwise,
- you may become target practice.}
+{113}{}{Nichts. Ehrlich.}
+{114}{}{Ich seh mich nur um.}
+{115}{}{Das hier! [Du gibst ihr eine Ohrfeige.]}
+{116}{}{Ein Schwachkopf. Du solltest lieber verschwinden. Sonst nehmen wir dich womöglich als Zielscheibe.}
 {117}{}{Arroo!}
 {118}{}{Arook.}
-{119}{}{Nothing, eh? I think you're hiding something. Out with it
- before you see your guts.}
-{120}{}{I'm really a Martian.}
-{121}{}{I'm here to stop the gang wars.}
-{122}{}{I'm not up to anything.}
-{123}{}{I'm up to THIS! *smack*}
-{124}{}{Everyone knows there are no such things as Martians.
- All real aliens are from Venus. Now, you die!}
-{125}{}{Sure, and I'm the Queen of Mexico.}
-{126}{}{Honest. I want to stop the wars so I can help Adytum.}
-{127}{}{Your Majesty, I truly seek to end the wars.}
-{128}{}{If your intelligence were greater, I would try to
- explain the benefits of peace.}
-{129}{}{If you're here to do that, then you'll need to try and find
- Razor. She'll let you know what we think of that.}
-{130}{}{Uh, thanks. I think.}
-{131}{}{Okay. Good bye.}
-{132}{}{Mock me, will you? I guess I should expect as much from a
- child. Oh, by the way. Here!}
-{133}{}{Fancy talk will only get you so far. Here, it will get
- you about six feet under.}
-{134}{}{If you are up to nothing, then we will put you up to
- something. I think 'target' makes a good something.}
-{135}{}{You looked. Now, what do you want? Think quick. It may mean
- the difference between walking out of here and becoming
- a permanent resident.}
-{136}{}{I'd like to live here.}
-{137}{}{I'm really a Ripper in disguise.}
-{138}{}{I want to bring peace to the gangs.}
-{139}{}{Leaving.}
-{140}{}{Nothing special. Just looking at the garbage to be
- recycled.}
-{141}{}{We never said anything about living. You would just
- reside here. Indefinitely. Enjoy your stay.}
-{142}{}{I'm glad you said that. I've been meaning to sharpen this. }
-{143}{}{Soon I will have a hide to sharpen it on.}
-{144}{}{Not so fast. The only way someone leaves here is if they
- are a Blade, or in a bag.}
-{145}{}{Then I want to be a Blade.}
-{146}{}{How big is this bag?}
-{147}{}{You forget the third option. Me!}
-{148}{}{Fat chance. But, he's a test. If you can find Razor, then
- you can talk to her about that.}
-{149}{}{Big enough to stuff your body parts in when we finish.}
-{150}{}{I am not Sleeping Beauty. I do not need to be awakened.
- Get out or die.}
-{151}{}{Hear you're out for the bastard's head. Give him an extra
- knife twist for me.}
-{152}{}{Welcome back. The Hole is open and ready to house you once more.}
+{119}{}{Nichts, was? Ich glaube, du verheimlichst was. Raus damit, bevor du deine Eingeweide zu sehen kriegst.}
+{120}{}{In Wirklichkeit komme ich vom Mars.}
+{121}{}{Ich bin hier, um den Bandenkriegen ein Ende zu setzen.}
+{122}{}{Ich hab nichts vor.}
+{123}{}{Das hab ich vor! [Du gibst ihr eine Ohrfeige.]}
+{124}{}{Jeder weiß, dass es keine Marsmenschen gibt. Alle echten Außerirdischen kommen von der Venus. Und jetzt stirbst du!}
+{125}{}{Klar, und ich bin die Königin von Mexiko.}
+{126}{}{Ehrlich. Ich will die Kriege beenden, um Adytum zu helfen.}
+{127}{}{Eure Majestät, ich will den Kriegen wirklich ein Ende setzen.}
+{128}{}{Wenn du etwas intelligenter wärst, könnte ich versuchen, dir die Vorzüge des Friedens zu erklären.}
+{129}{}{Wenn du deswegen hier bist, musst du Razor finden. Sie sagt dir, was wir davon halten.}
+{130}{}{Äh, danke. Glaube ich.}
+{131}{}{Na gut. Tschüss.}
+{132}{}{Du willst mich wohl verspotten? Was soll man von einem Kind auch anderes erwarten. Ach, übrigens. Hier!}
+{133}{}{Mit deinem vornehmen Gerede kommst du hier höchstens zwei Meter unter die Erde.}
+{134}{}{Wenn du nichts vorhast, finden wir schon eine Aufgabe für dich. Wie wär's mit Zielscheibe?}
+{135}{}{Jetzt hast du dich umgesehen. Was willst du? Überleg schnell. Davon hängt ab, ob du hier rausspazierst oder für immer hierbleibst.}
+{136}{}{Ich würde gerne hier leben.}
+{137}{}{In Wirklichkeit bin ich ein verkleideter Ripper.}
+{138}{}{Ich will Frieden zwischen den Gangs stiften.}
+{139}{}{Ich gehe.}
+{140}{}{Nichts Besonderes. Ich seh mir nur den Müll an, der wiederverwertet werden soll.}
+{141}{}{Von Leben war nie die Rede. Du bleibst einfach hier. Für immer. Angenehmen Aufenthalt.}
+{142}{}{Freut mich, dass du das sagst. Das hier wollte ich schon lange mal schärfen. }
+{143}{}{Gleich hab ich eine Haut, an der ich die Klinge abziehen kann.}
+{144}{}{Nicht so schnell. Hier kommt man nur als Blade oder im Sack raus.}
+{145}{}{Dann will ich ein Blade werden.}
+{146}{}{Wie groß ist der Sack?}
+{147}{}{Du vergisst die dritte Möglichkeit. Mich!}
+{148}{}{Keine Chance. Aber hier ist eine kleine Prüfung. Wenn du Razor findest, kannst du mit ihr darüber reden.}
+{149}{}{Groß genug für deine Einzelteile, wenn wir mit dir fertig sind.}
+{150}{}{Ich bin nicht Dornröschen. Ich muss nicht geweckt werden. Verschwinde oder stirb.}
+{151}{}{Ich höre, du willst den Kopf des Mistkerls. Dreh das Messer für mich noch einmal extra um.}
+{152}{}{Willkommen zurück. Das Loch ist offen und nimmt dich wieder auf.}

@@ -13,3 +13,4 @@
 
 {106}{}{T'es tombé à pic, mon ami. Reçois cette petite marque de ma gratitude.}
 {107}{}{T'es tombée à pic, mon amie. Reçois cette petite marque de ma gratitude.}
+{110}{}{Le marchand te remercie de ton aide.}

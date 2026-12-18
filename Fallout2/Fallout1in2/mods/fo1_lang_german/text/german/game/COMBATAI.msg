@@ -6977,10 +6977,10 @@
 {8015}{}{Glowbaby Verlierer! Glowbaby Verlierer!}
 {8016}{}{Stirb!}
 {8017}{}{Deine Mutter war eine Maulwurfsratte!}
-{8018}{}{Worm ridden Glow Baby!}
+{8018}{}{Du wurmstichiges Strahlenbaby!}
 {8019}{}{Ich mach' dich hässlich!}
 {8020}{}{Ich hasse dich!!}
-{8021}{}{Radscorpion lover! You sleep with radscorpions!}
+{8021}{}{Du Radscorpionliebhaber! Du schläfst doch mit Radscorpions!}
 #
 # target being missed
 #

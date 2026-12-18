@@ -139,11 +139,11 @@
 
 
 #TMA 
-{970}{}{I'm Doc Morbid, can I help you?}
+{970}{}{Je suis le Doc Morbide. Je peux t'aider ?}
 
-{980}{}{What's that?}
-{981}{}{What are you babbling about?}
-{982}{}{Is this a joke? I have no idea what that is.}
+{980}{}{C'est quoi, ça ?}
+{981}{}{Qu'est-ce que tu racontes ?}
+{982}{}{C'est une blague ? Je n'ai aucune idée de ce que c'est.}
 
 {1000}{}{Killian|Kilian|Sheriff|Sherrif|Mayor|Darkwater|Darkwaters}
 {1001}{}{Gizmo}
@@ -168,25 +168,25 @@
 {1020}{}{Khan|Khans|Viper|Vipers|Raider|Raiders}
 {1021}{}{Crash|Crash House}
 
-{1100}{}{Killian is the Mayor in town.}
-{1101}{}{Gizmo runs the casino, and the boxing ring.}
-{1102}{}{It's a quiet place for the most of it.}
-{1103}{}{Never heard of.}
-{1104}{}{Oh yes, the Hub. I have associates down there.}
-{1105}{}{I don't know anything about that.}
-{1106}{}{Gizmo runs it. Watch out for the slot machines, you can lose a lot of money if you play them.}
-{1107}{}{Find the General Store if you keep heading up north in town.}
-{1108}{}{I hear people talking about it, but I've never seen it. They say it roams the desert, striking mostly at night.}
-{1109}{}{You're here. What do you want?}
-{1110}{}{Killian Darkwater runs the General Store. Go there if you want to trade.}
-{1111}{}{Why do you care? Junktown is obviously the better place.}
-{1112}{}{I don't have time to show you the town. Ask someone else!}
-{1113}{}{Just stay under a roof, okay?}
-{1114}{}{They'll hang you if you get caught stealing.}
-{1115}{}{I've heard about it. It's supposedly dangerous for non-mutants like us.}
-{1116}{}{It's a place somewhere far south for all I know.}
-{1117}{}{Horrible creatures. I pity them.}
-{1118}{}{That's the bar a few houses north of here.}
-{1119}{}{They are the local gang. Have to stick them back together every once in a while.}
-{1120}{}{Luckily we don't run into much problems with them down here. Heard it's much worse up north.}
-{1121}{}{If you need a place to sleep, check with the Crash House.}
+{1100}{}{Killian est le maire de la ville.}
+{1101}{}{Gizmo dirige le casino et l'arène de boxe.}
+{1102}{}{C'est plutôt tranquille, en général.}
+{1103}{}{Jamais entendu parler.}
+{1104}{}{Ah oui, le Centre. J'y ai des associés.}
+{1105}{}{Je ne sais rien là-dessus.}
+{1106}{}{C'est Gizmo qui le tient. Méfie-toi des machines à sous, tu peux y perdre une fortune.}
+{1107}{}{Continue vers le nord, tu tomberas sur le magasin.}
+{1108}{}{J'en ai entendu parler, mais je ne l'ai jamais vu. On dit qu'il rôde dans le désert et attaque surtout la nuit.}
+{1109}{}{Tu y es. Qu'est-ce que tu veux ?}
+{1110}{}{Killian Darkwater tient le magasin. Pour faire des affaires, va le voir.}
+{1111}{}{Qu'est-ce que ça peut te faire ? Dépôtville, c'est bien mieux, évidemment.}
+{1112}{}{Pas le temps de te faire visiter la ville. Demande à quelqu'un d'autre !}
+{1113}{}{Reste à l'abri, d'accord ?}
+{1114}{}{Si on te prend à voler, on te pend.}
+{1115}{}{J'en ai entendu parler. Paraît que c'est dangereux pour les non-mutants comme nous.}
+{1116}{}{Tout ce que je sais, c'est que c'est loin au sud.}
+{1117}{}{Des créatures horribles. Je les plains.}
+{1118}{}{C'est le bar à quelques maisons au nord d'ici.}
+{1119}{}{C'est le gang du coin. De temps en temps, je dois les recoudre.}
+{1120}{}{Ici, ils ne nous posent pas trop de problèmes. Paraît que c'est bien pire au nord.}
+{1121}{}{Si tu cherches où dormir, essaie l'hôtel.}

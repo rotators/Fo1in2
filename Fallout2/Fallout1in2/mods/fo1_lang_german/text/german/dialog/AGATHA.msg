@@ -48,4 +48,4 @@
 {147}{}{Du beleidigst deine Ältesten. Du solltest es besser wissen.}
 
 #Fo1in2
-{200}{}{Very well then ... [You sit down and listen to Agatha's story for a while]}
+{200}{}{Na schön ... [Du setzt dich und hörst Agatha eine Weile zu.]}

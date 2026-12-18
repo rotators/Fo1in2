@@ -1,66 +1,48 @@
-{100}{}{You see Lenny.}
-{101}{}{You see a loser who smells like a Brahmin.}
-{102}{}{[more]}
-{103}{}{[done]}
-{104}{}{You hurt one of my friends! We'll make you pay for that! Get 'em, girls!}
-{105}{}{Uh, hi.}
-{106}{}{What are you doing here?}
-{107}{}{What are these animals?}
-{108}{}{How come these animals stink so much?}
-{109}{}{They do? I hadn't noticed. I guess I've been hanging around them
- for so long, it doesn't bother me. They're my friends.}
-{110}{}{These are Brahmin. They're my friends. I sleep in the pen with them so
- they don't get frightened at night. This place can get a little scary, if you
- know what I mean.}
-{111}{}{I don't know what you mean. Why is this place scary?}
-{112}{}{Can I buy one?}
-{113}{}{NO! No! I'm not a slaver, like some of these people. How could you sell
- your friends!?}
-{114}{}{I didn't mean it, they're just animals.}
-{115}{}{I wouldn't do that, I was just testing you.}
-{116}{}{Easy, I make more money that way.}
-{117}{}{Oh, I understand. You don't realize how important Brahmin are to me.
- That's okay. I don't think people understand me.}
-{118}{}{Uh, bye.}
-{119}{}{You're mean. I hate you.}
-{120}{}{Whatever.}
-{121}{}{Oh. Oh, I get it. Hey, you're kinda nice. I like you. I should warn
- you about those Fool guys. They don't like me. They don't like anyone.}
-{122}{}{Thanks for the info.}
-{123}{}{The bad people. They fight over things. Things I don't understand.
- The worst are the Fools. They pick on me. They don't like me. [sniff]
- I don't like them.}
-{124}{}{Oh, it's you again.}
-{125}{}{Tell me what you know about the Fools.}
-{126}{}{Tell me what you know about the Crypts.}
-{127}{}{I want to know about the power generator.}
-{128}{}{See you around.}
-{129}{}{I don't like the Fools, they're always picking on me. They live in the
- garage to the north. They fight the Crypts, but we all lose.}
-{130}{}{Thanks.}
-{131}{}{The Crypts are really mean. They hold the 'lectricity and if we are
- bad, they take it away from us. They hate the Fools, worse than any.
- Worse than they hate my friends.}
-{132}{}{What's the 'lectricity?}
-{133}{}{The gen'rator? Oh, I don't know about that.}
-{134}{}{It feeds the lights. It makes all the stuff go. I don't know, but
- if we don't have it, it's not good.}
-{135}{}{I'm not gonna talk to you.}
-{136}{}{I'm spending some time with my friends. I spend a lot of time with them.
- They're nice. They don't treat me bad. Not like some people.
- [Lenny squints his eyes.] I hate some people. I hate the Fools.}
-{137}{}{You scare me.}
-{138}{}{That was nice, but you didn't answer my question.}
-{139}{}{Oh, sorry. Lex says I scare him, too. I don't mean it. And I never scare
- my friend.}
-{140}{}{What are your friends?}
-{141}{}{Who is Lex?}
-{142}{}{Oh, I watch the Brahmin and make sure nothing happens to them.}
-{143}{}{Now, that wasn't so difficult, was it? What are your friends?}
-{144}{}{Lex is nice. Lex treats my friends like family. About once a month,
- he even takes one of my friends home for dinner. [Lenny smiles.] Then he
- lets them play with a bunch of sky Brahmin. Isn't that nice?}
-{145}{}{Yes, Lenny, it's very nice. Now tell me about your friends.}
-{146}{}{Lenny, I think you need to know something. Lex eats your friends.}
-{147}{}{No, you lie! You are a liar! Lex would never do that! You stinking
- liar! I'm going to hurt you for saying that in front of my friends.}
+{100}{}{Du siehst Lenny.}
+{101}{}{Du siehst einen Verlierer, der wie ein Brahmin riecht.}
+{102}{}{[Mehr]}
+{103}{}{[Fertig]}
+{104}{}{Du hast einem meiner Freunde wehgetan! Dafür wirst du bezahlen! Los, Mädels!}
+{105}{}{Äh, hallo.}
+{106}{}{Was machst du hier?}
+{107}{}{Was sind das für Tiere?}
+{108}{}{Warum stinken diese Tiere so?}
+{109}{}{Tun sie das? Ist mir gar nicht aufgefallen. Ich bin wohl schon so lange bei ihnen, dass es mich nicht mehr stört. Sie sind meine Freunde.}
+{110}{}{Das sind Brahmin. Sie sind meine Freunde. Ich schlafe bei ihnen im Pferch, damit sie nachts keine Angst haben. Hier kann es ganz schön unheimlich werden, wenn du weißt, was ich meine.}
+{111}{}{Nein, weiß ich nicht. Was ist denn hier so unheimlich?}
+{112}{}{Kann ich eins kaufen?}
+{113}{}{NEIN! Nein! Ich bin doch kein Sklavenhändler wie manche Leute hier. Wie kann man nur seine Freunde verkaufen!?}
+{114}{}{So hab ich das nicht gemeint. Es sind doch nur Tiere.}
+{115}{}{Das würde ich nie tun. Ich wollte dich nur testen.}
+{116}{}{Ganz einfach. So verdiene ich mehr Geld.}
+{117}{}{Ach, ich verstehe. Du weißt nicht, wie wichtig mir die Brahmin sind. Schon gut. Ich glaube, die Leute verstehen mich nicht.}
+{118}{}{Äh, tschüss.}
+{119}{}{Du bist gemein. Ich hasse dich.}
+{120}{}{Wie auch immer.}
+{121}{}{Oh. Ach so, jetzt verstehe ich. He, du bist ja ganz nett. Ich mag dich. Ich sollte dich vor diesen Narren warnen. Sie mögen mich nicht. Sie mögen niemanden.}
+{122}{}{Danke für den Hinweis.}
+{123}{}{Die bösen Leute. Sie streiten sich um Sachen. Sachen, die ich nicht verstehe. Die Narren sind am schlimmsten. Sie ärgern mich. Sie mögen mich nicht. [Schnief.] Ich mag sie auch nicht.}
+{124}{}{Ach, du schon wieder.}
+{125}{}{Erzähl mir, was du über die Narren weißt.}
+{126}{}{Erzähl mir, was du über die Grufties weißt.}
+{127}{}{Ich will etwas über den Generator wissen.}
+{128}{}{Bis dann.}
+{129}{}{Ich mag die Narren nicht. Sie ärgern mich immer. Sie wohnen in der Garage im Norden. Sie kämpfen gegen die Grufties, aber wir verlieren alle.}
+{130}{}{Danke.}
+{131}{}{Die Grufties sind richtig gemein. Sie haben die 'Lektrizität, und wenn wir böse sind, nehmen sie sie uns weg. Sie hassen die Narren mehr als alle anderen. Noch mehr als meine Freunde.}
+{132}{}{Was ist die 'Lektrizität?}
+{133}{}{Der Gen'rator? Ach, davon weiß ich nichts.}
+{134}{}{Sie füttert die Lampen. Damit läuft das ganze Zeug. Weiß nicht, aber wenn wir sie nicht haben, ist das nicht gut.}
+{135}{}{Mit dir rede ich nicht.}
+{136}{}{Ich bin bei meinen Freunden. Ich bin oft bei ihnen. Sie sind nett. Sie behandeln mich gut. Nicht wie manche Leute. [Lenny kneift die Augen zusammen.] Manche Leute hasse ich. Ich hasse die Narren.}
+{137}{}{Du machst mir Angst.}
+{138}{}{Das war ja nett, aber meine Frage hast du nicht beantwortet.}
+{139}{}{Oh, tut mir leid. Lex sagt, ich mache ihm auch Angst. Das will ich gar nicht. Und meinem Freund mache ich nie Angst.}
+{140}{}{Was sind das für Freunde?}
+{141}{}{Wer ist Lex?}
+{142}{}{Ach, ich passe auf die Brahmin auf, damit ihnen nichts passiert.}
+{143}{}{Na, das war doch gar nicht so schwer, oder? Was sind das für Freunde?}
+{144}{}{Lex ist nett. Er behandelt meine Freunde wie seine Familie. Ungefähr einmal im Monat nimmt er sogar einen meiner Freunde zum Abendessen mit nach Hause. [Lenny lächelt.] Dann lässt er ihn mit den Brahmin im Himmel spielen. Ist das nicht nett?}
+{145}{}{Ja, Lenny, das ist sehr nett. Jetzt erzähl mir von deinen Freunden.}
+{146}{}{Lenny, ich glaube, du solltest etwas wissen. Lex isst deine Freunde.}
+{147}{}{Nein, du lügst! Du bist ein Lügner! Lex würde das nie tun! Du elender Lügner! Ich tu dir weh, weil du das vor meinen Freunden gesagt hast.}

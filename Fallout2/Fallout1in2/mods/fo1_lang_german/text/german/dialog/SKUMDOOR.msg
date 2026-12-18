@@ -5,6 +5,6 @@
 {104}{}{Die Tür ist nicht abgeschlossen.}
 
 # Fo1in2
-{200}{}{ manages to unlock the door.}
-{201}{}{ fiddles with the door, but fails to unlock it.}
-{202}{}{ hears something snap. Looks like the lock is jammed.}
+{200}{}{ schließt die Tür auf.}
+{201}{}{ hantiert vergeblich am Türschloss.}
+{202}{}{ hört ein Knacken. Das Schloss scheint zu klemmen.}

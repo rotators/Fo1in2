@@ -1,17 +1,17 @@
 # Alchemist: long phrases should be split and require some smooyhing.
 
-{100}{}{You see: Lex, head of the Vipers raider clan.}
-{101}{}{A huge chap with a bad attitude, glaring at you.}
-{102}{}{[...You steadily wake up and take a look around. You see an unfamiliar place, three tents and several people near them. Looks like you managed to regain consciousness before they could clean your pockets. Your eyes focus on the man standing next to you] Oh, our unfortunate buyer has awaken.}
-{103}{}{[More]}
-{104}{}{What will it be ? You can give us all your caps and we'll let you go. Or we could play fearless cowboys.}
-{105}{}{And what guarantees I leave this place alive if you get the money ?}
-{106}{}{I've always loved westerns.}
-{107}{}{Cowboys.}
-{108}{}{The word of the raider !}
-{109}{}{I think I can trust you. Here, take it. [You give him your savings]}
-{110}{}{Those words mean nothing for me.}
-{111}{}{So, a stubborn one ? I rather like it. I think the guys will have some fun with you then.}
-{112}{}{If you don't trust the words, you should trust our guns ! A wimp like you is not a match for the whole gang !}
-{113}{}{Then again, I'd rather kill you. To be sure that nobody'll chatter too much around. Farewell.}
-{114}{}{Nice guy. A wise decision that. You are free to go now.}
+{100}{}{Tu vois Lex, le chef du clan des Vipères.}
+{101}{}{Un grand gaillard à l'air mauvais te fusille du regard.}
+{102}{}{[...Tu reprends peu à peu tes esprits et tu regardes autour de toi. Tu ne reconnais pas l'endroit. Tu distingues trois tentes et plusieurs personnes à proximité. Tu as apparemment repris connaissance avant qu'on ait eu le temps de te faire les poches. Ton regard se fixe sur l'homme qui se tient à côté de toi.] Tiens, notre malheureux acheteur se réveille.}
+{103}{}{[Suite]}
+{104}{}{Alors, qu'est-ce que tu décides ? Tu nous files tous tes caps et on te laisse partir. Ou alors on joue aux cow-boys sans peur.}
+{105}{}{Et si je vous donne l'argent, qu'est-ce qui me garantit que je sortirai vivant d'ici ?}
+{106}{}{J'ai toujours adoré les westerns.}
+{107}{}{Aux cow-boys.}
+{108}{}{Parole de pillard !}
+{109}{}{Je crois que je peux te faire confiance. Tiens, prends ça. [Tu lui donnes tes économies.]}
+{110}{}{Ta parole ne vaut rien pour moi.}
+{111}{}{Alors, on fait sa tête de mule ? Ça me plaît bien. Je crois que les gars vont s'amuser avec toi.}
+{112}{}{Si tu ne crois pas à ma parole, fie-toi à nos flingues ! Une mauviette comme toi ne fait pas le poids face à toute la bande !}
+{113}{}{Tout compte fait, je préfère te tuer. Histoire de m'assurer que personne ne sera trop bavard dans le coin. Adieu.}
+{114}{}{Brave gars. Sage décision. Tu peux partir.}

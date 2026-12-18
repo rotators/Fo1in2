@@ -783,7 +783,7 @@
 {40701}{}{Gros amas de rochers, si gros qu'il est impossible à déplacer.}
 {40800}{}{Voiture}
 {40801}{}{Cette voiture inondée ne peut pas être réparée.}
-{40900}{}{Car}
+{40900}{}{Voiture}
 {40901}{}{Cette voiture est un peu humide et ne peut pas être réparée.}
 {41000}{}{Voiture}
 {41001}{}{Cette voiture est très mal garée et ne peut malheureusement pas être réparée.}
@@ -3244,8 +3244,8 @@
 {212701}{}{La carcasse rouillée du sous-marin est submergée sous les eaux glauques de cet océan.}
 {212800}{}{Epave rouillée}
 {212801}{}{La carcasse rouillée du sous-marin est submergée sous les eaux glauques de cet océan.}
-{212900}{}{Rusting Boat}
-{212901}{}{This boat looks barely seaworthy.}
+{212900}{}{Bateau rouillé}
+{212901}{}{Ce bateau semble à peine en état de prendre la mer.}
 {213000}{}{Océan maussade}
 {213100}{}{Epave rouillée}
 {213101}{}{La carcasse rouillée du sous-marin est submergée sous les eaux glauques de cet océan.}

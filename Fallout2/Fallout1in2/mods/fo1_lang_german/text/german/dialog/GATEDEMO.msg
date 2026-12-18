@@ -1,31 +1,26 @@
-{100}{}{The guard is enraged and begins to attack.}
-{101}{}{The guard is frightened by your power.}
-{102}{}{Only Shadow Sword can intimidate this guard by his very presence. You must do so through words.}
-{103}{}{You successfully swipe something from the guard.}
-{104}{}{You have been spotted.}
-{105}{}{The guard has nothing else on him.}
-{106}{}{The guard is unaffected.}
-{107}{}{A Junktown gate guard.}
-{108}{}{What are you doing in Junktown, stranger?}
-{109}{}{Looking for a little fun.}
-{110}{}{Give me everything you have!}
-{111}{}{Might you assist me in acquiring equipment?}
-{112}{}{Nothing. Thank you. Good bye.}
-{113}{}{There are a lot of things to do here. Let's see. You can practice your aim on the cows,
- or you can just wander around Junktown and see the sights, as long as you don't start any trouble.}
-{114}{}{Is there anything else around here?}
-{115}{}{Fine! Give me everything you have!}
-{116}{}{Thank you. Good bye.}
-{117}{}{Well, supposedly one of the old residents had a nasty gun hidden in his
- house, on the northwest side.  But nobody has every found it.}
-{118}{}{Ok. Thank you for you time.}
-{119}{}{Is there anything else?}
-{120}{}{Ok, Ok, Ok. Please, don't hurt me.}
-{121}{}{Not a chance! Die scum!!}
-{122}{}{Well, supposedly the fellow who used to live in the building to the northwest had a pretty
- nasty gun.  Maybe you can find it.}
-{123}{}{Sorry, I'm just a guard.  Try talking with some of the other residents.}
-{124}{}{This is just a taste of things which you can do when the full game comes out. You can either:
- kill everything that gets in your way, pilfer and sneak your way through situations, or you can
- talk your way out of trouble and into the graces of others.}
-{125}{}{When the full game comes out, you will be able to see more use of your skills than here.}
+{100}{}{Die Wache gerät in Wut und greift an.}
+{101}{}{Deine Stärke flößt der Wache Angst ein.}
+{102}{}{Nur Shadow Sword kann diese Wache durch seine bloße Anwesenheit einschüchtern. Du musst es mit Worten versuchen.}
+{103}{}{Es gelingt dir, der Wache etwas zu stehlen.}
+{104}{}{Du wurdest entdeckt.}
+{105}{}{Die Wache hat sonst nichts bei sich.}
+{106}{}{Die Wache lässt sich nicht beeindrucken.}
+{107}{}{Eine Torwache von Junktown.}
+{108}{}{Was machst du in Junktown, Fremder?}
+{109}{}{Ich will mich ein bisschen amüsieren.}
+{110}{}{Gib mir alles, was du hast!}
+{111}{}{Könntest du mir helfen, Ausrüstung zu beschaffen?}
+{112}{}{Nichts. Danke. Auf Wiedersehen.}
+{113}{}{Hier gibt's viel zu tun. Mal sehen. Du kannst an den Brahmin deine Treffsicherheit üben oder einfach durch Junktown spazieren und dir alles ansehen, solange du keinen Ärger machst.}
+{114}{}{Gibt's hier sonst noch was?}
+{115}{}{Na schön! Gib mir alles, was du hast!}
+{116}{}{Danke. Auf Wiedersehen.}
+{117}{}{Einer der früheren Bewohner soll in seinem Haus im Nordwesten eine ziemlich üble Knarre versteckt haben. Bisher hat sie aber keiner gefunden.}
+{118}{}{Gut. Danke für deine Zeit.}
+{119}{}{Gibt's sonst noch was?}
+{120}{}{Schon gut, schon gut. Bitte tu mir nichts.}
+{121}{}{Keine Chance! Stirb, Abschaum!!}
+{122}{}{Der Kerl, der früher im Haus im Nordwesten wohnte, soll eine ziemlich üble Knarre gehabt haben. Vielleicht findest du sie.}
+{123}{}{Tut mir leid, ich bin nur eine Wache. Frag doch mal die anderen Einwohner.}
+{124}{}{Das ist nur ein Vorgeschmack auf die Vollversion. Du kannst alles töten, was sich dir in den Weg stellt, dich mit Diebstahl und Schleichen durchschlagen oder dich mit etwas Redegeschick aus der Affäre ziehen und dir Freunde machen.}
+{125}{}{In der Vollversion wirst du deine Fertigkeiten viel öfter einsetzen können als hier.}

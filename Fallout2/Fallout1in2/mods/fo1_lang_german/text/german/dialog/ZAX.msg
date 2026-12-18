@@ -168,3 +168,4 @@
 {228}{}{ Gewinne | }
 {229}{}{ Remis | }
 {230}{}{ Verluste. Bitte wähle Deine Farbe.}
+{300}{}{Dieses System ist zu kompliziert für dich.}

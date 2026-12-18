@@ -224,7 +224,7 @@
 {1137}{}{Désolé, je n'en sais pas plus que toi.}
 {1138}{}{Désolé, je n'en sais pas plus que toi.}
 {1139}{}{Désolé, je n'en sais pas plus que toi.}
-{1140}{}{Could always check in with one of the caravan companies in the Hub if you're low on caps.}
+{1140}{}{Si tu manques de caps, tu peux toujours aller voir une des compagnies de caravanes du Centre.}
 {1141}{}{Tu sais, on aura toujours des guerres. La prochaine, on la fera avec des bâtons.}
 {1142}{}{J'ai vu des choses bizarres quand je gardais les caravanes pour le Centre. Des coyotes, des mantes, des scorpions mutants... Ce genre de choses.}
 {1143}{}{Désolé, je n'en sais pas plus que toi.}

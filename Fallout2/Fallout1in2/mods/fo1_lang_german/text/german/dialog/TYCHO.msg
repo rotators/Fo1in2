@@ -290,9 +290,9 @@
 {2510}{}{Okay.}
 {2511}{}{[Fertig]}
 
-{3500}{}{I'm about due for some crutches and a wheelchair over here.}
-{3501}{}{I'm glowing like a neon sign over here. Got any anti-radiation drugs?}
-{3502}{}{I got some poison runnin' through my system. Got any antidote?}
+{3500}{}{Ich könnte so langsam Krücken und einen Rollstuhl gebrauchen.}
+{3501}{}{Ich leuchte schon wie eine Neonreklame. Hast du was gegen Strahlung?}
+{3502}{}{Ich hab Gift im Blut. Hast du ein Gegenmittel?}
 
 # Mariposa prisoner
 {3503}{}{Endlich ein freundliches gesicht. Geh voraus!}

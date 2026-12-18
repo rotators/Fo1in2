@@ -161,8 +161,8 @@
 {1131}{}{Lecker, lecker! Schmeckt wie Hähnchen. Für jeden Level dieses Bonus erhöht sich deine Resistenz gegen Gift um 25%.}
 {1132}{}{Für diesen Bonus erhältst du einmalig +10 % zu den Fähigkeiten Reparieren und Wissenschaft. Ein bisschen Pauken hat noch niemandem geschadet, besonders dir nicht.}
 {1133}{}{Mit dem Mediziner-Bonus erhältst du einen einmaligen Bonus von +10% zu deinen Erste-Hilfe- und Arzt-Fähigkeiten. Es ist nie verkehrt, Leute heilen zu können.}
-{1134}{}{Sorry, due to technical reasons, this perk is now disabled.}
-{1135}{}{Sorry, due to technical reasons, this perk is now disabled.}
+{1134}{}{Diese Fähigkeit ist aus technischen Gründen deaktiviert.}
+{1135}{}{Diese Fähigkeit ist aus technischen Gründen deaktiviert.}
 {1136}{}{Mit jedem Level des Bonus Heave Ho! Erhältst du weitere +2 zu Stärke (bis zu 10) hinzu, um die Distanz von Wurfwaffen feststellen zu können. Dieser Bonus geht nicht über die maximale Reichweite einer Waffe hinaus.}
 {1137}{}{FEHLER. UNIMPED!}
 {1138}{}{Du bist ein wesentlich besserer Dieb als die meisten Gauner. Du bist sogar einer der besten, denn mit diesem Bonus ignorierst du beim Stehlen von einer Person Größen- und Richtungsfaktoren.}
@@ -231,7 +231,7 @@
 {1201}{}{Du bist gut darin, dein Inventar in Ordnung zu halten. Dadurch wird es wesentlich leichter, das bisschen an Extras zu tragen, die du immer benötigst.}  # Pack Rat
 {1202}{}{Du richtest besonders großen Schaden mit Feuerwaffen an, und deine Feinde sterben immer auf die qualvollste Weise in einem Höllenszenario. }  # Pyromaniac
 {1203}{}{Du erholst dich schnell, wenn du niedergeschlagen wurdest.}  # Quick Recovery
-{1204}{}{Sorry, due to technical reasons, this perk is now disabled.}
+{1204}{}{Diese Fähigkeit ist aus technischen Gründen deaktiviert.}
 {1205}{}{Es ist viel unwahrscheinlicher, dass du im Kampf niedergeschlagen wirst.}  # Stonewall
 {1206}{}{Mit diesem Bonus werden deine Fähigkeiten 'Schleichen', 'Öffnen', 'Stehlen' und 'Falle' einmalig um 10 % erhöht. Nimm es von den Reichen und beschenke ... dich.}
 {1207}{}{Du kannst eine Waffe wesentlich länger als normal erlaubt halten. Du erhältst +3 zu deiner Stärke, die du in Kraftproben einsetzen kannst, wenn du Waffen lange führen musst.}  # Weapon Handling
@@ -242,10 +242,10 @@
 {1212}{}{Deine Trefferpunkte sind aufgrund wiederholter Trunkenheit leicht gesenkt worden.}  # Alcohol Lowered hit points II
 
 # Unused??
-{1213}{}{Your hit points have been enhanced a little by repeated use of the autodoc.}  # Autodoc Enhanced hit points
-{1214}{}{Your hit points have been enhanced a little more by repeated use of the autodoc.}  # Autodoc Enhanced hit points II
-{1215}{}{Your hit points have been lowered slightly by repeated use of the autodoc.}  # Autodoc Lowered hit points
-{1216}{}{Your hit points have been lowered slightly by repeated use of the autodoc.}  # Autodoc Lowered hit points II
+{1213}{}{Durch die wiederholte Behandlung im Autodoc hast du ein paar Trefferpunkte dazugewonnen.}  # Autodoc Enhanced hit points
+{1214}{}{Durch die wiederholte Behandlung im Autodoc hast du weitere Trefferpunkte dazugewonnen.}  # Autodoc Enhanced hit points II
+{1215}{}{Durch die wiederholte Behandlung im Autodoc hast du ein paar Trefferpunkte verloren.}  # Autodoc Lowered hit points
+{1216}{}{Durch die wiederholte Behandlung im Autodoc hast du ein paar Trefferpunkte verloren.}  # Autodoc Lowered hit points II
 
 {1217}{}{Im Schwafeln übertrifft dich so schnell keiner.}
 {1218}{}{Durch Waffen verbesserter K.o.}

@@ -1,2 +1,2 @@
-{100}{}{Der Radscorpion l√§dt dich ein n√§her zu kommen.}
+{100}{}{Der Radscorpion l‰dt dich ein n‰her zu kommen.}
 {101}{}{Du siehst einen fiesen Radscorpion.}

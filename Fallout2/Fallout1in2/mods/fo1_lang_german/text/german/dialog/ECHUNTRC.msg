@@ -1,4 +1,4 @@
 # Encounter - Gecko hunter, War Party
 
-{100}{}{Du siehst: StammesangehÃ¶riger.}
-{101}{}{Ein StammesangehÃ¶riger der auf Rache aus ist!}
+{100}{}{Du siehst: Stammesangehöriger.}
+{101}{}{Ein Stammesangehöriger der auf Rache aus ist!}

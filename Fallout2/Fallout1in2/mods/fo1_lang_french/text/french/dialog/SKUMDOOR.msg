@@ -5,6 +5,6 @@
 {104}{}{La porte n'est pas fermée à clé.}
 
 # Fo1in2
-{200}{}{ manages to unlock the door.}
-{201}{}{ fiddles with the door, but fails to unlock it.}
-{202}{}{ hears something snap. Looks like the lock is jammed.}
+{200}{}{ déverrouille la porte.}
+{201}{}{ tente en vain de déverrouiller la porte.}
+{202}{}{ entend un craquement. La serrure semble bloquée.}

@@ -148,7 +148,7 @@
 {7401}{}{Chvíli kameny zkoumáš, ale nepohnuly se.}
 {7500}{}{Kameny}
 {7501}{}{Dej si na tyto kameny bedlivý pozor, tøeba na tebe chtìjí zaútoèit.}
-{7600}{}{Car Wall Floor}
+{7600}{}{Podlaha auta}
 {7601}{}{REMOVED}
 {7700}{}{Brána}
 {7701}{}{Døevìná brána.}

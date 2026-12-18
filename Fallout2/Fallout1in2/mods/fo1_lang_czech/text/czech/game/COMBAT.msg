@@ -490,7 +490,7 @@
 {1595}{}{zadní nohy}
 {1596}{}{oèi}
 {1597}{}{mozek}
-{1598}{}{uncalled}
+{1598}{}{necílený zásah}
 #
 # Lesser Death Claw
 #
@@ -502,7 +502,7 @@
 {1605}{}{levá noha}
 {1606}{}{oèi}
 {1607}{}{genitálie}
-{1608}{}{uncalled}
+{1608}{}{necílený zásah}
 #
 # Giant Plant
 #
@@ -514,7 +514,7 @@
 {1655}{}{koøeny}
 {1656}{}{smyslové úponky}
 {1657}{}{podstava}
-{1658}{}{uncalled}
+{1658}{}{necílený zásah}
 #
 # Security Robot
 #
@@ -526,7 +526,7 @@
 {1665}{}{levá noha}
 {1666}{}{senzory}
 {1667}{}{kloub}
-{1668}{}{uncalled}
+{1668}{}{necílený zásah}
 #
 # Gecko 2
 #
@@ -538,7 +538,7 @@
 {1675}{}{levá noha}
 {1676}{}{oèi}
 {1677}{}{genitálie}
-{1678}{}{uncalled}
+{1678}{}{necílený zásah}
 #
 # Gecko
 #
@@ -550,7 +550,7 @@
 {1685}{}{levá noha}
 {1686}{}{oèi}
 {1687}{}{genitálie}
-{1688}{}{uncalled}
+{1688}{}{necílený zásah}
 #
 # Alien Thing
 #
@@ -562,7 +562,7 @@
 {1805}{}{levá noha}
 {1806}{}{oèi?}
 {1807}{}{pohlavní orgány}
-{1808}{}{uncalled}
+{1808}{}{necílený zásah}
 #
 # End Boss
 #
@@ -574,7 +574,7 @@
 {1855}{}{levá noha}
 {1856}{}{oèi}
 {1857}{}{genitálie}
-{1858}{}{uncalled}
+{1858}{}{necílený zásah}
 #
 # Alien Queen
 #
@@ -586,7 +586,7 @@
 {1865}{}{levá noha}
 {1866}{}{oèi?}
 {1867}{}{pohlavní orgány}
-{1868}{}{uncalled}
+{1868}{}{necílený zásah}
 #
 # Gun Turret 2
 #
@@ -598,7 +598,7 @@
 {1905}{}{servomotor}
 {1906}{}{senzory}
 {1907}{}{regulátor}
-{1908}{}{uncalled}
+{1908}{}{necílený zásah}
 #
 # Giant Ant
 #
@@ -610,7 +610,7 @@
 {1975}{}{levá zadní noha}
 {1976}{}{tykadla}
 {1977}{}{zadohruï}
-{1978}{}{uncalled}
+{1978}{}{necílený zásah}
 #
 # Goris Robed
 #
@@ -622,7 +622,7 @@
 {1995}{}{levá noha}
 {1996}{}{oèi}
 {1997}{}{genitálie}
-{1998}{}{uncalled}
+{1998}{}{necílený zásah}
 #
 # Goris UnRobed
 #
@@ -634,7 +634,7 @@
 {2005}{}{levá noha}
 {2006}{}{oèi}
 {2007}{}{genitálie}
-{2008}{}{uncalled}
+{2008}{}{necílený zásah}
 #
 # Gun Turret 2
 #
@@ -646,7 +646,7 @@
 {2015}{}{servomotor}
 {2016}{}{senzory}
 {2017}{}{regulátor}
-{2018}{}{uncalled}
+{2018}{}{necílený zásah}
 
 
 #

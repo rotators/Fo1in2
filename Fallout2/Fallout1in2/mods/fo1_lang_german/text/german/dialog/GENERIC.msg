@@ -300,83 +300,83 @@
 {3675}{}{}
 
 # FRM function (3700-3899)
-{3700}{}{Change target FRM}
-{3701}{}{Power Armor}
-{3702}{}{Purple Robes}
-{3703}{}{Combat Armor (F)}
-{3704}{}{V13 Suit(F)}
-{3705}{}{Leather Armor (F)}
-{3706}{}{Mad Maxx (F)}
-{3707}{}{Metal Armor (F)}
-{3708}{}{V13 Suit(MB)}
-{3709}{}{Metal Armor (MB)}
-{3710}{}{Combat Armor (M)}
-{3711}{}{V13 Suit (M)}
-{3712}{}{Leather Armor (M)}
+{3700}{}{Ziel-FRM ändern}
+{3701}{}{Powerrüstung}
+{3702}{}{Violette Roben}
+{3703}{}{Kampfrüstung (W)}
+{3704}{}{Vault-13-Anzug (W)}
+{3705}{}{Lederrüstung (W)}
+{3706}{}{Mad Maxx (W)}
+{3707}{}{Metallrüstung (W)}
+{3708}{}{Vault-13-Anzug (MB)}
+{3709}{}{Metallrüstung (MB)}
+{3710}{}{Kampfrüstung (M)}
+{3711}{}{Vault-13-Anzug (M)}
+{3712}{}{Lederrüstung (M)}
 {3713}{}{Mad Maxx (M)}
-{3714}{}{Metal Armor (M)}
+{3714}{}{Metallrüstung (M)}
 {3715}{}{Brahmin}
-{3716}{}{Dog}
+{3716}{}{Hund}
 {3717}{}{Mr Handy}
-{3718}{}{Lt Lou (Needs patch by ColJack)}
-{3719}{}{Mole Rat}
-{3720}{}{Black Leather (SM)}
-{3721}{}{Green Mutant}
-{3722}{}{Big Radscorpion}
+{3718}{}{Lt. Lou (Patch von ColJack nötig)}
+{3719}{}{Maulwurfsratte}
+{3720}{}{Schwarzes Leder (SM)}
+{3721}{}{Grüner Mutant}
+{3722}{}{Großer Radscorpion}
 {3723}{}{Floater}
-{3724}{}{Rat}
-{3725}{}{Centaur}
-{3726}{}{Blue Robe}
-{3727}{}{Child}
-{3728}{}{Green Ghoul}
-{3729}{}{Glowing One}
-{3730}{}{Power Armor (No Helmet)}
-{3731}{}{Monk}
+{3724}{}{Ratte}
+{3725}{}{Zentaur}
+{3726}{}{Blaue Robe}
+{3727}{}{Kind}
+{3728}{}{Grüner Ghul}
+{3729}{}{Verstrahlter Ghul}
+{3730}{}{Powerrüstung (ohne Helm)}
+{3731}{}{Mönch}
 {3732}{}{Blonde}
 {3733}{}{Punk}
-{3734}{}{Metal Armor (F Yellow Pants)}
+{3734}{}{Metallrüstung (W, gelbe Hose)}
 {3735}{}{Tandi}
-{3736}{}{Slut}
-{3737}{}{V13 Suit (F Red Head)}
-{3738}{}{Black peasant (Red Shirt)}
-{3739}{}{Peasant (Yellow Shirt)}
-{3740}{}{Bald Peasant (Green Shirt)}
-{3741}{}{Red Haired Midget}
-{3742}{}{Loser}
-{3743}{}{Leather Armor (M Bald)}
-{3744}{}{Leather Jacket (Long Haired Lout)}
-{3745}{}{Peasant (Blue Cap)}
-{3746}{}{Mature Deathclaw}
-{3747}{}{Mantis}
-{3748}{}{Robobrain}
+{3736}{}{Schlampe}
+{3737}{}{Vault-13-Anzug (W, rothaarig)}
+{3738}{}{Schwarzer Bauer (rotes Hemd)}
+{3739}{}{Bauer (gelbes Hemd)}
+{3740}{}{Kahlköpfiger Bauer (grünes Hemd)}
+{3741}{}{Rothaariger Zwerg}
+{3742}{}{Verlierer}
+{3743}{}{Lederrüstung (M, Glatze)}
+{3744}{}{Lederjacke (langhaariger Rüpel)}
+{3745}{}{Bauer (blaue Mütze)}
+{3746}{}{Ausgewachsene Deathclaw}
+{3747}{}{Gottesanbeterin}
+{3748}{}{Robo-Hirn}
 {3749}{}{Floating Eye}
-{3750}{}{Pig Rat}
-{3751}{}{Brown Robes}
-{3752}{}{Bald Doctor}
-{3753}{}{Egg}
-{3754}{}{Small Radscorpion}
-{3755}{}{Small Deathclaw}
-{3761}{}{Sentry Robot}
-{3764}{}{Citizen Male}
-{3769}{}{Citizen Female}
-{3774}{}{Neutral Ghoul}
-{3778}{}{Vault Suit (F Black)}
-{3779}{}{Black Robes}
-{3782}{}{Cop}
-{3784}{}{Technician}
-{3798}{}{[END]}
+{3750}{}{Schweineratte}
+{3751}{}{Braune Roben}
+{3752}{}{Kahlköpfiger Arzt}
+{3753}{}{Ei}
+{3754}{}{Kleiner Radscorpion}
+{3755}{}{Kleine Deathclaw}
+{3761}{}{Wachroboter}
+{3764}{}{Bürger}
+{3769}{}{Bürgerin}
+{3774}{}{Neutraler Ghul}
+{3778}{}{Vault-Anzug (W, schwarz)}
+{3779}{}{Schwarze Roben}
+{3782}{}{Polizist}
+{3784}{}{Techniker}
+{3798}{}{[ENDE]}
 {3799}{}{ }
-{3800}{}{[BACK]}
-{3801}{}{[BACK TO MAIN]}
-{3802}{}{[EXIT]}
-{3803}{}{Input item PID (4 digit format:0000) }
-{3804}{}{First Number (1000)}
-{3805}{}{Second Number (100)}
-{3806}{}{Third Number   (10)}
-{3807}{}{Fourth Number   (1)}
+{3800}{}{[ZURÜCK]}
+{3801}{}{[ZUM HAUPTMENÜ]}
+{3802}{}{[BEENDEN]}
+{3803}{}{Gegenstands-PID eingeben (vierstellig, z. B. 0000) }
+{3804}{}{Erste Ziffer (1000)}
+{3805}{}{Zweite Ziffer (100)}
+{3806}{}{Dritte Ziffer (10)}
+{3807}{}{Vierte Ziffer (1)}
 {3808}{}{PID: }
-{3809}{}{Item Name: }
-{3810}{}{Invalid Target Object}
+{3809}{}{Gegenstandsname: }
+{3810}{}{Ungültiges Zielobjekt}
 
 ######
 #  Caught Sneaking (Warning)    (3900-4199)

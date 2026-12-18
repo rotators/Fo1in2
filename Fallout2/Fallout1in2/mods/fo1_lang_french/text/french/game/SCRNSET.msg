@@ -48,7 +48,7 @@
 
 {147}{}{Direct3D 9}
 {148}{}{Vertex Materiels :}
-{149}{}{Shader Version 2.0 :}
+{149}{}{Version des shaders 2.0 :}
 
 {150}{}{Echelle Panneaux}
 {151}{}{Non}
@@ -65,10 +65,10 @@
 {200}{}{Sfall}
 {201}{}{ECHELLE : ReS.}
 {202}{}{MODE DX-9}
-{203}{}{Off}
+{203}{}{Non}
 {204}{}{Plein ecran}
 {205}{}{Fenetre}
-{206}{}{GPU Blitting}
+{206}{}{Accélération GPU}
 {207}{}{Cette option n'a pas d'effet dans le mode graphique Basique.}
 
 {250}{}{Ignorer lim. depl. joueur}

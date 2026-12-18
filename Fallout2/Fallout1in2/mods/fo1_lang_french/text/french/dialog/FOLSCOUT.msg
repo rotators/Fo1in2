@@ -1,80 +1,80 @@
-{100}{}{You see: Jerry, of the Follower's scouts.}
-{101}{}{You see: Basbear, of the Follower's scouts.}
-{102}{}{You see: Richard, of the Follower's scouts.}
-{103}{}{You see: Jason, of the Follower's scouts.}
-{104}{}{You see: Shadow, of the Follower's scouts.}
-{105}{}{You see: Lynne, of the Follower's scouts.}
-{106}{}{You see: Gwendolyne, of the Follower's scouts.}
-{107}{}{You see: Rosa, of the Follower's scouts.}
-{108}{}{You see: Elizabeth, of the Follower's scouts.}
-{109}{}{You see: Rebeca, of the Follower's scouts.}
-{110}{}{Who travels the halls of the Followers ?}
-{111}{}{Huh ?}
-{112}{}{I am }
-{113}{}{. I come in peace.}
-{114}{}{I am }
-{115}{}{. Your destroyer.}
-{116}{}{Who are the Followers ?}
-{117}{}{Ok. I can see that you are a little slow. Who you ?}
-{118}{}{Me }
-{119}{}{. You dead.}
-{120}{}{Me }
-{121}{}{. Me hep.}
-{122}{}{Me kill !}
-{123}{}{Me }
-{124}{}{. Me go.}
-{125}{}{You want to help ? I think you will need to talk to Nicole or Jake if you want to help us. They have more time to deal with slower people.}
-{126}{}{Ok. Just stay out of trouble around here.}
-{127}{}{Do you intend to end the evil of the Children ?}
-{128}{}{Yes. I want to wipe out those scum.}
-{129}{}{No. I'd rather kill you wimps.}
-{130}{}{Who are these Children ?}
-{131}{}{Why would I want to kill children ?}
-{132}{}{Excellent ! Go talk to Nicole and she will be able to tell you how you can help us.}
-{133}{}{The Children are an occult group who worship some dark god. Personally, I think there is something about them that reeks of evil.}
-{134}{}{I will kill them.}
-{135}{}{I don't know. They sound too strong for me.}
-{136}{}{What can I do to help ?}
-{137}{}{Forget it ! There is no way I will help you.}
-{138}{}{They are a strong lot, but I think with someone of your skills, you will be able to get in and help us destroy them.}
-{139}{}{I'll do it, then.}
-{140}{}{No. I don't think I will help.}
-{141}{}{Suit yourself. If they take over the wastelands, don't say we didn't warn you.}
-{142}{}{If you talk to Nicole, she will be able to tell you more about what can be done to stop them.}
-{143}{}{Thank you. Goodbye.}
-{144}{}{Not children. We wouldn't think of harming them. No. These are the Children of the Cathedral. A nasty group of people.}
-{145}{}{In that case, sure - I'll waste them.}
-{146}{}{Oh. I thought you were talking about kids. Nevermind. I don't think I'll help.}
-{147}{}{What can you tell me about these Children ?}
-{148}{}{We are the Followers of the Apocalypse. We are trying to bring peace to the wastelands.}
-{149}{}{Sounds like a good idea. Good luck with it.}
-{150}{}{How do you plan on doing that ?}
-{151}{}{That seems highly unlikely.}
-{152}{}{We are working to bring about tolerance to those in the wastelands, for those few unfortunates who have been mutated by man's destructive nature.}
-{153}{}{Good luck with that, then.}
-{154}{}{In all of history, we have never been able to become tolerant. Why do you think the War happened ?}
-{155}{}{That's just a bunch of bull.}
-{156}{}{You are right in saying that we, as humans, have been close-minded. However, there is always hope.}
-{157}{}{Good luck to you, then.}
-{158}{}{I think you are right. Here, let me make you more open-minded with this.}
-{159}{}{Be that as it may, your opinion was not requested. Goodbye.}
-{160}{}{A cynic in our midst. I am sure you have your reasons. Regardless, I am certain we can bring about some type of understanding.}
-{161}{}{Good luck to you then. Goodbye.}
-{162}{}{I've heard that the Children have been able to get some of our secrets. I wonder how that is happening ?}
-{163}{}{I believe that there is a spy somewhere around here.}
-{164}{}{I know. I am selling your secrets to them.}
-{165}{}{I am sure you are just imagining things. How can they know anything ?}
-{166}{}{Truly ? I thought as much myself, but feared that I would never have been able to get much support on the theory.}
-{167}{}{Do you have any clues as to whom it could be ?}
-{168}{}{I'm glad to know that. Thanks for your time.}
-{169}{}{You are the double agent !!!}
-{170}{}{Not really. The only thing I can think of is that the person would have to have access to some information and have access to the outside. You might want to look to the initiates or scouts.}
-{171}{}{Thanks. Goodbye.}
-{172}{}{Nicole will be pleased then, to know that I killed the agent.}
-{173}{}{You must be right. Thank you for setting me straight.}
-{174}{}{I think you are the double agent. Trying to trick me, I see. Well now you DIE !}
-{175}{}{Great job on wasting that agent. Now we might have a chance against those Children.}
-{176}{}{Good luck to you.}
-{177}{}{I can help train you to become a more efficient fighter.}
-{178}{}{Would you ? That would be wonderful.}
-{179}{}{There you go. Maybe that will help you, if you get into a fight.}
+{100}{}{Tu vois Jerry, du groupe d'éclaireurs des Disciples.}
+{101}{}{Tu vois Basbear, du groupe d'éclaireurs des Disciples.}
+{102}{}{Tu vois Richard, du groupe d'éclaireurs des Disciples.}
+{103}{}{Tu vois Jason, du groupe d'éclaireurs des Disciples.}
+{104}{}{Tu vois Shadow, du groupe d'éclaireurs des Disciples.}
+{105}{}{Tu vois Lynne, du groupe d'éclaireurs des Disciples.}
+{106}{}{Tu vois Gwendolyne, du groupe d'éclaireurs des Disciples.}
+{107}{}{Tu vois Rosa, du groupe d'éclaireurs des Disciples.}
+{108}{}{Tu vois Elizabeth, du groupe d'éclaireurs des Disciples.}
+{109}{}{Tu vois Rebeca, du groupe d'éclaireurs des Disciples.}
+{110}{}{Qui parcourt les couloirs des Disciples ?}
+{111}{}{Hein ?}
+{112}{}{Je m'appelle }
+{113}{}{. Je viens en paix.}
+{114}{}{Je m'appelle }
+{115}{}{. Je suis ta perte.}
+{116}{}{Qui sont les Disciples ?}
+{117}{}{D'accord. Tu as un peu de mal à suivre. Toi qui ?}
+{118}{}{Moi }
+{119}{}{. Toi mort.}
+{120}{}{Moi }
+{121}{}{. Moi aider.}
+{122}{}{Moi tuer !}
+{123}{}{Moi }
+{124}{}{. Moi partir.}
+{125}{}{Tu veux aider ? Va parler à Nicole ou à Jake. Ils ont plus de temps à consacrer à ceux qui ont du mal à comprendre.}
+{126}{}{D'accord. Évite de faire des histoires ici.}
+{127}{}{Tu viens mettre fin aux méfaits des Enfants ?}
+{128}{}{Oui. Je veux exterminer cette vermine.}
+{129}{}{Non. Je préfère vous tuer, bande de mauviettes.}
+{130}{}{Qui sont ces Enfants ?}
+{131}{}{Pourquoi est-ce que je voudrais tuer des enfants ?}
+{132}{}{Excellent ! Va voir Nicole, elle te dira comment nous aider.}
+{133}{}{Les Enfants forment une secte qui vénère un dieu obscur. Personnellement, je trouve qu'ils empestent le mal.}
+{134}{}{Je vais les tuer.}
+{135}{}{Je ne sais pas. Ils ont l'air trop forts pour moi.}
+{136}{}{Comment puis-je vous aider ?}
+{137}{}{Oublie ça ! Pas question de vous aider.}
+{138}{}{Ils sont puissants, mais avec tes talents, tu devrais pouvoir t'infiltrer chez eux et nous aider à les anéantir.}
+{139}{}{Alors, je m'en charge.}
+{140}{}{Non, je crois que je vais passer mon tour.}
+{141}{}{Comme tu voudras. S'ils prennent le contrôle des Terres désolées, ne dis pas qu'on ne t'a pas prévenu.}
+{142}{}{Nicole pourra t'en dire plus sur les moyens de les arrêter.}
+{143}{}{Merci. Au revoir.}
+{144}{}{Pas les enfants ! On ne songerait jamais à leur faire du mal. Je parle des Enfants de la Cathédrale. De sinistres individus.}
+{145}{}{Dans ce cas, je vais leur faire la peau.}
+{146}{}{Ah, je croyais que tu parlais de gamins. Laisse tomber. Ce sera sans moi.}
+{147}{}{Que peux-tu me dire de ces Enfants ?}
+{148}{}{Nous sommes les Disciples de l'Apocalypse. Nous tentons de ramener la paix dans les Terres désolées.}
+{149}{}{Bonne idée. Bonne chance.}
+{150}{}{Comment comptez-vous y parvenir ?}
+{151}{}{Ça me semble bien improbable.}
+{152}{}{Nous voulons que les habitants des Terres désolées apprennent à tolérer les malheureux qui ont subi des mutations à cause de la folie destructrice de l'homme.}
+{153}{}{Bonne chance pour ça.}
+{154}{}{De toute notre histoire, on n'a jamais su se montrer tolérants. Pourquoi crois-tu que la guerre a éclaté ?}
+{155}{}{C'est n'importe quoi.}
+{156}{}{Tu as raison, nous avons souvent fait preuve d'étroitesse d'esprit. Mais il reste toujours de l'espoir.}
+{157}{}{Alors, bonne chance.}
+{158}{}{Tu as raison. Tiens, je vais t'ouvrir l'esprit avec ça.}
+{159}{}{Peut-être, mais personne ne t'a demandé ton avis. Au revoir.}
+{160}{}{Un cynique parmi nous. Tu as sûrement tes raisons. Je reste persuadé qu'on peut trouver un terrain d'entente.}
+{161}{}{Bonne chance, alors. Au revoir.}
+{162}{}{Il paraît que les Enfants ont percé certains de nos secrets. Je me demande comment.}
+{163}{}{Je crois qu'il y a un espion ici.}
+{164}{}{Je sais. C'est moi qui leur vends vos secrets.}
+{165}{}{Tu te fais sûrement des idées. Comment pourraient-ils savoir quoi que ce soit ?}
+{166}{}{Vraiment ? Je le pensais aussi, mais je craignais que personne ne prenne ma théorie au sérieux.}
+{167}{}{Tu as une idée de son identité ?}
+{168}{}{C'est bon à savoir. Merci de m'avoir accordé un peu de temps.}
+{169}{}{C'est toi, l'agent double !!!}
+{170}{}{Pas vraiment. Il faut que cette personne ait accès à certains renseignements et puisse sortir. Renseigne-toi auprès des initiés ou des éclaireurs.}
+{171}{}{Merci. Au revoir.}
+{172}{}{Alors, Nicole sera ravie d'apprendre que j'ai tué l'espion.}
+{173}{}{Tu dois avoir raison. Merci de m'avoir ouvert les yeux.}
+{174}{}{Je crois que l'agent double, c'est toi. Tu essaies de me rouler ? Alors CRÈVE !}
+{175}{}{Bravo pour avoir éliminé cet espion. On a peut-être une chance contre les Enfants, maintenant.}
+{176}{}{Bonne chance.}
+{177}{}{Je peux t'apprendre à te battre plus efficacement.}
+{178}{}{Vraiment ? Ce serait formidable.}
+{179}{}{Voilà. Ça te servira peut-être au prochain combat.}

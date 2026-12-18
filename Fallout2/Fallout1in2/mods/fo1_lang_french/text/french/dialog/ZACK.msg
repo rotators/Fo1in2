@@ -45,6 +45,7 @@
 
 {2000}{}{Bien sûr que je peux. Tu as quoi ?}
 {2001}{}{Bien sûr que je peux, mais tu n'as rien que je puisse améliorer. Amène moi des fusils ou des pistolets euh.. "normaux" et nous pourrons t'aider.}
+{2002}{}{On dirait que tu n'as rien qu'on puisse bricoler. Apporte-nous des pistolets et des fusils... euh, « normaux », et on pourra peut-être t'aider.}
 	{2010}{}{Tu peux faire quelque chose avec ces pistolets ?}
 	{2020}{}{Un de mes fusil pourrait avoir besoin d'amélioration.}
 	{2025}{}{Tu peux améliorer mon lance-flammes ?}

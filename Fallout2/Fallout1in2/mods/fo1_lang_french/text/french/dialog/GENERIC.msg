@@ -431,7 +431,7 @@
 {3799}{}{ }
 {3800}{}{[RETOUR]}
 {3801}{}{[MENU PRINCIPAL]}
-{3802}{}{[EXIT]}
+{3802}{}{[QUITTER]}
 {3803}{}{Entrer le PID de l'objet (format : 0000) }
 {3804}{}{Premier nombre (1000) }
 {3805}{}{Deuxième nombre (100) }

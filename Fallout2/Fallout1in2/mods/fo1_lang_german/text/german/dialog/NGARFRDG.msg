@@ -5,5 +5,5 @@
 {104}{}{Jemand hat den Kühlschrank offen gelassen!}
 
 # Fo1in2
-{200}{}{ unlocks the fridge.}
-{201}{}{ hasn't quite gotten this lock yet.}
+{200}{}{ schließt den Kühlschrank auf.}
+{201}{}{ hat das Schloss noch nicht ganz geknackt.}

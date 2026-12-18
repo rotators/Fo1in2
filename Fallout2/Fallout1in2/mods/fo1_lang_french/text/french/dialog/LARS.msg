@@ -74,13 +74,13 @@
 {173}{}{Nan.}
 {174}{}{ points d'expérience pour avoir participé à l'élimination des Skulz.}
 
-{970}{}{That is my name.}
-{971}{}{You are talking to me.}
-{972}{}{That's me.}
+{970}{}{C'est mon nom.}
+{971}{}{C'est à moi que tu parles.}
+{972}{}{C'est moi.}
 
-{980}{}{I don't know anything about that.}
-{981}{}{Sorry. No clue.}
-{982}{}{Never heard of it.}
+{980}{}{Je ne sais rien là-dessus.}
+{981}{}{Désolé, aucune idée.}
+{982}{}{Jamais entendu parler.}
 
 {1000}{}{Killian|Kilian|Sheriff|Sherrif|Mayor}
 {1001}{}{Gizmo}
@@ -108,28 +108,28 @@
 {1023}{}{Brahmin|Brahmins|Brahma}
 {1024}{}{Job|Work|Task|Money}
 
-{1100}{}{Killian is the mayor. He runs a store.}
-{1101}{}{He runs the casino. He's a crook.}
-{1102}{}{This is Junktown.}
-{1103}{}{Umm, I think it is a real small place. I've never been there.}
-{1104}{}{It's a larger city somewhere to the south.}
-{1105}{}{What? I'm sorry.}
-{1106}{}{It's a large building in the northwest part of town.}
-{1107}{}{Killian's store? It's in the center of town.}
-{1108}{}{I dunno, but the name scares me.}
-{1109}{}{If you're hurt, Doc Morbid can surely help you. His clinic is south of here.}
-{1110}{}{Killian Darkwater runs the General Store. There you'll probably find what you need.}
-{1111}{}{We've got some guards on patrol in the wastes. It's a dangerous place, but we manage.}
-{1112}{}{Killian's store is right around the corner. If you're looking for a drink, the Skum Pitt is a to the north of here. There's also Gizmo's casino if you're looking for fun.}
-{1113}{}{I'm happy it hasn't been raining like that in a while.}
-{1114}{}{They'll hang you if you get caught stealing.}
-{1115}{}{The City of the Dead, right? We've only heard some stories and rumors.}
-{1116}{}{It's a place somewhere far south for all I know.}
-{1117}{}{You know... Stuff.}
-{1118}{}{That's our resident bar. The food's okay, but the beer's great.}
-{1119}{}{We're keeping an eye on them. Why do you ask? Do you want to cause trouble?}
-{1120}{}{Luckily we don't run into much problems with them down here. Heard it's much worse up north.}
-{1121}{}{If you need a place to sleep, check with the Crash House.}
-{1122}{}{No thanks.}
-{1123}{}{We depend on them for trade with the Hub.}
-{1124}{}{Talk to Killian. He's our Mayor and might have a job or two for you.}
+{1100}{}{Killian est le maire. Il tient un magasin.}
+{1101}{}{Il tient le casino. C'est un escroc.}
+{1102}{}{Ici, c'est Dépôtville.}
+{1103}{}{Euh, c'est un tout petit village, je crois. Je n'y suis jamais allé.}
+{1104}{}{Une grande ville quelque part au sud.}
+{1105}{}{Quoi ? Pardon ?}
+{1106}{}{C'est un grand bâtiment au nord-ouest de la ville.}
+{1107}{}{La boutique de Killian ? En plein centre-ville.}
+{1108}{}{Je sais pas, mais rien que le nom me fait peur.}
+{1109}{}{Si tu as besoin de soins, le Doc Morbide peut sûrement t'aider. Sa clinique est au sud d'ici.}
+{1110}{}{Killian Darkwater tient le magasin. Tu y trouveras sans doute ce qu'il te faut.}
+{1111}{}{Quelques gardes patrouillent dans les Terres désolées. C'est dangereux, mais on se débrouille.}
+{1112}{}{La boutique de Killian est juste au coin. Pour boire un coup, le Skum Pitt est au nord. Et pour t'amuser, il y a le casino de Gizmo.}
+{1113}{}{Heureusement qu'il n'a pas plu comme ça depuis un moment.}
+{1114}{}{Si on te prend à voler, on te pend.}
+{1115}{}{La Cité des Morts, c'est ça ? On n'a entendu que des histoires et des rumeurs.}
+{1116}{}{Tout ce que je sais, c'est que c'est loin au sud.}
+{1117}{}{Tu sais... des trucs.}
+{1118}{}{C'est le bar du coin. On y mange pas mal et la bière est excellente.}
+{1119}{}{On les surveille. Pourquoi ? Tu cherches les ennuis ?}
+{1120}{}{Ici, ils ne nous posent pas trop de problèmes. Paraît que c'est bien pire au nord.}
+{1121}{}{Si tu cherches où dormir, essaie l'hôtel.}
+{1122}{}{Non merci.}
+{1123}{}{Sans elles, pas de commerce avec le Centre.}
+{1124}{}{Parle à Killian. C'est notre maire. Il aura peut-être du travail pour toi.}

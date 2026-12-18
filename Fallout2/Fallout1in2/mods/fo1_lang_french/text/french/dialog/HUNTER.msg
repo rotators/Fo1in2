@@ -39,13 +39,13 @@
 {126}{}{Je vais rendre service au monde en te logeant une balle dans le crâne !}
 #
 # Tell-Me-Abouts
-{970}{}{That is my name.}
-{971}{}{You are talking to me.}
-{972}{}{That's me.}
+{970}{}{C'est mon nom.}
+{971}{}{C'est à moi que tu parles.}
+{972}{}{C'est moi.}
 
-{980}{}{I don't know anything about that.}
-{981}{}{Sorry. No clue.}
-{982}{}{Never heard of it.}
+{980}{}{Je ne sais rien là-dessus.}
+{981}{}{Désolé, aucune idée.}
+{982}{}{Jamais entendu parler.}
 
 {1000}{}{Adytum|Adytown}
 {1001}{}{Followers|Apocalypse|Followers of the Apocalypse|FoA}
@@ -58,13 +58,13 @@
 {1008}{}{Junktown|Junk Town}
 {1009}{}{Nicole}
 
-{1100}{}{A small town to the south. Occasionally some of them visit.}
-{1101}{}{Those are the peace-loving freaks who live near us.}
-{1102}{}{A strange cult south of Adytum and in the Boneyard. Nicole says that they are up to something.}
-{1103}{}{An ultra-violent gang to our west. It was, at least... I don't really know what happened but their base is swarming with Deathclaws now.}
-{1104}{}{A gang to the east. They use vibro-knives.}
-{1105}{}{A gang that came from the Hub, and sells guns. They are north of here.}
-{1106}{}{The Hub is a large city of traders and businesses to the east.}
-{1107}{}{This place is the Angel's Boneyard, the remnants of the old city of Los Angeles.}
-{1108}{}{Junktown is a small city just north of the Hub.}
-{1109}{}{She's the leader of the Followers.}
+{1100}{}{Une petite ville au sud. Il arrive que des gens de là-bas viennent ici.}
+{1101}{}{Ce sont les illuminés pacifistes qui vivent à côté.}
+{1102}{}{Une secte étrange au sud du Sanctuaire, dans le Cimetière. D'après Nicole, ils préparent quelque chose.}
+{1103}{}{Un gang ultraviolent à l'ouest. Enfin, avant... Je ne sais pas ce qui s'est passé, mais leur base grouille de Griffemorts.}
+{1104}{}{Un gang à l'est. Ils utilisent des vibrolames.}
+{1105}{}{Un gang venu du Centre qui vend des armes. Ils sont au nord d'ici.}
+{1106}{}{Le Centre est une grande ville commerçante à l'est.}
+{1107}{}{Ici, c'est le Cimetière de L.A., les vestiges de l'ancienne ville de Los Angeles.}
+{1108}{}{Dépôtville est une petite ville juste au nord du Centre.}
+{1109}{}{Elle dirige les Disciples.}

@@ -12,4 +12,4 @@
 
 #Fo1in
 # you gain ...
-{200}{}{ experience for freeing Jack from Junktown.}
+{200}{}{ Erfahrungspunkte für die Befreiung von Jack aus Junktown.}

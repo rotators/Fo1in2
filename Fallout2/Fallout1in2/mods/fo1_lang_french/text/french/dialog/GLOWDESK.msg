@@ -4,4 +4,4 @@
 {103}{}{Cette compétence n'a aucun effet sur le bureau.}
 
 # Fo1in2
-{200}{}{ prys the drawer open.}
+{200}{}{ force le tiroir.}

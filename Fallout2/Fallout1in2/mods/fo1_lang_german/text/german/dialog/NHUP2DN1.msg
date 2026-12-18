@@ -1,3 +1,3 @@
 # Generic sewer cover
 
-{100}{}{The iron manhole cover isn't open!}
+{100}{}{Der eiserne Kanaldeckel ist noch zu!}

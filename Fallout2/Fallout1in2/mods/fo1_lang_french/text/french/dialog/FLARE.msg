@@ -1,6 +1,6 @@
-{100}{}{You light the flare.}
-{101}{}{This flare has been expended.}
-{102}{}{The flare runs out of fuel and is extinguished.}
-{103}{}{You see a lit flare.}
-{104}{}{You see a spent flare.}
-{105}{}{You see a flare.}
+{100}{}{Tu allumes la fusée éclairante.}
+{101}{}{Cette fusée éclairante a déjà servi.}
+{102}{}{La fusée éclairante s'éteint, faute de combustible.}
+{103}{}{Tu vois une fusée éclairante allumée.}
+{104}{}{Tu vois une fusée éclairante consumée.}
+{105}{}{Tu vois une fusée éclairante.}

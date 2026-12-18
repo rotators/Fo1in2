@@ -11,8 +11,8 @@
 {110}{}{Tu n'es pas capable de crocheter le verrou.}
 
 # Fo1in2
-{111}{}{The lock is beyond }
-{112}{}{'s ability to pick.}
+{111}{}{Même }
+{112}{}{ n'arrive pas à crocheter ce verrou.}
 
 # look_at_proc
 {120}{}{Tu vois une porte en métal.}
@@ -58,6 +58,7 @@
 {1180}{}{Tu vois une porte solide avec un verrou (pouvant être ouvert avec un passe-partout) et un piège hautement explosif placé sur l'encadrement de la porte.}
 {1190}{}{Tu vois une porte solide avec un verrou et un piège hautement explosif placé sur l'encadrement de la porte.}
 {1200}{}{Tu vois une porte solide avec un verrou et un piège hautement explosif dans l'encadrement de la porte.}
+{1931}{}{La porte est endommagée, mais elle refuse toujours de s'ouvrir.}
 {121}{}{Tu vois une porte robuste avec un vieux verrou rouillé et un piège hautement explosif dans l'encadrement de la porte.}
 
 {122}{}{Tu vois une porte solide avec un verrou (pouvant être ouvert avec un passe-partout) et un piège dans l'encadrement de la porte.}
@@ -283,3 +284,5 @@
 {501}{}{On dirait que tu vas d'abord devoir faire fonctionner le générateur.}
 {502}{}{Tu vois : la porte de l'ascenseur.}
 {503}{}{On dirait qu'il va te falloir un dispositif électrique pour ouvrir ce verrou.}
+{620}{}{Tu tords le pied-de-biche au point de le rendre inutilisable.}
+{621}{}{ tord le pied-de-biche au point de le rendre inutilisable.}

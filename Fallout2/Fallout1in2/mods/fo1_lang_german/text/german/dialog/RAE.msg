@@ -77,5 +77,6 @@
 
 # Fo1in2
 # You gain x experience ...
-{200}{}{ for convincnig Rae to destroy the Master.}
-{201}{}{ for convincing Rae to fight with you against the Master.}
+{200}{}{ dafür, dass du Rae überredet hast, den Meister zu vernichten.}
+{201}{}{ dafür, dass du Rae überredet hast, mit dir gegen den Meister zu kämpfen.}
+{202}{}{Es ist vollbracht. Geh jetzt.}

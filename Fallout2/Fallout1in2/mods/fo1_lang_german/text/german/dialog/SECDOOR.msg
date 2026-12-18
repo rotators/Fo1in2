@@ -7,6 +7,6 @@
 {106}{}{ Erfahrungspunkte für das Öffnen des Schlosses.}
 
 # Fo1in2
-{200}{}{ manages to unlock the security door.}
-{201}{}{ fails to unlock the security door.}
-{202}{}{ manages to trigger the passive alert on the door, clamping down the electronic lock.}
+{200}{}{ schließt die Sicherheitstür auf.}
+{201}{}{ bekommt die Sicherheitstür nicht auf.}
+{202}{}{ löst den stillen Alarm der Tür aus. Das elektronische Schloss verriegelt sich.}

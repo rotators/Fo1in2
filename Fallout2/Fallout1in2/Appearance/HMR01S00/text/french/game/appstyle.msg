@@ -1,0 +1,2 @@
+{100}{}{Style (crâne rasé)}
+{101}{}{Des cheveux ? Pour quoi faire ? Tu es un exemple éclatant de virilité à l'état brut. A moins que ce ne soit le soleil du désert qui se reflète sur ton crâne. Quoi qu'il en soit, ta boule à zéro te va à merveille et tu en es fier.}

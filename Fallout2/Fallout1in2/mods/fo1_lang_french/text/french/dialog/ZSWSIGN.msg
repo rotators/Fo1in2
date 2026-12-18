@@ -1,14 +1,14 @@
-{100}{}{A wanted poster with a crude charcoal sketch of a wanted person. The person on the poster looks familiar.}
-{101}{}{The caption reads:}
+{100}{}{Un avis de recherche orné d'un portrait grossièrement tracé au fusain. Ce visage te semble familier.}
+{101}{}{On peut lire :}
 
 # Orig. Fo2 - unused
-{102}{}{Wanted Dead or Alive for Child Killing and being a Rat Bastard. Reward $10,000 Dead or $5,000 Alive.}
-{103}{}{Wanted Dead or Alive for Child Killing. Reward $10,000 Dead or $5,000 Alive.}
-{104}{}{Wanted Dead or Alive for Being a Rat Bastard. Reward $10,000 Dead or $5,000 Alive.}
+{102}{}{Recherché mort ou vif pour meurtre d'enfants et pour être une belle ordure. Récompense de 10 000 $ mort ou 5 000 $ vif.}
+{103}{}{Recherché mort ou vif pour meurtre d'enfants. Récompense de 10 000 $ mort ou 5 000 $ vif.}
+{104}{}{Recherché mort ou vif pour être une belle ordure. Récompense de 10 000 $ mort ou 5 000 $ vif.}
 
 # Fo1in2
-{110}{}{Wanted Dead or Alive for Child Killing and being a Rat Bastard. Reward }
-{111}{}{Wanted Dead or Alive for Child Killing. Reward }
-{112}{}{Wanted Dead or Alive for Being a Rat Bastard. Reward }
-{113}{}{ caps Dead or }
-{114}{}{ caps Alive.}
+{110}{}{Recherché mort ou vif pour meurtre d'enfants et pour être une belle ordure. Récompense de }
+{111}{}{Recherché mort ou vif pour meurtre d'enfants. Récompense de }
+{112}{}{Recherché mort ou vif pour être une belle ordure. Récompense de }
+{113}{}{ caps mort ou }
+{114}{}{ caps vif.}

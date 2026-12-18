@@ -97,3 +97,6 @@
 {200}{}{ Erfahrungspunkte dafür, dass du Iguana Bob dem Sheriff gemeldet hast.}
 {201}{}{Ich habe mit Bob gesprochen. Er sagte, du versuchst nur, seinen guten Namen durch den Dreck zu ziehen, und ich glaube, sein Wort hat mehr Gewicht als deins.}
 {202}{}{Du solltest jetzt besser verschwinden, bevor ich DICH in eine unserer Zellen stecke.}
+{1100}{}{Du sprichst gerade mit mir.}
+{1101}{}{Wir sorgen hier im Hub für Recht und Ordnung.}
+{1102}{}{Willst du ein Verbrechen melden?}

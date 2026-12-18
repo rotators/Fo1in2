@@ -26,6 +26,6 @@
 {125}{}{Du konntest das Türschloss nicht öffnen.}
 
 #Fo1in2
-{200}{}{ gets shocked by the security system for }
-{201}{}{ successfully unlocks the door.}
-{202}{}{ failed to pick the lock on the door.}
+{200}{}{ bekommt vom Sicherheitssystem einen Stromschlag, der }
+{201}{}{ schließt die Tür auf.}
+{202}{}{ konnte das Türschloss nicht öffnen.}

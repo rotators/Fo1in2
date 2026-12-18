@@ -28,7 +28,7 @@
 {128}{}{Kanaleinstieg}                                  #  1manhol1
 {129}{}{Leiter}                                         #  1ladder1
 {130}{}{Ghuls-Anführer}                                 #  ghoul
-{131}{}{Map Script}                                     #  alphhotl
+{131}{}{Kartenskript}                                     #  alphhotl
 {132}{}{Ghul}                                           #  genghoul
 {133}{}{Aradesh}                                        #  Aradesh
 {134}{}{Brahmin}                                        #  Brahmin
@@ -82,7 +82,7 @@
 {182}{}{Ghuls-Anführer}                                 #  Manager
 {183}{}{Verstümmelte Leiche}                            #  Mangled
 {184}{}{Ghul-Bauer}                                     #  Meander
-{185}{}{Goo}                                            #  KTGoo.int        ; Toxic Goo in the rat caves (Klamath)
+{185}{}{Schleim}                                            #  KTGoo.int        ; Toxic Goo in the rat caves (Klamath)
 {186}{}{Wassercomputer}                                 #  NH2OComp
 {187}{}{Wasserpumpe}                                    #  NH2OPump
 {188}{}{Wand}                                           #  OddWall
@@ -693,7 +693,7 @@
 {793}{}{Koyote}                                         #  Coyote.int
 {794}{}{Supermutanten-Wache}                            #  Smone.int
 {795}{}{Supermutanten-Wache}                            #  SMTwo.int
-{796}{}{Sherrif Greene}                                 #  Justin.int
+{796}{}{Sheriff Greene}                                 #  Justin.int
 {797}{}{Barkeeper}                                      #  Falcon1.int
 {798}{}{Hub-Händler}                                    #  Merch1.int
 {799}{}{Lance}                                          #  Lance.int

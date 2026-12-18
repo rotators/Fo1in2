@@ -31,7 +31,7 @@
 {209}{}{Les Crypts reignent ! Et les Fools saignent !}
 {210}{}{Nous sommes les envoyés de la mort !}
 {211}{}{T'inquiète ! Ca sera rapide et douloureux !}
-{212}{}{PURPLE BABOONS!}
+{212}{}{BABOUINS VIOLETS !}
 {213}{}{Les Brahmines ont plus de cervelle que les Fools.}
 {214}{}{Les Fools sont si faibles... Même Lex peut tous les battre.}
 {215}{}{Haha! Un fools de plus à tuer !!}

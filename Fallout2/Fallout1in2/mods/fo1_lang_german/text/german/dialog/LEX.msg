@@ -1,76 +1,53 @@
-{100}{}{You see Lex.}
-{101}{}{You see a loser.}
-{102}{}{[more]}
-{103}{}{[done]}
-{104}{}{[Lex whispers.] Best be careful. Rock doesn't always tell the truth.}
-{105}{}{Why do you say that?}
-{106}{}{Why should I trust you?}
-{107}{}{Rock is a member of the Crypts, a gang. He tries to get strangers, like
- yourself, into trouble. If you listen to him, you could find yourself dead
- and buried.}
-{108}{}{Who are you?}
-{109}{}{Thanks for the info. Have a good day.}
-{110}{}{I'm Lex. Scrapheap is my home, and I guess I speak for her people.}
-{111}{}{Anyone else I should know about?}
-{112}{}{Well, there are also the Fools. They would control Scrapheap, if the
- Crypts were gone. The two gangs fight over who controls this place.
- Currently, the Crypts are on top. Now that you are here, things could change.}
-{113}{}{What makes you say that?}
-{114}{}{If you could get rid of the gangs, we would be grateful. We don't have
- the numbers or the strength to drive them off, and few people care about
- this place. If you care, then we might be able to help you.}
-{115}{}{What do you mean?}
-{116}{}{I've heard of you. You want to find the lost city of Necropolis.
- A grateful people could provide information on where to go.}
-{117}{}{I'll consider it.}
-{118}{}{We could ask for nothing more.}
-{119}{}{Bye.}
-{120}{}{I have some questions.}
-{121}{}{Why should you not? I have the best interests of my people at heart,
- and I would like to see you come to no harm.}
-{122}{}{What do you mean?}
-{123}{}{There are forces at work here in Scrapheap that would like to use you,
- and if that is not possible, to see you dead and buried. Choose your friends
- wisely, and your enemies with even more care. Good day.}
-{124}{}{Yeah, good day.}
-{125}{}{We thank you for getting rid of the Crypts and the Fools. Without the
- power generator, my people will have a poor life. Do you think you could fix it?}
-{126}{}{Of course.}
-{127}{}{Fix it yourself. I want my reward.}
-{128}{}{Thank you.}
-{129}{}{Very well, you shall have it. You have cast my people into a cold night,
- and then abandoned us to the wolves - but I understand that your quest is
- more important.}
-{130}{}{The violence you have started may lead straight back to my people. Please
- finish it.}
-{131}{}{Just like you cowards to lay the task for death on the shoulders of others.}
-{132}{}{Working on it.}
-{133}{}{If you need help, I will provide it, but don't ask my people. They are
- too tired of death and pain. I will join you, if that is what you wish.}
-{134}{}{Yes, follow me, and attack when I do.}
-{135}{}{No. I'm just making a social comment.}
-{136}{}{Just as I suspected, you don't care about anything except your own needs.
- Join our enemies, bring fear to my people, and betray your own background.}
-{137}{}{I'm going to kill you for saying that.}
-{138}{}{It's a plan. I'm infiltrating this gang.}
-{139}{}{Shut up.}
-{140}{}{I thought you would, you worm.}
-{141}{}{Perhaps, but actions speak louder than words.}
-{142}{}{You'll see.}
-{143}{}{What can I help you with?}
-{144}{}{Tell me about the power generator.}
-{145}{}{Tell me about the Crypts.}
-{146}{}{Tell me about the Fools.}
-{147}{}{Tell me about Scrapheap.}
-{148}{}{Nothing else, thanks.}
-{149}{}{Scrapheap is our town. It was our home. And it will be again, hopefully.}
-{150}{}{The power generator supplies all the electicity in town. Without it,
- we would surely die. It is the most important thing in town. Whoever controls
- it, controls Scrapheap.}
-{151}{}{The Crypts are a gang run by Rayze. He's an animal and has one
- of the largest guns I've ever seen. He lets Lenny live, cuz he takes care
- of the Brahmin, which provide fuel for the generator. The Crypts are in the
- big house.}
-{152}{}{Baka leads the Fools. If she had any more men, she'd surely attack
- the Crypts and try to take back the power generator.  You can tell the
- Crypts from the Fools by their armor. Fools wear metal, Crypts leather.}
+{100}{}{Du siehst Lex.}
+{101}{}{Du siehst einen Verlierer.}
+{102}{}{[Mehr]}
+{103}{}{[Fertig]}
+{104}{}{[Lex flüstert.] Sei lieber vorsichtig. Rock sagt nicht immer die Wahrheit.}
+{105}{}{Wie kommst du darauf?}
+{106}{}{Warum sollte ich dir trauen?}
+{107}{}{Rock gehört zu den Grufties, einer Gang. Er versucht, Fremde wie dich in Schwierigkeiten zu bringen. Wenn du auf ihn hörst, liegst du womöglich bald unter der Erde.}
+{108}{}{Wer bist du?}
+{109}{}{Danke für den Hinweis. Schönen Tag noch.}
+{110}{}{Ich bin Lex. Scrapheap ist meine Heimat und ich spreche wohl für die Leute hier.}
+{111}{}{Sollte ich sonst noch jemanden kennen?}
+{112}{}{Na ja, da wären noch die Narren. Ohne die Grufties hätten sie in Scrapheap das Sagen. Die beiden Gangs kämpfen um die Vorherrschaft. Im Moment haben die Grufties die Oberhand. Jetzt, wo du hier bist, könnte sich das ändern.}
+{113}{}{Wie kommst du darauf?}
+{114}{}{Wir wären dir dankbar, wenn du die Gangs loswerden könntest. Wir sind zu wenige und zu schwach, um sie zu vertreiben. Kaum jemand schert sich um diesen Ort. Wenn dir etwas an ihm liegt, können wir dir vielleicht helfen.}
+{115}{}{Wie meinst du das?}
+{116}{}{Ich habe von dir gehört. Du suchst die verschollene Stadt Necropolis. Aus Dankbarkeit könnten dir die Leute den Weg weisen.}
+{117}{}{Ich überleg's mir.}
+{118}{}{Mehr können wir nicht verlangen.}
+{119}{}{Tschüss.}
+{120}{}{Ich habe ein paar Fragen.}
+{121}{}{Warum denn nicht? Mir liegt das Wohl meiner Leute am Herzen und ich möchte nicht, dass dir etwas zustößt.}
+{122}{}{Wie meinst du das?}
+{123}{}{Hier in Scrapheap sind Kräfte am Werk, die dich ausnutzen wollen. Gelingt ihnen das nicht, sehen sie dich lieber unter der Erde. Wähle deine Freunde mit Bedacht und deine Feinde mit noch größerer Sorgfalt. Guten Tag.}
+{124}{}{Ja, guten Tag.}
+{125}{}{Danke, dass du uns von den Grufties und den Narren befreit hast. Ohne den Generator werden es meine Leute schwer haben. Könntest du ihn reparieren?}
+{126}{}{Natürlich.}
+{127}{}{Reparier ihn selbst. Ich will meine Belohnung.}
+{128}{}{Danke.}
+{129}{}{Also gut, du sollst sie haben. Du hast meine Leute in die kalte Nacht hinausgestoßen und den Wölfen überlassen. Aber ich verstehe, dass deine Suche wichtiger ist.}
+{130}{}{Die Gewalt, die du entfesselt hast, könnte auf meine Leute zurückfallen. Bitte bring es zu Ende.}
+{131}{}{Typisch für euch Feiglinge. Das Töten überlasst ihr anderen.}
+{132}{}{Ich arbeite dran.}
+{133}{}{Wenn du Hilfe brauchst, helfe ich dir. Aber frag meine Leute nicht. Sie haben genug von Tod und Schmerz. Ich schließe mich dir an, wenn du willst.}
+{134}{}{Ja, folge mir und greif an, sobald ich angreife.}
+{135}{}{Nein. Das war nur eine gesellschaftskritische Bemerkung.}
+{136}{}{Wie ich vermutet habe, bist du nur auf deinen eigenen Vorteil bedacht. Schließ dich ruhig unseren Feinden an, versetz meine Leute in Angst und Schrecken und verrate deine Herkunft.}
+{137}{}{Dafür bringe ich dich um.}
+{138}{}{Das gehört zum Plan. Ich schleuse mich bei der Gang ein.}
+{139}{}{Halt den Mund.}
+{140}{}{Das dachte ich mir, du Wurm.}
+{141}{}{Vielleicht. Aber Taten sagen mehr als Worte.}
+{142}{}{Du wirst schon sehen.}
+{143}{}{Wie kann ich dir helfen?}
+{144}{}{Erzähl mir vom Generator.}
+{145}{}{Erzähl mir von den Grufties.}
+{146}{}{Erzähl mir von den Narren.}
+{147}{}{Erzähl mir von Scrapheap.}
+{148}{}{Sonst nichts, danke.}
+{149}{}{Scrapheap ist unsere Stadt. Sie war unsere Heimat. Und hoffentlich wird sie das wieder sein.}
+{150}{}{Der Generator versorgt die ganze Stadt mit Strom. Ohne ihn würden wir mit Sicherheit sterben. Er ist das Wichtigste in der Stadt. Wer ihn kontrolliert, kontrolliert Scrapheap.}
+{151}{}{Die Grufties sind eine Gang unter der Führung von Rayze. Er ist ein Tier und hat eine der größten Knarren, die ich je gesehen habe. Er lässt Lenny am Leben, weil er sich um die Brahmin kümmert, die den Brennstoff für den Generator liefern. Die Grufties sind im großen Haus.}
+{152}{}{Baka führt die Narren an. Hätte sie mehr Leute, würde sie bestimmt die Grufties angreifen und versuchen, den Generator zurückzuerobern. An der Rüstung kannst du sie unterscheiden. Die Narren tragen Metall, die Grufties Leder.}

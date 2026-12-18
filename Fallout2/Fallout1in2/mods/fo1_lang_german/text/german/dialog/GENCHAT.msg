@@ -103,9 +103,13 @@
 {201}{}{Der Emitter ist zu beschädigt, um benutzt werden zu können.}
 {202}{}{Der Emitter ist zu beschädigt, um repariert werden zu können.}
 {203}{}{Das Feld ist offensichtlich so stark beschädigt, dass du hindurchlaufen kannst.}
+{211}{}{Du kannst diese Kreatur nicht bestehlen.}
 
 # Fo1in2
 {190}{}{ aktiviert Stealth Boy.}
+{194}{}{Du weggehen? Stehst im WEG! *finster guck*}
+{195}{}{Geh, geh. Brauch kein Freund.}
+{196}{}{Wir Freunde sein?}
 {300}{}{Dein Schaden im Nahkampf erhöht sich um einen Punkt.}
 {301}{}{% Verletzungsresistenz.}
 

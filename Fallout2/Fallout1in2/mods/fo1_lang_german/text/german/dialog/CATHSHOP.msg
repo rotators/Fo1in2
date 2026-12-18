@@ -21,7 +21,7 @@
 {118}{}{Grüß dich, mein Freund. Wie kann ich dir helfen?}
 {119}{}{Lugga!?}
 {120}{}{Was hast du zum Handeln?}
-{121}{}{Danke. See you later, Alligator.}
+{121}{}{Danke. Bis später, Alligator.}
 {122}{}{Tut mir leid. Vielleicht können wir ja ein Geschäft machen.}
 {123}{}{Bye!}
 {124}{}{After a while, crocodile. Ich kann nicht glauben, dass ich das grade gesagt habe....}

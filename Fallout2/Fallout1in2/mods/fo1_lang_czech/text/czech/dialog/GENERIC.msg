@@ -301,82 +301,82 @@
 
 # FRM function (3700-3899)
 {3700}{}{Zmìnit cílovı FRM}
-{3701}{}{Power Armor}
-{3702}{}{Purple Robes}
-{3703}{}{Combat Armor (F)}
-{3704}{}{V13 Suit(F)}
-{3705}{}{Leather Armor (F)}
-{3706}{}{Mad Maxx (F)}
-{3707}{}{Metal Armor (F)}
-{3708}{}{V13 Suit(MB)}
-{3709}{}{Metal Armor (MB)}
-{3710}{}{Combat Armor (M)}
-{3711}{}{V13 Suit (M)}
-{3712}{}{Leather Armor (M)}
+{3701}{}{Energo zbroj}
+{3702}{}{Fialové roucho}
+{3703}{}{Bojová zbroj ()}
+{3704}{}{Kombinéza Vaultu 13 ()}
+{3705}{}{Koené brnìní ()}
+{3706}{}{Mad Maxx ()}
+{3707}{}{Kovová zbroj ()}
+{3708}{}{Kombinéza Vaultu 13 (MB)}
+{3709}{}{Kovová zbroj (MB)}
+{3710}{}{Bojová zbroj (M)}
+{3711}{}{Kombinéza Vaultu 13 (M)}
+{3712}{}{Koené brnìní (M)}
 {3713}{}{Mad Maxx (M)}
-{3714}{}{Metal Armor (M)}
-{3715}{}{Brahmin}
-{3716}{}{Dog}
+{3714}{}{Kovová zbroj (M)}
+{3715}{}{Brahmín}
+{3716}{}{Pes}
 {3717}{}{Mr Handy}
-{3718}{}{Lt Lou (Needs patch by ColJack)}
-{3719}{}{Mole Rat}
-{3720}{}{Black Leather (SM)}
-{3721}{}{Green Mutant}
-{3722}{}{Big Radscorpion}
+{3718}{}{Por. Lou (vyaduje opravu od ColJacka)}
+{3719}{}{Krtkokrysa}
+{3720}{}{Èerná kùe (SM)}
+{3721}{}{Zelenı mutant}
+{3722}{}{Velkı radškorpión}
 {3723}{}{Floater}
-{3724}{}{Rat}
-{3725}{}{Centaur}
-{3726}{}{Blue Robe}
-{3727}{}{Child}
-{3728}{}{Green Ghoul}
-{3729}{}{Glowing One}
-{3730}{}{Power Armor (No Helmet)}
-{3731}{}{Monk}
-{3732}{}{Blonde}
-{3733}{}{Punk}
-{3734}{}{Metal Armor (F Yellow Pants)}
+{3724}{}{Krysa}
+{3725}{}{Kentaur}
+{3726}{}{Modré roucho}
+{3727}{}{Dítì}
+{3728}{}{Zelenı ghúl}
+{3729}{}{Záøící}
+{3730}{}{Energo zbroj (bez pøilby)}
+{3731}{}{Mnich}
+{3732}{}{Blondına}
+{3733}{}{Pankáè}
+{3734}{}{Kovová zbroj (, luté kalhoty)}
 {3735}{}{Tandi}
-{3736}{}{Slut}
-{3737}{}{V13 Suit (F Red Head)}
-{3738}{}{Black peasant (Red Shirt)}
-{3739}{}{Peasant (Yellow Shirt)}
-{3740}{}{Bald Peasant (Green Shirt)}
-{3741}{}{Red Haired Midget}
-{3742}{}{Loser}
-{3743}{}{Leather Armor (M Bald)}
-{3744}{}{Leather Jacket (Long Haired Lout)}
-{3745}{}{Peasant (Blue Cap)}
-{3746}{}{Mature Deathclaw}
-{3747}{}{Mantis}
+{3736}{}{Dìvka}
+{3737}{}{Kombinéza Vaultu 13 (, zrzka)}
+{3738}{}{Èernı rolník (èervená košile)}
+{3739}{}{Rolník (lutá košile)}
+{3740}{}{Plešatı rolník (zelená košile)}
+{3741}{}{Zrzavı trpaslík}
+{3742}{}{Ztroskotanec}
+{3743}{}{Koené brnìní (M, plešatı)}
+{3744}{}{Koená bunda (dlouhovlası rváè)}
+{3745}{}{Rolník (modrá èepice)}
+{3746}{}{Dospìlı páraè}
+{3747}{}{Kudlanka}
 {3748}{}{Robobrain}
-{3749}{}{Floating Eye}
-{3750}{}{Pig Rat}
-{3751}{}{Brown Robes}
-{3752}{}{Bald Doctor}
-{3753}{}{Egg}
-{3754}{}{Small Radscorpion}
-{3755}{}{Small Deathclaw}
-{3761}{}{Sentry Robot}
-{3764}{}{Citizen Male}
-{3769}{}{Citizen Female}
-{3774}{}{Neutral Ghoul}
-{3778}{}{Vault Suit (F Black)}
-{3779}{}{Black Robes}
-{3782}{}{Cop}
-{3784}{}{Technician}
-{3798}{}{[END]}
+{3749}{}{Levitující oko}
+{3750}{}{Prasopotkan}
+{3751}{}{Hnìdé roucho}
+{3752}{}{Plešatı lékaø}
+{3753}{}{Vejce}
+{3754}{}{Malı radškorpión}
+{3755}{}{Malı páraè}
+{3761}{}{Strání robot}
+{3764}{}{Obèan}
+{3769}{}{Obèanka}
+{3774}{}{Neutrální ghúl}
+{3778}{}{Kombinéza Vaultu (, tmavá ple)}
+{3779}{}{Èerné roucho}
+{3782}{}{Policista}
+{3784}{}{Technik}
+{3798}{}{[KONEC]}
 {3799}{}{ }
-{3800}{}{[BACK]}
-{3801}{}{[BACK TO MAIN]}
-{3802}{}{[EXIT]}
-{3803}{}{Input item PID (4 digit format:0000) }
-{3804}{}{First Number (1000)}
-{3805}{}{Second Number (100)}
-{3806}{}{Third Number   (10)}
-{3807}{}{Fourth Number   (1)}
+{3800}{}{[ZPÌT]}
+{3801}{}{[ZPÌT DO HLAVNÍ NABÍDKY]}
+{3802}{}{[UKONÈIT]}
+{3803}{}{Zadej PID pøedmìtu (ètyøi èíslice, napø. 0000) }
+{3804}{}{První èíslice (1000)}
+{3805}{}{Druhá èíslice (100)}
+{3806}{}{Tøetí èíslice (10)}
+{3807}{}{Ètvrtá èíslice (1)}
 {3808}{}{PID: }
-{3809}{}{Item Name: }
-{3810}{}{Invalid Target Object}
+{3809}{}{Název pøedmìtu: }
+{3810}{}{Neplatnı cílovı objekt}
 
 ######
 #  Caught Sneaking (Warning)    (3900-4199)
@@ -511,7 +511,7 @@
 {9005}{}{Zadejte pøíkaz.}
 {9006}{}{Hlídej tuto oblast.}
 {9007}{}{Inicializace funkce stráce.}
-{9008}{}{Equip Armament.}
+{9008}{}{Vybavit zbranìmi.}
 {9009}{}{Nevlastníš poadovanou zbraò.}
 {9010}{}{Plazmová puška.}
 {9011}{}{Laserová puška.}

@@ -597,9 +597,9 @@
 {15510}{}{Er kümmert sich um unsere Vorräte.}
 {15511}{}{Er ist der Koch.}
 {15512}{}{Hast du welche?}
-{15513}{}{}
+{15513}{}{Warum wir sie nicht einfach vernichten, ist mir ein Rätsel.}
 {15514}{}{Er ist der Boss von Shady Sands? Ich weiß nicht viel über ihn.}
-{15515}{}{}
+{15515}{}{Hier hilft dir bestimmt niemand!}
 {15516}{}{Das muss Garl entscheiden.}
 {15517}{}{Garl ist der Anführer der Khans! Er ist der gefürchtetste Mann in im Ödland. Leg dich nicht mit ihm an, wenn du am Leben bleiben willst.}
 {15518}{}{Willst du witzig sein?}

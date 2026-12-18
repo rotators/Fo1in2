@@ -45,6 +45,7 @@
 
 {2000}{}{Aber sowas von! Was hast du?}
 {2001}{}{Könnte schon, aber es sieht nicht danach aus als hättest du etwas dabei an dem wie basteln könnten. Bring' einige... eh, "normale" Pistolen und Gewehre und wir könnten dir helfen.}
+{2002}{}{Sieht nicht so aus, als hättest du was zum Basteln dabei. Bring ein paar ... äh, "normale" Pistolen und Gewehre mit. Vielleicht können wir dir dann helfen.}
 	{2010}{}{Könnt ihr etwas mit einer meiner Pistolen anfangen?}
 	{2020}{}{Eines meiner Gewehre könnte noch ein paar Extras vertragen.}
 	{2025}{}{Könnt ihr meinen Flammenwerfer etwas aufpeppen?}
@@ -52,7 +53,7 @@
 	{2040}{}{Schon gut. Ich war noch an etwas anderem interessiert...}
 	{2050}{}{Wenn ich's mir recht überlege, doch nichts.}
 
-{2100}{}{Let me see what you have.} # unused
+{2100}{}{Zeig mal, was du hast.} # unused
 	{2110}{}{Kannst du dir stattdessen eine meiner anderen Waffen ansehen?}
 	{2120}{}{Schon gut. Ich wollte noch etwas anderes.}
 	{2130}{}{Okay, doch nichts davon, sorry. Ich muss los.}

@@ -13,3 +13,4 @@
 
 {106}{}{Du kommst gerade rechtzeitig, mein Freund. Als Zeichen meiner Dankbarkeit möchte ich dir ein kleines Geschenk überreichen.}
 {107}{}{Du kommst gerade rechtzeitig, meine Liebe. Als Zeichen meiner Dankbarkeit möchte ich dir ein kleines Geschenk überreichen.}
+{110}{}{Der Händler dankt dir für deine Hilfe.}

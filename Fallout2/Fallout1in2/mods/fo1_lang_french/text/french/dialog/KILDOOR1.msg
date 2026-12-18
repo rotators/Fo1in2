@@ -5,7 +5,7 @@
 {104}{}{La porte n'est pas fermée à clé.}
 
 # Fo1in2
-{200}{}{ picks the lock.}
-{201}{}{ attempts to pick the lock, but fails.}
-{202}{}{While picking the lock, }
-{203}{}{ manages to tweak the tumblers and jams it.}
+{200}{}{ crochète la serrure.}
+{201}{}{ essaie en vain de crocheter la serrure.}
+{202}{}{En essayant de crocheter la serrure, }
+{203}{}{ fausse les goupilles et bloque le mécanisme.}

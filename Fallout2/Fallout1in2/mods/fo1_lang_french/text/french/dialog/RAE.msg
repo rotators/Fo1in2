@@ -77,5 +77,6 @@
 
 # Fo1in2
 # You gain x experience ...
-{200}{}{ pour avoir convaincu Rae de déruire le Maître.}
+{200}{}{ pour avoir convaincu Rae de détruire le Maître.}
 {201}{}{ pour avoir convaincu Rae de combattre avec toi contre le Maître.}
+{202}{}{C'est fait. Va-t'en maintenant.}

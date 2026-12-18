@@ -31,7 +31,7 @@
 {130}{}{Ah, macht nichts. Pass' jetzt auf.}
 {131}{}{Ich tu' dies, dann jenes. Hast du Harold gesehen? Harold ist lustig, seine Haare fallen aus, in den Wind. Da fliegen sie, Wind, Wind.}
 {132}{}{Was auch immer.}
-{133}{}{Bumm und Bumm und Bumm and Bumm.}
+{133}{}{Bumm und Bumm und Bumm und Bumm.}
 {134}{}{Warum gibt es den Wind? Warum warum warum warum warum.}
 {135}{}{Beth, Beth, schuscha Beth. Mag Harold, du redest mit Harold. Harold erzählt die Geschichte.  Slappy dann helfen.}
 {136}{}{OK, ich rede erst mit Harold.}

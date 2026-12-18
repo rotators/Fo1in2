@@ -99,7 +99,7 @@
 {1300}{}{[Klick] Wartungsstatus: Beschädigt. Reparatur ist angeraten.}
 {1400}{}{[Klick] Wartungsstatus: Schlecht. Dringende Reparatur ist angeraten.}
 
-{1500}{}{We better stay together.}
+{1500}{}{Wir sollten besser zusammenbleiben.}
 {1501}{}{[Klick] Bestätigt! Einheit Nr. 462 bleibt in Standby.}
 {1600}{}{[Klick] Bestätigt!}
 {1700}{}{[Klick] Bestätigt! Reichweite Formationsmodus: Kurz.}

@@ -88,5 +88,5 @@
 {178}{}{Ich will keinen Ärger.}
 
 # Fo1in2
-{200}{}{ experience for supporting Billy.}
-{201}{}{ experience for making Billy run away.}
+{200}{}{ Erfahrungspunkte für deine Unterstützung von Billy.}
+{201}{}{ Erfahrungspunkte dafür, dass du Billy in die Flucht geschlagen hast.}

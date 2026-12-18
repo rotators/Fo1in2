@@ -13,4 +13,4 @@
 
 #Fo1in
 # you gain ...
-{200}{}{ experience for freeing Jack from Junktown.}
+{200}{}{ points d'expérience pour avoir libéré Jack de Dépôtville.}

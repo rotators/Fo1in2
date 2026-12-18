@@ -3,7 +3,7 @@
 # Fo1in2
 {1000}{}{::BEEP:: ::BEEP::}
 {1001}{}{::TZZZZ::}
-{1002}{}{[War, War never changes...]}
+{1002}{}{[Krieg. Krieg bleibt immer gleich.]}
 {1003}{}{::BEEP::}
 
 # FIXT

@@ -5,6 +5,7 @@
 
 {125}{}{Du erhältst }
 {127}{}{ Erfahrungspunkte für die Übernahme des Motorrads.}
+{128}{}{ Erfahrungspunkte für den Erwerb des Motorrads.}
 
 # Float: (When using the bike without owning it and having talked to Griffith at least once.)
 {160}{}{Du bist ein verdammter DIEB!}

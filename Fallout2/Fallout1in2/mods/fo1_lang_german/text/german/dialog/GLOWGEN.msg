@@ -7,4 +7,4 @@
 {106}{}{Du hast keine Ahnung, wie dieses System zu reparieren ist.}
 
 ###Reaching LVL5 exp msg, by Sduibek, for Fallout Fixt
-{107}{}{Du hÃ¶rst ein stÃ¤ndiges mechanisches Summen auf dieser Ebene, dass dich an etwas bekanntes erinnert...}
+{107}{}{Du hörst ein ständiges mechanisches Summen auf dieser Ebene, dass dich an etwas bekanntes erinnert...}

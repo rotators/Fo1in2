@@ -37,7 +37,7 @@
 
 {140}{}{Grafikmodus:}
 {141}{}{Standard}
-{142}{}{Sfall DirectX 9 Mode:}
+{142}{}{Sfall DirectX 9-Modus:}
 {143}{}{}
 
 {144}{}{DirectDraw 7}
@@ -46,7 +46,7 @@
 
 {147}{}{Direct3D 9}
 {148}{}{Vertex-Hardware-Verarbeitung:}
-{149}{}{Shader Version 2.0:}
+{149}{}{Shader-Version 2.0:}
 
 {150}{}{Panel-Skalierung}
 {151}{}{Aus}
@@ -66,7 +66,7 @@
 {203}{}{Aus}
 {204}{}{Vollbild}
 {205}{}{Fenster}
-{206}{}{GPU Blitting}
+{206}{}{GPU-Beschleunigung}
 {207}{}{Diese Einstellung hat im Standardgrafikmodus keine Auswirkung.}
 
 {250}{}{Scroll-Limit für Spieler ignorieren}

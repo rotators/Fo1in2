@@ -81,17 +81,17 @@
 {1107}{}{J'imagine que c'est un des Goules.}
 {1108}{}{C'est ça, par là en direction du Nord-Est.}
 {1109}{}{Je ne sais rien là-dessus.}
-{1110}{}{Of course. For a small donation we can help you.}
-{1111}{}{We are all part of the Unity. It is the love and peace which we pass on to our fellow people, regardless of beeing human or mutant.}
-{1112}{}{Maybe we can spare a few supplies.}
-{1113}{}{Of course we will share ... for a small donation.}
-{1114}{}{The ghouls sometimes talk about old times. However, I don't know anything about this.}
-{1115}{}{If you really are a believer, the Holy Flame will guide you through the wastes into safety.}
-{1116}{}{My child, there is nowhere else to go?}
-{1117}{}{You should not think of such evil, my child.}
-{1118}{}{The Holy Flame is the one who will lead us into a brave new world which doesn't have hatred or war.}
-{1119}{}{The nuclear fallout. It brings death uppon all of us.}
-{1120}{}{One of the gangs in the Boneyard. Last I heard, they were wiped out by something or someone.}
-{1121}{}{It's a gang in the Boneyard.}
-{1122}{}{One of the gangs in the Boneyard.}
-{1123}{}{It's a small settlement in the Boneyard.}
+{1110}{}{Bien sûr. Un petit don et nous t'aiderons.}
+{1111}{}{Nous faisons tous partie de l'Unité. C'est l'amour et la paix que nous partageons avec nos semblables, humains ou mutants.}
+{1112}{}{Nous pouvons peut-être te céder quelques provisions.}
+{1113}{}{Bien sûr que nous partagerons... en échange d'un petit don.}
+{1114}{}{Les goules parlent parfois du passé. Pour ma part, je n'en sais rien.}
+{1115}{}{Si ta foi est sincère, la Sainte Flamme te guidera à travers les Terres désolées jusqu'en lieu sûr.}
+{1116}{}{Mon enfant, n'as-tu nulle part ailleurs où aller ?}
+{1117}{}{Chasse ces mauvaises pensées, mon enfant.}
+{1118}{}{La Sainte Flamme nous guidera vers un monde nouveau, sans haine ni guerre.}
+{1119}{}{Les retombées radioactives. Elles nous apportent à tous la mort.}
+{1120}{}{Un gang du Cimetière. Aux dernières nouvelles, quelqu'un ou quelque chose les aurait exterminés.}
+{1121}{}{C'est un gang du Cimetière.}
+{1122}{}{Un des gangs du Cimetière.}
+{1123}{}{C'est une petite communauté du Cimetière.}

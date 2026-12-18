@@ -1,16 +1,16 @@
-{100}{}{You see a member of the Blades.}
-{101}{}{Hi.}
-{102}{}{Hello.}
-{103}{}{Have a nice day.}
-{104}{}{Nice weather we are having today.}
-{105}{}{I wonder if it will rain.}
-{106}{}{Have you ever seen the rain glow?}
-{107}{}{Gotta get back to work.}
-{108}{}{We don't get many outsiders here.}
-{109}{}{Gotta go.}
-{110}{}{See ya.}
-{111}{}{Good day.}
-{112}{}{Thanks for your help.}
-{113}{}{We won't forget you.}
-{114}{}{Nice to have you on our side.}
-{115}{}{Things are going to be better now.}
+{100}{}{Du siehst ein Mitglied der Blades.}
+{101}{}{Hallo.}
+{102}{}{Hallo.}
+{103}{}{Schönen Tag noch.}
+{104}{}{Schönes Wetter heute.}
+{105}{}{Ob es wohl regnen wird?}
+{106}{}{Hast du schon mal den Regen leuchten sehen?}
+{107}{}{Ich muss wieder an die Arbeit.}
+{108}{}{Wir bekommen hier selten Besuch von außerhalb.}
+{109}{}{Ich muss los.}
+{110}{}{Bis dann.}
+{111}{}{Guten Tag.}
+{112}{}{Danke für deine Hilfe.}
+{113}{}{Wir werden dich nicht vergessen.}
+{114}{}{Schön, dich auf unserer Seite zu haben.}
+{115}{}{Jetzt wird alles besser.}

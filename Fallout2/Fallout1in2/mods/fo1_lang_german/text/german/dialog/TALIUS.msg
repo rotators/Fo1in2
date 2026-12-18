@@ -134,18 +134,18 @@
 
 
 #Fo1in2
-{300}{}{Greetings sister. How might I assist you today?}
-{301}{}{Greetings brother. How might I assist you today?}
-	{302}{}{What are you doing here?}
-	{303}{}{How is it that you came into the realm of the Followers?}
+{300}{}{Sei gegrüßt, Schwester. Wie kann ich dir heute behilflich sein?}
+{301}{}{Sei gegrüßt, Bruder. Wie kann ich dir heute behilflich sein?}
+	{302}{}{Was machst du hier?}
+	{303}{}{Wie bist du in die Reihen der Followers gelangt?}
 
-{304}{}{Greetings sister. Have you taken care of the mutant leader in Necropolis?}
-{305}{}{Greetings brother. Have you taken care of the mutant leader in Necropolis?}
-	{306}{}{Still working on it. I'll report back later.}
-	{307}{}{The mutant leader is gone.}
+{304}{}{Sei gegrüßt, Schwester. Hast du dich um den Anführer der Mutanten in Necropolis gekümmert?}
+{305}{}{Sei gegrüßt, Bruder. Hast du dich um den Anführer der Mutanten in Necropolis gekümmert?}
+	{306}{}{Ich arbeite noch daran. Ich melde mich später wieder.}
+	{307}{}{Der Anführer der Mutanten ist erledigt.}
 
 # float after Harry is killed
-{350}{}{Have my thanks for removing those mutants in Necropolis.}
+{350}{}{Ich danke dir, dass du die Mutanten in Necropolis beseitigt hast.}
 
 # Gain x Experience...
-{400}{}{ for helping Talius.}
+{400}{}{ dafür, dass du Talius geholfen hast.}

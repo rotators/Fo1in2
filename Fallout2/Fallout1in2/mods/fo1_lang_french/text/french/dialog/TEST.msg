@@ -1,13 +1,13 @@
-{100}{}{You see: Kyle.}
-{101}{}{What's up man, how are you doing ? Still travellin' afoot... Aren't you tired ? Maybe it's a time to think about cool wheels for your journeys ? Are you ready to spend some money ?}
-{102}{}{How am I ? Never felt better ! And do you really have such a set of wheels for me ? Money's not a problem.}
-{103}{}{If I cut you a little, may be you'll give it to me for no charge ?}
-{104}{}{That's a good question. Seems I should turn to you later.}
-{105}{}{Hmmm... Well, I'm not sure. A wealthier buyer could be of more use. Listen, why don't you come back a little bit later, when you have some more caps ?}
-{106}{}{Believe me, a friend of mine has a REAL business. It seems, he is the only person in the wasteland who could sell you a car. The place is not so far away from here. It should take about one day to get there. Dude uses his own house as a parking garage... 400 caps would be enough for me to show you the way.}
-{107}{}{Deal. Just get me to your friend and I'll take care of the rest.}
-{108}{}{Sorry, Kyle. I have more important things to do.}
-{109}{}{Ok, I'll take your there. Anything for a hunky costumer, anything ! Follow me. [accepts 400 caps]}
-{110}{}{I knew you'd chicken out. Everyone is afraid of travel having so much money. However my raider friends will help you with that ! [You come to understand that something went wrong, but suddenly a strong kick in the head knocks you down unconscious. Last thing you feel is that you are being dragged somewhere...]}
-{111}{}{Listen, scumbag. Get lost. Your threats are empty.}
-{112}{}{I should look for a more convenient customer.}
+{100}{}{Tu vois Kyle.}
+{101}{}{Salut, mon vieux, ça va ? Toujours à pied... T'en as pas marre ? Tu devrais peut-être t'offrir une belle bagnole pour tes voyages. T'es prêt à dépenser un peu d'argent ?}
+{102}{}{Comment je vais ? Jamais été en meilleure forme ! Tu as vraiment une bagnole comme ça pour moi ? L'argent n'est pas un problème.}
+{103}{}{Si je te taillade un peu, tu me la donneras peut-être pour rien ?}
+{104}{}{Bonne question. Je crois que je ferais mieux de revenir te voir plus tard.}
+{105}{}{Hmm... Je sais pas trop. Un acheteur un peu plus riche ferait mieux l'affaire. Ecoute, pourquoi tu ne reviendrais pas un peu plus tard, quand tu auras plus de caps ?}
+{106}{}{Crois-moi, un copain à moi tient un VRAI commerce. C'est sans doute le seul type du désert qui pourrait te vendre une voiture. C'est pas bien loin, à une journée de marche environ. Le gars se sert de sa maison comme garage... Pour 400 caps, je te montre le chemin.}
+{107}{}{Marché conclu. Conduis-moi chez ton copain, je me charge du reste.}
+{108}{}{Désolé, Kyle. J'ai des choses plus importantes à faire.}
+{109}{}{D'accord, je t'y emmène. Que ne ferait-on pas pour un si beau client ! Suis-moi. [Il empoche 400 caps.]}
+{110}{}{Je savais que t'allais te dégonfler. Tout le monde a peur de voyager avec autant d'argent. Mais mes amis les pillards vont te débarrasser de ce souci ! [Tu commences à comprendre que quelque chose cloche quand un violent coup à la tête te fait perdre connaissance. Ta dernière impression est qu'on te traîne quelque part...]}
+{111}{}{Ecoute, ordure. Dégage. Tes menaces, c'est du vent.}
+{112}{}{Je devrais chercher un client plus accommodant.}

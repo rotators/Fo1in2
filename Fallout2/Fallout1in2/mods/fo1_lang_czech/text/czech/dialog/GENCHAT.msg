@@ -103,9 +103,13 @@
 {201}{}{Generátor je pøíliš znièený, než aby se dal použít.}
 {202}{}{Generátor je pøíliš znièený, než aby se dal opravit.}
 {203}{}{Pole je dostateènì oslabeno, aby se skrz nìj dalo projít.}
+{211}{}{Tuhle potvoru nemùžeš okrást.}
 
 # Fo1in2
 {190}{}{ aktivoval Mizík.}
+{194}{}{Ty uhnout? Pøekážíš! *mraèí se*}
+{195}{}{Bìž, bìž, nepotøebovat kamaráda.}
+{196}{}{My být kamarádi?}
 {300}{}{Tvé poškození pøi boji zblízka se zvýšilo o 1 bod.}
 {301}{}{% Odolnost vùèi zranìní.}
 

@@ -1,30 +1,28 @@
-{100}{}{You see a peasant.}
-{101}{}{Thanks for getting rid of the gangs, but without the generator,
- we are going to have a worse life.}
-{102}{}{I'm cold.}
-{103}{}{I want some lights.}
-{104}{}{We should thank you, I think.}
-{105}{}{If you don't kill all the gangs, they are going to take their revenge on us!}
-{106}{}{You started this bloodbath, you finish it.}
-{107}{}{I would help, but I have this bad knee.}
-{108}{}{This is all your fault.}
-{109}{}{Violence doesn't stop anything.}
-{110}{}{I thought you were a good guy.}
-{111}{}{Just another Crypt. I suppose you are going to hurt me now.}
-{112}{}{I won't cause trouble.}
-{113}{}{Please leave me alone.}
-{114}{}{I heard you joined the Fools.}
-{115}{}{It's a Fool! Oops, I didn't mean it that way.}
-{116}{}{I won't cause any trouble.}
-{117}{}{Please leave me alone.}
-{118}{}{I promise to laugh at your jokes.}
-{119}{}{I'm hungry.}
-{120}{}{Where have all the good people gone?}
-{121}{}{Is Phil still having trouble with that dog?}
-{122}{}{Scrapheap is going to blow away into the desert wind, if those
- gangs have their way.}
-{123}{}{It's cold at night without the heaters.}
-{124}{}{Those Brahmin sure do stink during the summer.}
-{125}{}{Electricity, electricity.}
-{126}{}{Hi.}
-{127}{}{[done]}
+{100}{}{Du siehst einen Bauern.}
+{101}{}{Danke, dass du die Gangs vertrieben hast. Aber ohne den Generator wird es uns noch schlechter gehen.}
+{102}{}{Mir ist kalt.}
+{103}{}{Ich hätte gern etwas Licht.}
+{104}{}{Wir sollten dir wohl danken.}
+{105}{}{Wenn du die Gangs nicht alle umbringst, rächen sie sich an uns!}
+{106}{}{Du hast dieses Blutbad angefangen. Bring es zu Ende.}
+{107}{}{Ich würde ja helfen, aber mein Knie macht nicht mit.}
+{108}{}{Das ist alles deine Schuld.}
+{109}{}{Gewalt löst keine Probleme.}
+{110}{}{Ich dachte, du wärst einer von den Guten.}
+{111}{}{Noch ein Gruftie. Jetzt tust du mir wohl weh.}
+{112}{}{Ich mache keinen Ärger.}
+{113}{}{Bitte lass mich in Ruhe.}
+{114}{}{Ich höre, du hast dich den Narren angeschlossen.}
+{115}{}{Ein Narr! Hoppla, so hab ich das nicht gemeint.}
+{116}{}{Ich mache keinen Ärger.}
+{117}{}{Bitte lass mich in Ruhe.}
+{118}{}{Ich verspreche, über deine Witze zu lachen.}
+{119}{}{Ich habe Hunger.}
+{120}{}{Wo sind all die guten Menschen geblieben?}
+{121}{}{Hat Phil immer noch Ärger mit diesem Hund?}
+{122}{}{Wenn es nach diesen Gangs geht, wird der Wüstenwind Scrapheap davonwehen.}
+{123}{}{Ohne Heizung ist es nachts kalt.}
+{124}{}{Im Sommer stinken diese Brahmin wirklich gewaltig.}
+{125}{}{Strom, Strom.}
+{126}{}{Hallo.}
+{127}{}{[Fertig]}

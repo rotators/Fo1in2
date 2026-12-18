@@ -92,7 +92,7 @@
 {1300}{}{[Clic] Rapport de Maintenance : Endommagé. Suggestion de réparation additionnelles dans un futur proche.}
 {1400}{}{[Clic] Rapport de Maintenance : Mauvais. Suggestion de réparation additionnelles dans un futur proche.}
 
-{1500}{}{We better stay together.}
+{1500}{}{On ferait mieux de rester ensemble.}
 {1501}{}{[Clic] Confirmé. Unité #462 reste en attente.}
 {1600}{}{[Clic] Confirmé.}
 {1700}{}{[Clic] Confirmé. Début du mode de formation courte portée.}

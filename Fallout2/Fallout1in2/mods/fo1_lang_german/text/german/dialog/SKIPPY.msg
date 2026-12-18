@@ -1,41 +1,31 @@
-{100}{}{You see Skippy.}
-{101}{}{You see a ganger.}
-{102}{}{He is tossing what looks like an exotic knife up in the air.}
-{103}{}{[more]}
-{104}{}{[done]}
-{105}{}{[Tossing a set of blades near your face] Watch out, you clod. You might get hurt, and then I would have to laugh.}
-{106}{}{You watch it, those things look sharp.}
-{107}{}{Give those things to me before you hurt someone!}
-{108}{}{What are you tossing around, anyways?}
-{109}{}{They are sharp, indeed they are sharper than your wit.}
-{110}{}{Are you challenging me?}
-{111}{}{Ouch, but I suppose I deserved that.}
-{112}{}{Me? Challenge you? Oh, the very thought makes me chuckle. No, we Fools
- do not partake in the code duello. It is not our style. Let us show you how we
- treat outsiders.}
-{113}{}{Indeed, you did. What can I do for you?}
-{114}{}{What are those things?}
-{115}{}{What they are is mine, what they will not be is yours. Beyond that,
- these cutters are a heirloom from my poor departed father. You might say he
- got a little caught up in them before he died! [Skippy laughs.]}
-{116}{}{You're silly. Can I borrow them?}
-{117}{}{Well, since you asked nicely - okay. [He hands you the cutters.] Now,
- begone, for I must seek a new toy to pass the time.}
-{118}{}{I think not, at least not handle-first. You shall weep blood, or at least
- cry with laughter and pain when I am done with you.}
-{119}{}{We don't like your kind here. Leave or you'll get it in the end.}
-{120}{}{Well, if it isn't the latest Fool. A good sense of humor, at the very
- least. Perhaps some fine motor skills. We'll see. Play nice.}
-{121}{}{You are a lucky fellow, my friend. This day is the day I will let you
- live. Unless, of course, you annoy me too much. Then I will have to use my
- best corpse jokes.}
-{122}{}{Never steal from a Fool, fool.}
-{123}{}{You've already gotten the cutters from Skippy. Quit while you're ahead.}
-{124}{}{You manage to steal the cutters while he isn't watching.}
-{125}{}{You insult us, and our Queen's honor. Some insults can only be
- paid in blood.}
-{126}{}{You shall die scum!}
-{127}{}{Is that your face, or did your neck throw up?}
-{128}{}{You mother had to tie a steak around you to the dog would play with you}
-{129}{}{The only thing stupider than you is Rayze.}
-{130}{}{I guess afterbirth can live a little while.}
+{100}{}{Du siehst Skippy.}
+{101}{}{Du siehst ein Gangmitglied.}
+{102}{}{Er wirft etwas in die Luft, das wie ein exotisches Messer aussieht.}
+{103}{}{[Mehr]}
+{104}{}{[Fertig]}
+{105}{}{[Er wirft ein paar Klingen dicht vor deinem Gesicht in die Luft.] Pass auf, du Klotz. Du könntest dich verletzen, und dann müsste ich lachen.}
+{106}{}{Pass du lieber auf. Die Dinger sehen scharf aus.}
+{107}{}{Gib die Dinger her, bevor du jemanden verletzt!}
+{108}{}{Was wirfst du da eigentlich in die Luft?}
+{109}{}{Sie sind scharf. Schärfer jedenfalls als dein Verstand.}
+{110}{}{Forderst du mich heraus?}
+{111}{}{Autsch. Das hab ich wohl verdient.}
+{112}{}{Ich? Dich herausfordern? Allein der Gedanke bringt mich zum Schmunzeln. Nein, wir Narren halten uns nicht an die Regeln des Duells. Das ist nicht unser Stil. Wir zeigen dir mal, wie wir mit Fremden umgehen.}
+{113}{}{Allerdings. Was kann ich für dich tun?}
+{114}{}{Was sind das für Dinger?}
+{115}{}{Meine sind es, deine werden sie nie. Im Übrigen ist diese Zange ein Erbstück meines armen seligen Vaters. Man könnte sagen, er steckte ganz schön in der Klemme, bevor er starb! [Skippy lacht.]}
+{116}{}{Du bist albern. Kann ich sie mir ausleihen?}
+{117}{}{Na, wenn du so nett fragst, meinetwegen. [Er gibt dir die Zange.] Und nun hinfort. Ich muss mir zum Zeitvertreib ein neues Spielzeug suchen.}
+{118}{}{Ich denke nicht. Jedenfalls nicht mit dem Griff voran. Du wirst Blut weinen oder zumindest Tränen lachen vor Schmerz, wenn ich mit dir fertig bin.}
+{119}{}{Deine Sorte mögen wir hier nicht. Verschwinde, sonst kriegst du's hinten rein.}
+{120}{}{Sieh an, unser neuester Narr. Humor hast du immerhin. Vielleicht sogar ein wenig Fingerspitzengefühl. Wir werden sehen. Spiel schön brav.}
+{121}{}{Du hast Glück, mein Freund. Heute ist der Tag, an dem ich dich am Leben lasse. Es sei denn, du gehst mir zu sehr auf die Nerven. Dann muss ich meine besten Leichenwitze auspacken.}
+{122}{}{Bestiehl niemals einen Narren, du Narr.}
+{123}{}{Du hast die Zange schon von Skippy bekommen. Man soll aufhören, wenn's am schönsten ist.}
+{124}{}{Es gelingt dir, die Zange zu stehlen, als er gerade nicht hinsieht.}
+{125}{}{Du beleidigst uns und kränkst die Ehre unserer Königin. Manche Beleidigungen lassen sich nur mit Blut abwaschen.}
+{126}{}{Stirb, Abschaum!}
+{127}{}{Ist das dein Gesicht oder hat sich dein Hals übergeben?}
+{128}{}{Deine Mutter musste dir ein Steak um den Hals binden, damit der Hund mit dir spielte.}
+{129}{}{Nur Rayze ist noch dümmer als du.}
+{130}{}{Eine Nachgeburt kann offenbar doch eine Weile überleben.}

@@ -12,4 +12,4 @@
 {111}{}{Tu remarques qu'il y a un dispositif de déclenchement d'explosif sur le placard.}
 
 # Fo1in2
-{200}{}{ unlocks the locker.}
+{200}{}{ déverrouille le placard.}

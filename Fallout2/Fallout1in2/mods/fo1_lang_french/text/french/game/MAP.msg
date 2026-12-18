@@ -202,6 +202,9 @@
 {186}{}{Montagnes}                     # MINE1.MAP
 {187}{}{Montagnes}                     # MINE2.MAP
 {188}{}{Montagnes}                     # MINE3.MAP
+{189}{}{Vipères}
+{190}{}{Ruines de la ville}
+{191}{}{Ruines de la ville}
 
 
 #
@@ -506,9 +509,9 @@
 {417}{}{}
 {418}{}{}
 # Arroyo Caves, ARCAVES.MAP
-{419}{}{Temple: Foyer}
-{420}{}{Temple: Hallway}
-{421}{}{Temple: Inner Sanctum}
+{419}{}{Temple : vestibule}
+{420}{}{Temple : couloir}
+{421}{}{Temple : sanctuaire intérieur}
 # Special Encounter: Guardian of Forever
 {422}{}{Désert}
 {423}{}{}
@@ -520,7 +523,7 @@
 {427}{}{}
 
 # 76: Copy of Caves (Shady sands), CAVES.MAP - used for optional location circle feature
-{428}{}{Caves}
+{428}{}{Grottes}
 {429}{}{}
 {430}{}{}
 # 77: Copy of Irwine's Farm, HUBMIS0.MAP - used for optional location circle feature
@@ -585,12 +588,12 @@
 {472}{}{}
 
 # 91: City Ruins, CITY4.MAP
-{473}{}{City Ruins}
+{473}{}{Ruines de la ville}
 {474}{}{}
 {475}{}{}
 
 # 92: City Ruins, CITY5.MAP
-{476}{}{City Ruins}
+{476}{}{Ruines de la ville}
 {477}{}{}
 {478}{}{}
 
@@ -664,7 +667,7 @@
 {1558}{}{Troupeau de Brahmines}   	# TALKCOW
 {1559}{}{Gardien de l'éternité}		# Guardian of Forever
 {1560}{}{Décharge}      		    # Fo1 Demo
-{1561}{}{Caves}
+{1561}{}{Grottes}
 {1562}{}{Ferme d'Irwin}
 {1563}{}{Repaire du Griffemort}
 {1564}{}{ }                   # Holds all cavern encounter maps

@@ -54,7 +54,7 @@
 {153}{}{2}
 
 {154}{}{Videa}
-{155}{}{Splash}
+{155}{}{Úvodní obrazovka}
 {156}{}{Nápovìda}
 {157}{}{Smrt}
 {158}{}{Závìreèné snímky}
@@ -64,7 +64,7 @@
 {201}{}{ŠKÁLOVAT DLE: ROZ.}
 {202}{}{DX-9 MÓD}
 {203}{}{Vyp.}
-{204}{}{Fullscreen}
+{204}{}{Celá obrazovka}
 {205}{}{Okno}
 {206}{}{GPU akcelerace}
 {207}{}{Toto nastavení nemá žádný vliv v Základním grafickém módu.}

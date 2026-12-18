@@ -26,6 +26,6 @@
 {125}{}{Tu n'as pas réussi à crocheter le verrou de la porte.}
 
 #Fo1in2
-{200}{}{ gets shocked by the security system for }
-{201}{}{ successfully unlocks the door.}
-{202}{}{ failed to pick the lock on the door.}
+{200}{}{ reçoit une décharge du système de sécurité et prend }
+{201}{}{ déverrouille la porte.}
+{202}{}{ n'a pas réussi à crocheter le verrou de la porte.}

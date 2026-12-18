@@ -5,5 +5,5 @@
 {104}{}{Quelqu'un a laissé le réfrigérateur ouvert !}
 
 # Fo1in2
-{200}{}{ unlocks the fridge.}
-{201}{}{ hasn't quite gotten this lock yet.}
+{200}{}{ déverrouille le réfrigérateur.}
+{201}{}{ n'a pas encore réussi à crocheter cette serrure.}

@@ -80,14 +80,15 @@
 
 {2000}{}{Sicher. Was soll ich mir ansehen?}
 {2001}{}{Sicher, aber es sieht nicht danach aus als hättest du etwas dabei mit dem ich was anfangen kann. Bring' mir "normale" Pistolen und Gewehre und ich kann dir helfen.}
+{2002}{}{Bring mir Pistolen und Gewehre, dann kann ich dir vielleicht helfen.}
 	{2010}{}{Kannst du etwas mit einer meiner Pistolen anfangen?}
 	{2020}{}{Eines meiner Gewehre könnte noch ein paar Extras vertragen.}
-	{2025}{}{Can you beef up my flamethrower?}
+	{2025}{}{Kannst du meinen Flammenwerfer aufmotzen?}
 	{2030}{}{Kannst du etwas mit dem Elektroschocker hier anfangen?}
 	{2040}{}{Schon gut. Ich war noch an etwas anderem interessiert...}
 	{2050}{}{Wenn ich's mir recht überlege, doch nichts.}
 
-{2100}{}{Let me see what you have.} # unused
+{2100}{}{Zeig mal, was du hast.} # unused
 	{2110}{}{Kannst du dir stattdessen eine meiner anderen Waffen ansehen?}
 	{2120}{}{Schon gut. Vielleicht kommen wir stattdessen ja miteinander ins Geschäft.}
 	{2130}{}{Okay, doch nichts davon, sorry. Ich muss los.}
@@ -97,10 +98,10 @@
 {2200}{}{Die Magnum könnte ich mit einem Schnellader ausstaffieren. Kostet }
 {2201}{}{Hmm, die Desert Eagle da wäre mit 'nem extragroßen Magazin bestimmt der absolute Bringer. Das könnte ich hinkriegen...für }
 {2202}{}{ Deckel.}
-{2203}{}{Oh wow, I see you have a Mauser M/96 there! Not easy to get ammo for that nowadays. If you want, I can convert it to 10mm for }
+{2203}{}{Donnerwetter, du hast da ja eine Mauser M/96! Für die kriegt man heutzutage kaum noch Munition. Wenn du willst, baue ich sie dir auf 10 mm um. Kostet }
 	{2210}{}{Baut einen Schnellader in die Magnum ein.}
 	{2220}{}{Erweitert das Magazin dieser Desert Eagle.}
-	{2230}{}{Convert the Mauser to 10mm.}
+	{2230}{}{Baut die Mauser auf 10 mm um.}
 
 # Rifles
 {2300}{}{Ich könnte ein nettes wetterfestes Zielfernrohr am Jagdgewehr anbringen. Kostet }
@@ -117,8 +118,8 @@
 {2410}{}{Klar.}
 
 # Big Guns
-{2500}{}{Let me take a look... Yeah, we can do something with it for }
-{2510}{}{Cool. Let's do this.}
+{2500}{}{Lass mal sehen ... Ja, da können wir was machen. Das kostet dich }
+{2510}{}{Prima. Dann mal los.}
 
 {2600}{}{Warte hier.}
 {2601}{}{Hier hast du. Noch irgendetwas?}

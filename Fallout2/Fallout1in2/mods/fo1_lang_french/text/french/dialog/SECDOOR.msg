@@ -7,6 +7,6 @@
 {106}{}{ points d'expérience pour avoir crocheté le verrou.}
 
 # Fo1in2
-{200}{}{ manages to unlock the security door.}
-{201}{}{ fails to unlock the security door.}
-{202}{}{ manages to trigger the passive alert on the door, clamping down the electronic lock.}
+{200}{}{ déverrouille la porte de sécurité.}
+{201}{}{ n'arrive pas à déverrouiller la porte de sécurité.}
+{202}{}{ déclenche l'alarme silencieuse de la porte. La serrure électronique se bloque.}

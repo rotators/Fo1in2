@@ -1,6 +1,6 @@
-{100}{}{You see a helpful stranger.}
-{101}{}{You see the mysterious stranger.}
-{102}{}{I will help thee.}
-{103}{}{I don't talk much.}
-{104}{}{Looks like you could use some assistance.}
-{105}{}{Let's rock!}
+{100}{}{Du siehst einen hilfsbereiten Fremden.}
+{101}{}{Du siehst den mysteriösen Fremden.}
+{102}{}{Ich werde dir beistehen.}
+{103}{}{Ich rede nicht viel.}
+{104}{}{Sieht so aus, als könntest du Hilfe gebrauchen.}
+{105}{}{Auf geht's!}

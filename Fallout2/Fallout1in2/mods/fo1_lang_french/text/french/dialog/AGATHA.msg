@@ -48,4 +48,4 @@
 {147}{}{Tu insultes les anciens. Je n'ai plus rien à te dire.}
 
 #Fo1in2
-{200}{}{Very well then ... [You sit down and listen to Agatha's story for a while]}
+{200}{}{Très bien... [Tu t'assieds et écoutes un moment l'histoire d'Agatha.]}

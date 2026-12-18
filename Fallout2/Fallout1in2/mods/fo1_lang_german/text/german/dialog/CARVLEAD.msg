@@ -72,7 +72,7 @@
 {602}{}{Wenn du mehr Arbeit willst, sprich mit dem Boss. Ich würde gerne wieder mit dir zusammenarbeiten. Mach's gut.}
 {603}{}{ Deckel. [Er holt einen alten schmierigen Geldsack 'raus und gibt dir das Geld] }
 {604}{}{OK. Du hast es geschafft. Ich kann dir nichts zahlen, weil wir den gesamten Caravan verloren haben, wir müssen schließlich unsere Verluste decken. Wünschte es wäre anders, aber so sind die Regeln.}
-{605}{}{Okay, you made it. Ich kann dir nichts zahlen weil alle unsere Brahmin getötet wurden. Du hast uns viel Geld gekostet, Jungchen. Keine Brahmin, kein Caravan, kein Geld! Ich hoffe, sie lassen dich nicht wieder mit uns arbeiten.}
+{605}{}{Na gut, du hast es geschafft. Ich kann dir nichts zahlen, weil alle unsere Brahmin getötet wurden. Du hast uns viel Geld gekostet, Jungchen. Keine Brahmin, kein Caravan, kein Geld! Ich hoffe, sie lassen dich nicht wieder mit uns arbeiten.}
 #
 # Unload caravan quest - WG@RestorationProject
 #

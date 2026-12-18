@@ -20,7 +20,7 @@
 {163}{}{Le robot ne sera pas aussi efficace qu'il y a 100 ans, mais il fonctionne.}
 {164}{}{Tu n'as aucune idée de ce que tu fais et tu fini par détruire complètement le robot.}
 {165}{}{Tu échoues à fabriquer une batterie improvisée.}
-{166}{}{ experience for replacing the built-in battery with a modified small energy cell.}
+{166}{}{ points d'expérience pour avoir remplacé la batterie intégrée par une petite cellule énergétique modifiée.}
 
 # Dialog after fixing the robot
 {200}{}{[Clic] ERREUR SYSTEME. [Bip] L'unité ne peut pas traiter la dernière tâche. Le gestionnaire des tâches ne répond plus. Quels sont les ordres ?}
@@ -79,7 +79,7 @@
 {1100}{}{Cet Eyebot est entièrement réparé et prêt à partir.}
 {1200}{}{Etat général : Bon. Aucune réparation est nécessaire.}
 {1300}{}{Etat général : Endommagé. Suggestion de réparation additionelles dans un futur proche.}
-{1400}{}{Etat général : Mauvais. Suggestion de réparation additionelles additional repairs in the near future.}
+{1400}{}{Etat général : mauvais. Réparations supplémentaires recommandées dans un avenir proche.}
 {1401}{}{Etat de la batterie : Correct.}
 {1402}{}{Etat de la batterie : Excellent.}
 

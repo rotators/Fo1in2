@@ -1,7 +1,7 @@
 {100}{}{Systém:ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿPrimární zdroj energie:ÿÿÿÿÿÿÿÿÿÿÿÿVYPNUTO ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿNouzový zdroj energie:ÿÿÿÿÿÿÿÿÿÿV PROVOZU}
 {101}{}{Ovládání energetických systémù}
 {102}{}{O*vl*dn*g*n*r*t*rù}
-{103}{}{Exit}
+{103}{}{Konec}
 {104}{}{Ovládání energetických systémù}
 {105}{}{Øízení primárního zdroje}
 {106}{}{Øízení nouzového zdroje}
@@ -22,7 +22,7 @@
 {119}{}{Systém:
 ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿPrimární zdroj:ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿV PROVOZUÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿNouzový zdroj:ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿV POHOTOVOSTI}
 {120}{}{Ovládání energetických systémù}
-{121}{}{Exit}
+{121}{}{Konec}
 {122}{}{Primární zdroj:ÿÿÿÿÿÿÿV PROVOZU}
 {123}{}{Vypnout hlavní generátor}
 {124}{}{ZPÌT}
@@ -30,7 +30,7 @@
 ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿPrimární zdroj:ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿV PROVOZU}
 {126}{}{v*p*nt* pr*m*rní z*dr*j}
 {127}{}{Vypnout primární generátor}
-{128}{}{Exit}
+{128}{}{Konec}
 {129}{}{O*vl*ní e*ne*rg s*s*t*é*mù}
 {130}{}{pr*m*rní z*d*rj}
 {131}{}{n*zo*vý z**drj}
@@ -49,11 +49,11 @@
 {142}{}{pr*m*rn* z*dr*j *v*l**c*}
 {143}{}{z*pn**t n**z*v* z*dr*j}
 {144}{}{o*vl*d*n* *n*rg*t*ck*ch s*st*m*}
-{145}{}{Exit}
+{145}{}{Konec}
 {146}{}{Ch*b* s*st*m*!
 ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿN*pl*tn* *ž*v*t*l. K*nt*kt*jt* *dm*n*str*c*.
 ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿS*st*m z*st*v*n.}
-{147}{}{Exit}
+{147}{}{Konec}
 {148}{}{v*pn**t n**z*v* z*dr*j}
 
 {200}{}{Získat pøístup k centrálnímu poèítaèi.}

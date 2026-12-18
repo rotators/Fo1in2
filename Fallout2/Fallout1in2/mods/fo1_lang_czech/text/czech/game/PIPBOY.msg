@@ -124,15 +124,15 @@
 # Things for the Mac version to speak
 #
 #
-{600}{}{Status}
-{601}{}{Clues}  # Clues gone
-{602}{}{Automaps}
-{603}{}{Archives}
-{604}{}{Alarm Clock}
+{600}{}{Stav}
+{601}{}{Vodítka}  # Clues gone
+{602}{}{Automapy}
+{603}{}{Archívy}
+{604}{}{Budík}
 {605}{}{Doo da doo da dum dee dee doodly doo dum dum dum doo da doo da doo da doo da doo da doo da doo}
-{606}{}{Welcome to the Rob Co Pipboy 2000.}
-{607}{}{So long.}
-{608}{}{Wake up.}
+{606}{}{Vítej v systému PipBoy 2000 spoleènosti RobCo.}
+{607}{}{Tak zatím.}
+{608}{}{Vstávej.}
 
 
 #
@@ -320,7 +320,7 @@
 {1094}{}{**END-DISK**}
 
 # *** Security Disk ***
-{2000}{}{Security override Gamma Omicron Delta.}
+{2000}{}{Bezpeènostní kód pro nouzový pøístup Gamma Omikron Delta.}
 {2001}{}{**END-DISK**}
 
 # *** Ancient Brotherhood Disk ***

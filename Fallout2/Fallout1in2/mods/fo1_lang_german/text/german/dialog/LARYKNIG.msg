@@ -33,3 +33,4 @@
 {222}{}{Verlaufen?}
 {223}{}{Tut mir leid, aber ich kann mich jetzt nicht unterhalten.}
 {300}{}{Deine Fähigkeit 'Energiewaffen' steigt um 5 %.}
+{1001}{}{Du siehst Larry.}

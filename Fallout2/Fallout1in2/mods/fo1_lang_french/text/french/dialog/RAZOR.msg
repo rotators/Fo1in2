@@ -154,3 +154,4 @@
 	{401}{}{J'ai changé d'avis. C'est à vous de vous en occuper maintenant.}
 	{402}{}{Ca vaut pas le coup. Nous devrions attaquer les Régulateurs maintenant.}
 	{403}{}{Pas maintenant. je dois y aller.}
+{404}{}{Donne-moi l'holodisque. Sinon, il ne me croira pas.}

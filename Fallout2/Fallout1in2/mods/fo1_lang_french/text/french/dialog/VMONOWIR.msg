@@ -1,7 +1,7 @@
-{100}{}{You notice and manage to avoid a monofilament wire strung across the corridor.}
-{101}{}{You feel intense pain in your legs. You've been sliced wide open by a monofilament wire.}
-{102}{}{It severely damages your right leg.}
-{103}{}{It severely damages your left leg.}
-{104}{}{You disarm the monofilament wire trap and safely dispose of the wire before you slice your hands open.}
-{105}{}{You try to disarm the wire, but can't get a good handle on it. You pull back before it cuts you.}
-{106}{}{You try to disarm the wire, but slip and cut yourself with it.}
+{100}{}{Tu repères un monofilament tendu en travers du couloir et tu réussis à l'éviter.}
+{101}{}{Tu ressens une violente douleur dans les jambes. Un monofilament t'a profondément entaillé les chairs.}
+{102}{}{Ta jambe droite est grièvement blessée.}
+{103}{}{Ta jambe gauche est grièvement blessée.}
+{104}{}{Tu désamorces le piège et te débarrasses du monofilament sans t'entailler les mains.}
+{105}{}{Tu essaies de désamorcer le piège, mais le fil te glisse entre les doigts. Tu retires tes mains avant de te couper.}
+{106}{}{Tu essaies de désamorcer le piège, mais tu dérapes et le fil te coupe.}

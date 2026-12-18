@@ -1,17 +1,17 @@
-{100}{}{You see Dumar, an Acrolyte of the Children of the Cathedral.}
-{101}{}{Greetings traveler. We have heard tales of one who traverses the Wasteland. How might we be of service to you today ?}
-{102}{}{Uh ? Arrooo ?}
-{103}{}{The Wasteland is a rough place. I have been injured pretty bad. Can you you help me out with that ?}
-{104}{}{I want you and your kind slaughtered !}
-{105}{}{Tell me a story.}
-{106}{}{Huh ? Can't hear you. Can you speak up please ?}
-{107}{}{Who might I consult in order to become a member of this establishment ?}
-{108}{}{I wish to comprehend the wisdom upon which you and your fellow followers have based this establishment of beliefs.}
-{109}{}{I'm sorry, but I am a bit too busy at the moment to relate the entire tale of the Children of the Cathedral. They are having me clean off the pews. Talk to Laura if you need information.}
-{110}{}{I am sorry, but your words are far to above me to understand what you said. Perhaps our wiser followers, like Laura, might be able to help you better than I.}
-{111}{}{I am truly sorry to hear about your ailment. Alas, I am merely an acrolyte and am unable to assist with your healing. Only the full members are granted training in the healing arts.}
-{112}{}{Ah, child, it seems that you and I are speaking at different levels. Maybe if you talk to Laura, she can help you better than I can. Peace with you child.}
-{113}{}{Please talk to Laura. She can help you better than I can.}
-{114}{}{We are really a peaceful people. Please do not shed blood within this holy place.}
-{115}{}{Once upon a time, there was a little traveller who walked around the world. He walked up to a young lady named Laura and asked her to tell him a story. The end.}
-{116}{}{Dumar pleads with you to cease your vicious attacks.}
+{100}{}{Tu vois Dumar, un acolyte des Enfants de la Cathédrale.}
+{101}{}{Salutations, voyageur. On nous a parlé de quelqu'un qui parcourt les Terres désolées. Comment pouvons-nous t'aider aujourd'hui ?}
+{102}{}{Hein ? Arrooo ?}
+{103}{}{La vie est dure dans les Terres désolées. J'ai de graves blessures. Tu pourrais me soigner ?}
+{104}{}{Je veux vous massacrer, toi et les tiens !}
+{105}{}{Raconte-moi une histoire.}
+{106}{}{Hein ? Je t'entends pas. Tu peux parler plus fort ?}
+{107}{}{À qui dois-je m'adresser pour devenir membre de cette institution ?}
+{108}{}{Je souhaite comprendre la sagesse sur laquelle tes condisciples et toi avez fondé cette doctrine.}
+{109}{}{Désolé, je suis trop occupé pour te raconter toute l'histoire des Enfants de la Cathédrale. On m'a chargé de nettoyer les bancs. Va voir Laura si tu cherches des renseignements.}
+{110}{}{Pardon, mais tes paroles dépassent mon entendement. Des disciples plus sages, comme Laura, pourront peut-être mieux te renseigner.}
+{111}{}{Je suis navré de te savoir souffrant. Hélas, je ne suis qu'un acolyte. Seuls les membres à part entière reçoivent une formation aux arts de la guérison.}
+{112}{}{Mon enfant, nous ne semblons pas parler le même langage. Laura pourra peut-être mieux t'aider. Que la paix soit avec toi.}
+{113}{}{Adresse-toi à Laura. Elle saura mieux t'aider que moi.}
+{114}{}{Nous sommes des gens pacifiques. Je t'en prie, ne verse pas le sang en ce lieu saint.}
+{115}{}{Il était une fois un petit voyageur qui parcourait le monde. Il alla voir une jeune femme nommée Laura et lui demanda de lui raconter une histoire. Fin.}
+{116}{}{Dumar te supplie de cesser tes attaques sauvages.}

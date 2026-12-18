@@ -152,4 +152,4 @@
 {1106}{}{Ich kenne niemanden, der so heißt.}
 {1107}{}{Eine Gemeinschaft von erbärmlichen, kleinen Ameisen. Ich würde sie am liebsten zertreten.}
 {1108}{}{Ein was?}
-{1109}{}{YOU joining the Great Khans? Don't make me laugh!}
+{1109}{}{DU willst dich den großen Khans anschließen? Dass ich nicht lache!}

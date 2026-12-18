@@ -124,7 +124,7 @@
 # Special Encounter TALKCOW
 {770}{}{Wüste}
 # Special Encounter Guardian of Forever
-{780}{}{Guardian of Forever}
+{780}{}{Wächter der Ewigkeit}
 
 # Scrapheap
 {790}{}{Scrapheap}
@@ -162,7 +162,7 @@
 # Original is "You encounter:"
 {2998}{}{}
 # Original is "Do you wish to avoid:"
-{2999}{}{Encounter! Investigate?}
+{2999}{}{Begegnung! Untersuchen?}
 
 # Encounter Table 0
 {3000}{}{unused}

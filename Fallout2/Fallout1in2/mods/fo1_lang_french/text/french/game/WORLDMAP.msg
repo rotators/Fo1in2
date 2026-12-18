@@ -86,7 +86,7 @@
 {315}{}{Cratere}
 
 # Cathedral Crater
-{320}{}{Crater}
+{320}{}{Cratere}
 
 # Military Base Ruins
 {330}{}{Ruines}

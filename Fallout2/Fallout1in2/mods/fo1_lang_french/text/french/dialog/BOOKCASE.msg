@@ -8,5 +8,5 @@
 {201}{}{Le levier ne veut pas bouger.}
 
 # Fo1in2
-{202}{}{ finds a hidden latch.}
-{203}{}{ fumbles with the bookcase for a moment but fails to accomplish anything.}
+{202}{}{ découvre un loquet dissimulé.}
+{203}{}{ tâtonne un instant autour de la bibliothèque, sans résultat.}

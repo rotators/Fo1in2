@@ -66,3 +66,4 @@
 {160}{}{Justin, Chad, lasst uns diesem Arschloch zeigen, wie wir mit seiner Art umgehen...}
 {161}{}{ich was Wollen.}
 {162}{}{Naahhh... bah-bai.}
+{164}{}{Du siehst Vance.}

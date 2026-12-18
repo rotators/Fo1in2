@@ -110,5 +110,5 @@
 {305}{}{83100-1171-0539115 wird ausgeführt}
 
 # Fo1in2
-{400}{}{ manages to get an interface screen out of the Vats Control computer.}
-{401}{}{ tries to use the computer, but the system is too complex to understand easily.}
+{400}{}{ ruft die Bedienoberfläche des Steuerrechners der Tanks auf.}
+{401}{}{ versucht, den Computer zu bedienen, aber das System ist zu kompliziert.}

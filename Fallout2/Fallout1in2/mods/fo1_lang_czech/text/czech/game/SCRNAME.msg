@@ -1,7 +1,7 @@
 {101}{}{}                                               #  obj_dude
 {102}{}{Starší}                                          #  elder
 {103}{}{Smìnaø}                                      #  barter
-{104}{}{Bodyguard}                                      #  bguard
+{104}{}{Osobní strážce}                                      #  bguard
 {105}{}{Brahmína}                                            #  cow
 {106}{}{Hlídaè u pøíkopu}                           #  MoatGrd
 {107}{}{Strážný Shady Sands}                              #  guard

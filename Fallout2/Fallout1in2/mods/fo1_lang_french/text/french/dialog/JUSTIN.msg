@@ -97,3 +97,6 @@
 {200}{}{ points d'expérience pour avoir dénoncé Iguana Bob au Sheriff.}
 {201}{}{J'ai parlé avec Bob. Il dit que vous ne faites tout ça pour nuire à sa bonne réputation et très sincèrement, sa parole vaut mieux que la votre.}
 {202}{}{Vous feriez mieux de partir avant que je ne VOUS jette en prison.}
+{1100}{}{C'est à moi que tu parles.}
+{1101}{}{On veille au maintien de l'ordre ici, au Centre.}
+{1102}{}{Tu veux signaler un délit ?}

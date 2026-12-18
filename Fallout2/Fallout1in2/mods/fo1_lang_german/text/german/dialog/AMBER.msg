@@ -1,52 +1,45 @@
-{100}{}{You see Amber, a teacher for the Followers.}
-{101}{}{Now is when I rest. Please, come back during the evening.}
-{102}{}{Welcome noble traveler. Have you come here to study?}
-{103}{}{No. I really came here just to kill things.}
-{104}{}{Depends on what you want to teach me.}
-{105}{}{Yes, I am willing to learn.}
-{106}{}{I am truly sorry to hear that. The Followers believe in peace at all
- costs. For that reason, I have renounced violence. Good evening.}
-{107}{}{I am skilled in many of the languages and arts. Perhaps you would like
- to learn one of those?}
-{108}{}{I'm sorry, but I need to know things which will help me survive.}
-{109}{}{I have no time for that type of stuff. I'm gone.}
-{110}{}{Perhaps I can listen to a song or two.}
-{111}{}{Can you teach me anything else?}
-{112}{}{Ah, we have here a student of life. In a case like this, I can teach you
- some herbalism, but training takes a while for little result.}
-{113}{}{Fine, just teach me.}
-{114}{}{Please, teach me what you can.}
-{115}{}{Sorry, I really don't have time for plants. Goodbye.}
-{116}{}{You need not be rude. Apologize now, or I won't teach you.}
-{117}{}{I am sorry. Will you please teach me?}
-{118}{}{Forget it.}
-{119}{}{That is better now. We will begin your studies.}
-{120}{}{You are an apt learner. May your trials be light. Go in peace.}
-{121}{}{As you see fit. May the future soften your heart and broaden your mind.}
-{122}{}{Very well, I will teach you the ways to survive.}
-{123}{}{You are an apt learner. May your trials be light. Go in peace.}
-{124}{}{You do not convince me. I think you seek to use my gifts for ill.
- Good evening.}
-{125}{}{Ah, a student of the arts is a rare thing in this world. Perhaps there
- is hope for you yet. Each song is long in time. Which would you like to hear?}
-{126}{}{In the Wake of the Shadow.}
-{127}{}{The Ballad of Aires.}
-{128}{}{In Remembrance of Artemis.}
-{129}{}{The Rising of Dawn's Chariot.}
-{130}{}{An astonishing piece of work. I shall grant you an audience.}
-{131}{}{I must rest. This teaching drains much from me. Good luck to you.}
-{132}{}{An astonishing piece of work. I shall grant you an audience.}
-{133}{}{I must rest. This teaching drains much from me. Good luck to you.}
-{134}{}{An astonishing piece of work. I shall grant you an audience.}
-{135}{}{I must rest. This teaching drains much from me. Good luck to you.}
-{136}{}{An astonishing piece of work. I shall grant you an audience.}
-{137}{}{I must rest. This teaching drains much from me. Good luck to you.}
-{138}{}{I fear I have spent myself far too much. I am sorry.}
-{139}{}{Peace and Beauty are all I can teach. I am sorry that those are not
- appealing to you. Good day.}
-{140}{}{I can teach you the ways of the old bards and minstrels.}
-{141}{}{I would be honored to hear a song.}
-{142}{}{Perhaps another time. Thank you.}
-{143}{}{I was hoping to learn something that may help me more.}
-{144}{}{You have no need of my talents. You have taught peaceful people the
- ways of war. I mourn for them now.}
+{100}{}{Du siehst Amber, eine Lehrerin der Followers.}
+{101}{}{Jetzt ruhe ich mich aus. Bitte komm am Abend wieder.}
+{102}{}{Willkommen, edler Gast. Bist du zum Lernen hier?}
+{103}{}{Nein. Eigentlich bin ich nur hier, um ein paar Leute umzulegen.}
+{104}{}{Kommt drauf an, was du mir beibringen willst.}
+{105}{}{Ja, ich möchte lernen.}
+{106}{}{Das tut mir aufrichtig leid. Wir Followers treten um jeden Preis für den Frieden ein. Deshalb habe ich der Gewalt abgeschworen. Guten Abend.}
+{107}{}{Ich bin in vielen Sprachen und Künsten bewandert. Möchtest du vielleicht eine davon erlernen?}
+{108}{}{Tut mir leid, aber ich muss etwas lernen, das mir hilft zu überleben.}
+{109}{}{Für so was hab ich keine Zeit. Ich bin weg.}
+{110}{}{Vielleicht könnte ich mir ein oder zwei Lieder anhören.}
+{111}{}{Kannst du mir noch etwas anderes beibringen?}
+{112}{}{Ah, du gehst also in die Schule des Lebens. Dann könnte ich dich ein wenig in Kräuterkunde unterrichten. Allerdings braucht man viel Zeit, um auch nur kleine Fortschritte zu machen.}
+{113}{}{Na schön, fang schon an.}
+{114}{}{Bitte bring mir bei, was du kannst.}
+{115}{}{Tut mir leid, für Pflanzen hab ich wirklich keine Zeit. Auf Wiedersehen.}
+{116}{}{Kein Grund, unhöflich zu werden. Entschuldige dich, sonst unterrichte ich dich nicht.}
+{117}{}{Es tut mir leid. Würdest du mich bitte unterrichten?}
+{118}{}{Vergiss es.}
+{119}{}{Schon besser. Beginnen wir mit dem Unterricht.}
+{120}{}{Du lernst schnell. Mögen deine Prüfungen leicht sein. Geh in Frieden.}
+{121}{}{Wie du meinst. Möge die Zukunft dein Herz erweichen und deinen Geist öffnen.}
+{122}{}{Nun gut, ich werde dich lehren, wie man überlebt.}
+{123}{}{Du lernst schnell. Mögen deine Prüfungen leicht sein. Geh in Frieden.}
+{124}{}{Du überzeugst mich nicht. Ich fürchte, du willst meine Gaben für üble Zwecke einsetzen. Guten Abend.}
+{125}{}{Ah, für die Künste interessieren sich nur wenige auf dieser Welt. Vielleicht besteht noch Hoffnung für dich. Jedes Lied dauert eine ganze Weile. Welches möchtest du hören?}
+{126}{}{Im Gefolge des Schattens.}
+{127}{}{Die Ballade von Aires.}
+{128}{}{Im Gedenken an Artemis.}
+{129}{}{Der Aufstieg des Sonnenwagens.}
+{130}{}{Ein erstaunliches Werk. Ich werde es dir vortragen.}
+{131}{}{Ich muss mich ausruhen. Der Unterricht kostet mich viel Kraft. Viel Glück.}
+{132}{}{Ein erstaunliches Werk. Ich werde es dir vortragen.}
+{133}{}{Ich muss mich ausruhen. Der Unterricht kostet mich viel Kraft. Viel Glück.}
+{134}{}{Ein erstaunliches Werk. Ich werde es dir vortragen.}
+{135}{}{Ich muss mich ausruhen. Der Unterricht kostet mich viel Kraft. Viel Glück.}
+{136}{}{Ein erstaunliches Werk. Ich werde es dir vortragen.}
+{137}{}{Ich muss mich ausruhen. Der Unterricht kostet mich viel Kraft. Viel Glück.}
+{138}{}{Ich fürchte, ich habe mich völlig verausgabt. Es tut mir leid.}
+{139}{}{Frieden und Schönheit sind alles, was ich lehren kann. Schade, dass dich das nicht anspricht. Guten Tag.}
+{140}{}{Ich kann dich in die Kunst der alten Barden und Spielleute einweihen.}
+{141}{}{Es wäre mir eine Ehre, ein Lied zu hören.}
+{142}{}{Vielleicht ein andermal. Danke.}
+{143}{}{Ich hatte gehofft, etwas zu lernen, das mir mehr nützt.}
+{144}{}{Du brauchst meine Fähigkeiten nicht. Du hast friedliche Menschen das Kriegshandwerk gelehrt. Jetzt trauere ich um sie.}

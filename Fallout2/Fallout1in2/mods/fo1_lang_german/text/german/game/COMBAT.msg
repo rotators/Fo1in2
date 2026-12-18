@@ -239,7 +239,7 @@
 {1115}{}{Linkes Bein}
 {1116}{}{Augen}
 {1117}{}{Unterleib}
-{1118}{}{uncalled}
+{1118}{}{Ungezielter Treffer}
 #
 # Brahmin (Mutant 2-Headed Cows)
 #
@@ -251,7 +251,7 @@
 {1155}{}{Linkes Vorderbein}
 {1156}{}{Augen}
 {1157}{}{Euter}
-{1158}{}{uncalled}
+{1158}{}{Ungezielter Treffer}
 #
 # dogs
 #
@@ -263,7 +263,7 @@
 {1165}{}{Vorderbein}
 {1166}{}{Augen}
 {1167}{}{Hinterleib}
-{1168}{}{uncalled}
+{1168}{}{Ungezielter Treffer}
 #
 # Mr. Handy
 #
@@ -275,7 +275,7 @@
 {1175}{}{Motivator}
 {1176}{}{Sensoren}
 {1177}{}{Regulator}
-{1178}{}{uncalled}
+{1178}{}{Ungezielter Treffer}
 #
 # Super Mutants
 #
@@ -287,7 +287,7 @@
 {1185}{}{Linkes Bein}
 {1186}{}{Augen}
 {1187}{}{Unterleib}
-{1188}{}{uncalled}
+{1188}{}{Ungezielter Treffer}
 #
 # Mole-Rat
 #
@@ -299,7 +299,7 @@
 {1195}{}{Linkes Bein}
 {1196}{}{Augen}
 {1197}{}{Hinterleib}
-{1198}{}{uncalled}
+{1198}{}{Ungezielter Treffer}
 #
 # big humans and mutants
 #
@@ -311,7 +311,7 @@
 {1215}{}{Linkes Bein}
 {1216}{}{Augen}
 {1217}{}{Unterleib}
-{1218}{}{uncalled}
+{1218}{}{Ungezielter Treffer}
 #
 # Radscorpion
 #
@@ -323,7 +323,7 @@
 {1225}{}{Hinterbeine}
 {1226}{}{Augen}
 {1227}{}{Hirn}
-{1228}{}{uncalled}
+{1228}{}{Ungezielter Treffer}
 #
 # Floater
 #
@@ -335,7 +335,7 @@
 {1235}{}{Schwanz}
 {1236}{}{Nervenknoten}
 {1237}{}{Eiablage}
-{1238}{}{uncalled}
+{1238}{}{Ungezielter Treffer}
 #
 # masrat? a rat perhaps?
 #
@@ -347,7 +347,7 @@
 {1245}{}{Linkes Bein}
 {1246}{}{Augen}
 {1247}{}{Hinterleib}
-{1248}{}{uncalled}
+{1248}{}{Ungezielter Treffer}
 #
 # Centaur
 #
@@ -359,7 +359,7 @@
 {1255}{}{Linkes Bein}
 {1256}{}{Augen}
 {1257}{}{Hinterleib}
-{1258}{}{uncalled}
+{1258}{}{Ungezielter Treffer}
 #
 # human midgets and children
 #
@@ -371,7 +371,7 @@
 {1275}{}{Linkes Bein}
 {1276}{}{Augen}
 {1277}{}{Unterleib}
-{1278}{}{uncalled}
+{1278}{}{Ungezielter Treffer}
 #
 # Overseer
 #
@@ -383,7 +383,7 @@
 {1465}{}{Linkes Bein}
 {1466}{}{Augen}
 {1467}{}{Unterleib}
-{1468}{}{uncalled}
+{1468}{}{Ungezielter Treffer}
 #
 # Gizmo
 #
@@ -395,7 +395,7 @@
 {1495}{}{Linkes Bein}
 {1496}{}{Augen}
 {1497}{}{Unterleib}
-{1498}{}{uncalled}
+{1498}{}{Ungezielter Treffer}
 #
 # The Master!
 #
@@ -407,7 +407,7 @@
 {1505}{}{???}
 {1506}{}{Augen}
 {1507}{}{CPU}
-{1508}{}{uncalled}
+{1508}{}{Ungezielter Treffer}
 #
 # Deathclaw
 #
@@ -419,7 +419,7 @@
 {1515}{}{Linkes Bein}
 {1516}{}{Augen}
 {1517}{}{Unterleib}
-{1518}{}{uncalled}
+{1518}{}{Ungezielter Treffer}
 #
 # Mantis
 #
@@ -431,7 +431,7 @@
 {1525}{}{Flügel}
 {1526}{}{Augen}
 {1527}{}{Brustteil}
-{1528}{}{uncalled}
+{1528}{}{Ungezielter Treffer}
 #
 # Robobrain
 #
@@ -443,7 +443,7 @@
 {1535}{}{Motivator}
 {1536}{}{Sensoren}
 {1537}{}{Regulator}
-{1538}{}{uncalled}
+{1538}{}{Ungezielter Treffer}
 #
 # Eyeball (Robot)
 #
@@ -455,7 +455,7 @@
 {1545}{}{Motivator}
 {1546}{}{Sensoren}
 {1547}{}{Regulator}
-{1548}{}{uncalled}
+{1548}{}{Ungezielter Treffer}
 #
 # Mutant Pig Rat (small Mole-Rat)
 #
@@ -467,7 +467,7 @@
 {1555}{}{Linkes Bein}
 {1556}{}{Augen}
 {1557}{}{Hinterleib}
-{1558}{}{uncalled}
+{1558}{}{Ungezielter Treffer}
 #
 # Deathclaw Egg
 #
@@ -479,7 +479,7 @@
 {1585}{}{Schale}
 {1586}{}{Schale}
 {1587}{}{Schale}
-{1588}{}{uncalled}
+{1588}{}{Ungezielter Treffer}
 #
 # Lesser Radscorpion
 #

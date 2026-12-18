@@ -1572,7 +1572,7 @@
 {82301}{}{Diese Monitore sind in gutem Zustand.}
 {82400}{}{Monitore}
 {82401}{}{Diese Monitore sind in gutem Zustand.}
-{82500}{}{Wall}
+{82500}{}{Wand}
 {82600}{}{Banktür}
 {82601}{}{Eine sehr stabile Tür einer Bank. Die Tür sieht sehr sicher aus.}
 {82700}{}{Leuchte}
